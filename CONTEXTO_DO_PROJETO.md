@@ -2,11 +2,11 @@
 
 **30 de dezembro de 2026 · Base inicial do repositório · Pré-produção**
 
-[Canal no YouTube](https://www.youtube.com/@AtlasdosParasitas) · [Manual editorial vigente para teste](docs/Atlas-dos-Parasitas-Manual-Editorial-V2.md) · [Roteiro do piloto](videos/ep01/Atlas-dos-Parasitas-EP01-Roteiro-V1.md)
+[Canal no YouTube](https://www.youtube.com/@AtlasdosParasitas) · [Manual editorial vigente para teste](docs/Atlas-dos-Parasitas-Manual-Editorial-V2.md) · [Roteiro do piloto](videos/ep01/Atlas-dos-Parasitas-EP01-Roteiro-V2.md)
 
 ## Onde retomar
 
-O episódio 01 já tem roteiro completo. A próxima decisão é aprovar ou ajustar a abordagem científica e narrativa. A próxima atividade técnica proposta é testar uma única cena, C07, antes de produzir o vídeo inteiro. Ainda não há registro de aprovação final do roteiro, escolha de ferramentas, publicação do piloto ou envio deste pacote ao GitHub.
+O Mestre aprovou o roteiro V2 do EP01 em 30/12/2026. Começar pela decupagem visual dos 22 takes. A leitura cronometrada e o teste de C07 ficam para depois da biblioteca.
 
 Quem assumir o projeto deve ler este arquivo, o manual V2 e a versão mais recente do roteiro do episódio. Para trabalhos visuais, consultar também a [identidade](docs/identidade.md), os [prompts](docs/prompts.md) e as peças originais. Se houver conflito entre um estudo e o roteiro, registrar a divergência e corrigir o trecho antes da produção.
 
@@ -38,7 +38,7 @@ A meta comercial é formar um catálogo consultado ao longo do tempo que possa g
 
 ## EP01 · Por que este grilo entra na água?
 
-**Versão de trabalho** — [Roteiro V1](videos/ep01/Atlas-dos-Parasitas-EP01-Roteiro-V1.md), dez cenas, cerca de 1.250 palavras e dois Shorts derivados. A duração de 10min20s é estimada. A leitura gravada definirá o tempo real. O [roteiro mestre V1](videos/ep01/Atlas-dos-Parasitas-Roteiro-Mestre-V1.md) é o modelo para os próximos episódios.
+**Versão aprovada** — [Roteiro V2](videos/ep01/Atlas-dos-Parasitas-EP01-Roteiro-V2.md), 22 takes e 4min15s estimados. O [roteiro mestre V1](videos/ep01/Atlas-dos-Parasitas-Roteiro-Mestre-V1.md) é o modelo para os próximos episódios.
 
 **Escolha científica** — A referência popular menciona *Gordius aquaticus*. Para o piloto, o par estudado é *Paragordius tricuspidatus* e *Nemobius sylvestris*. Usar imagens compatíveis com essa identificação. O registro de um verme saindo de um louva-a-deus não documenta o experimento com grilos.
 
@@ -80,4 +80,6 @@ O [README](README.md) apresenta a marca. Este arquivo orienta a retomada. O [pla
 
 Ao encerrar uma etapa, atualizar o ponto de retomada e registrar data, decisão, motivo, evidência, documento afetado e pendência. Manter propostas identificadas até aprovação. Usar caminhos relativos, preservar versões anteriores e excluir credenciais e dados privados. Não publicar, comprar domínio, alterar contas ou enviar ao repositório remoto sem autorização.
 
-**Registro de 30/12/2026** — Base consolidada até o roteiro V1 do EP01. Nenhuma ferramenta de produção foi definida. Retomar pela revisão do piloto e pelo teste C07.
+**Registro de 30/12/2026** — O Mestre priorizou a consistência visual. Separar a biblioteca permanente do canal (tipografia, cores, diagramas e transições) da biblioteca do EP01 (grilo, verme, ambientes e objetos). Conferir fontes e direitos, aprovar fichas com ângulos, proporções e cores e vincular cada take às referências. Depois, storyboard, prévia com voz provisória e teste de C07. Conferir primeiro, meio e último quadro e a passagem entre takes.
+
+**Vídeo online** — Conduzir pelo chat. Validar o [Google Flow](https://support.google.com/flow/answer/16353334?hl=pt-BR) pelo navegador. Acesso, geração e download ainda não testados. Confirmar custo e autorização antes de consumir créditos. Sem instalar modelos locais. [Wan 2.2 Fast](https://huggingface.co/spaces/prithivMLmods/Wan2.2-Fast) como alternativa provisória. Teste genérico gerou MP4 de 33 quadros a 16 fps em 832 × 480 com borramento. Fidelidade anatômica e continuidade ainda não validadas.

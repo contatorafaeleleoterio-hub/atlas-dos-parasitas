@@ -1,6 +1,6 @@
 # Revisão do EP01 do Atlas dos Parasitas para o YouTube
 
-**Plano aprovado em 30/12/2026 para execução na próxima sessão.** Os três blocos estão pendentes.
+**Plano aprovado em 30/12/2026 para execução na próxima sessão.** [Revisão](Revisao-EP01.md) por metadados e [V2 com prompts](Atlas-dos-Parasitas-EP01-Roteiro-V2.md) entregues. Roteiro aprovado em 30/12/2026.
 
 O objetivo é aumentar as chances de o episódio sobre o grilo e o verme-crina-de-cavalo atrair e manter a atenção do público brasileiro. Milhões de visualizações são uma ambição de alcance. Os resultados de outros canais ajudam a formular hipóteses, sem prever o desempenho do piloto.
 
