@@ -1,17 +1,19 @@
 # Handoff — Atlas dos Parasitas — 30/12/2026
 
-**Status** — Pré-produção. [Plano de revisão do EP01](videos/ep01/Plano-revisao-EP01.md) executado com as limitações abaixo.
+**Status** — Pré-produção. O EP01 passou por auditoria e **não está pronto para produção**. Nada publicado, Flow sem uso, nenhum crédito gasto.
 
-**Decisões** — Biblioteca visual antes da C07. Operar o Flow pelo navegador a partir do chat, ainda sem validação ou gasto de créditos. Wan testado com imagem genérica, com borramento. Ver CONTEXTO_DO_PROJETO.md.
+**Feito nesta sessão** — [Auditoria do EP01](videos/ep01/Auditoria-EP01.md) com notas, 22 takes avaliados, pesquisa com fontes (grilo, tênia, regras do YouTube), benchmark, sugestões de fala e duas estruturas de roteiro. Nenhuma melhoria executada.
 
-**Evidência** — Formatos e durações de três referências conferidos no YouTube e registrados no plano. O vídeo da Com Ciência Gaia é um Short de 22 s. O da Deep Look sobre o grilo dura 4min36s. A duração do piloto continua livre.
+**Onde parou** — [Roteiro V2](videos/ep01/Atlas-dos-Parasitas-EP01-Roteiro-V2.md) aprovado em 30/12/2026 (22 takes, 255 s), com V1 preservado. [Decupagem](videos/ep01/Decupagem-EP01.md), [fichas](videos/ep01/fichas/README.md), 14 diagramas e [storyboard](videos/ep01/storyboard.html) prontos na versão atual. Verme-base, piscina e borda aprovados.
 
-**Onde parou** — [Roteiro V1](videos/ep01/Atlas-dos-Parasitas-EP01-Roteiro-V1.md) preservado. [Revisão](videos/ep01/Revisao-EP01.md) e [V2](videos/ep01/Atlas-dos-Parasitas-EP01-Roteiro-V2.md) aprovada pelo Mestre em 30/12/2026. Primeiro teste aos 52 s. Conferidos 22 takes contínuos com prompts e 255 s estimados. Nenhuma publicação.
+**Direção do Mestre** — Suspense e terror, com começo, meio e fim; completo sem enrolar; contágio, reprodução, sintomas, exames, proteção e tratamento só por princípio ativo. Saúde humana só cabe em parasita humano.
 
-**Próximo passo** — Decupar T01–T22 em tabela de elementos, takes e referências existentes e faltantes. Separar canal e EP01. Priorizar fichas do grilo e do verme antes de gerar cenas.
+**Próximo passo** — O Mestre decide qual parasita abre o canal: tênia (recomendada), grilo refeito ou comparar o primeiro minuto dos dois. Detalhes nas seções 9 e 16 da auditoria.
 
-**Pendências** — Comparação limitada a metadados. Thomas (2002) conferido por trechos indexados, sem acesso integral direto. O teste de C07 segue pendente, conforme o [contexto do projeto](CONTEXTO_DO_PROJETO.md).
+**Blockers** — Perfil do grilo aprovado tem 4 patas do mesmo lado (o certo são 3): refazer antes de gerar vídeo. Thomas (2002) não lido no original. Teste de C07 com espectador e voz cronometrada seguem pendentes e dependem da decisão acima.
 
-**Arquivos da sessão** — Handoff, contexto, plano de revisão, revisão e roteiro V2.
+**Regras que continuam** — Biblioteca visual antes da C07. Flow pelo navegador a partir do chat, com custo confirmado e autorização antes de gastar. T17 usa luz refletida (Ponton, p. 393). Ver [contexto](CONTEXTO_DO_PROJETO.md).
 
-**Retomar com** — “continuar”.
+**Arquivos tocados** — `videos/ep01/Auditoria-EP01.md` (novo) e `HANDOFF.md`. **Seguem sem commit, de sessão anterior:** contexto, decupagem, storyboard, `dados.js`, `gerar-storyboard.py`, `diagramas/`, `fichas/` e `thumbnails/grilo-v1`.
+
+**Retomar com:** abrir a sessão nesta pasta (`#03_atlas_dos_parasitas`) e escrever "continuar".
