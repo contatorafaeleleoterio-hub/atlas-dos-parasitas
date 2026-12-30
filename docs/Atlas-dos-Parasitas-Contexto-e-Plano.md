@@ -108,7 +108,7 @@ Registrar o tamanho da amostra. Com poucos dados, manter a conclusão em aberto.
 
 ## 7. Arquivos e continuidade
 
-Guardar este documento em `artefatos/` na raiz do projeto após extrair `Atlas-dos-Parasitas.zip`. Os links relativos abaixo pressupõem essa disposição.
+Este documento fica em `docs/`, na raiz do projeto. Os links relativos abaixo pressupõem essa disposição.
 
 - [Índice do projeto](../README.md)
 - [Identidade visual e revisão](../docs/identidade.md)

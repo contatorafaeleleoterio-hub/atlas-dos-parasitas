@@ -2,7 +2,7 @@
 
 **30 de dezembro de 2026 · Base inicial do repositório · Pré-produção**
 
-[Canal no YouTube](https://www.youtube.com/@AtlasdosParasitas) · [Manual editorial vigente para teste](artefatos/Atlas-dos-Parasitas-Manual-Editorial-V2.md) · [Roteiro do piloto](artefatos/Atlas-dos-Parasitas-EP01-Roteiro-V1.md)
+[Canal no YouTube](https://www.youtube.com/@AtlasdosParasitas) · [Manual editorial vigente para teste](docs/Atlas-dos-Parasitas-Manual-Editorial-V2.md) · [Roteiro do piloto](videos/ep01/Atlas-dos-Parasitas-EP01-Roteiro-V1.md)
 
 ## Onde retomar
 
@@ -31,14 +31,14 @@ A meta comercial é formar um catálogo consultado ao longo do tempo que possa g
 
 ## Como a pesquisa mudou o projeto
 
-1. **Busca e audiência respondem a perguntas diferentes.** A [pesquisa de procura V1](artefatos/Atlas-dos-Parasitas-Procura-YouTube-V1.md) destacou “piolho”, termo ambíguo. O direcionamento posterior passou a privilegiar visualizações. A recomendação inicial de piloto sobre piolho ficou superada.
-2. **O formato muda a interpretação dos números.** Na [pesquisa de visualizações V2](artefatos/Atlas-dos-Parasitas-Visualizacoes-YouTube-V2.md), o vídeo de piolho com 14,9 milhões era um Short. Um procedimento de podologia, uma aula e um documentário também atendem a interesses diferentes. Registrar canal, URL, data de publicação, consulta, duração e formato. Marcar dados desconhecidos e comparar vídeos de idades semelhantes.
-3. **Ampliar para animais abriu novas pautas.** A [auditoria V3](artefatos/Atlas-dos-Parasitas-Auditoria-V3.md) encontrou cerca de 4,54 milhões de visualizações no [vídeo do verme](https://www.youtube.com/watch?v=cYhG2sSjEzo) e 1,46 milhão no [documentário da lagarta](https://www.youtube.com/watch?v=JZO3M6g3ids). O primeiro orientou o tema e o segundo, a narrativa. São contagens históricas da amostra. A duração do primeiro ficou pendente. Esses casos não demonstram duração ideal, saturação de listas ou receita provável.
+1. **Busca e audiência respondem a perguntas diferentes.** A [pesquisa de procura V1](docs/Atlas-dos-Parasitas-Procura-YouTube-V1.md) destacou “piolho”, termo ambíguo. O direcionamento posterior passou a privilegiar visualizações. A recomendação inicial de piloto sobre piolho ficou superada.
+2. **O formato muda a interpretação dos números.** Na [pesquisa de visualizações V2](docs/Atlas-dos-Parasitas-Visualizacoes-YouTube-V2.md), o vídeo de piolho com 14,9 milhões era um Short. Um procedimento de podologia, uma aula e um documentário também atendem a interesses diferentes. Registrar canal, URL, data de publicação, consulta, duração e formato. Marcar dados desconhecidos e comparar vídeos de idades semelhantes.
+3. **Ampliar para animais abriu novas pautas.** A [auditoria V3](docs/Atlas-dos-Parasitas-Auditoria-V3.md) encontrou cerca de 4,54 milhões de visualizações no [vídeo do verme](https://www.youtube.com/watch?v=cYhG2sSjEzo) e 1,46 milhão no [documentário da lagarta](https://www.youtube.com/watch?v=JZO3M6g3ids). O primeiro orientou o tema e o segundo, a narrativa. São contagens históricas da amostra. A duração do primeiro ficou pendente. Esses casos não demonstram duração ideal, saturação de listas ou receita provável.
 4. **A ideia mais atraente exige conferência.** Uma ilustração convincente pode representar a espécie errada. A pergunta do título precisa ser respondida pelo estudo e pelo episódio. O uso de “zumbi” ou “controle do cérebro” como certeza poderia exagerar o que foi medido.
 
 ## EP01 · Por que este grilo entra na água?
 
-**Versão de trabalho** — [Roteiro V1](artefatos/Atlas-dos-Parasitas-EP01-Roteiro-V1.md), dez cenas, cerca de 1.250 palavras e dois Shorts derivados. A duração de 10min20s é estimada. A leitura gravada definirá o tempo real. O [roteiro mestre V1](artefatos/Atlas-dos-Parasitas-Roteiro-Mestre-V1.md) é o modelo para os próximos episódios.
+**Versão de trabalho** — [Roteiro V1](videos/ep01/Atlas-dos-Parasitas-EP01-Roteiro-V1.md), dez cenas, cerca de 1.250 palavras e dois Shorts derivados. A duração de 10min20s é estimada. A leitura gravada definirá o tempo real. O [roteiro mestre V1](videos/ep01/Atlas-dos-Parasitas-Roteiro-Mestre-V1.md) é o modelo para os próximos episódios.
 
 **Escolha científica** — A referência popular menciona *Gordius aquaticus*. Para o piloto, o par estudado é *Paragordius tricuspidatus* e *Nemobius sylvestris*. Usar imagens compatíveis com essa identificação. O registro de um verme saindo de um louva-a-deus não documenta o experimento com grilos.
 
@@ -76,7 +76,7 @@ A meta comercial é formar um catálogo consultado ao longo do tempo que possa g
 
 ## Continuidade no repositório
 
-O [README](README.md) apresenta a marca. Este arquivo orienta a retomada. O [plano inicial](artefatos/Atlas-dos-Parasitas-Contexto-e-Plano.md) e o [manual V1](artefatos/Atlas-dos-Parasitas-Manual-Editorial-V1.md) preservam o histórico. Referências antigas à próxima entrega refletem a data de cada documento.
+O [README](README.md) apresenta a marca. Este arquivo orienta a retomada. O [plano inicial](docs/Atlas-dos-Parasitas-Contexto-e-Plano.md) e o [manual V1](docs/Atlas-dos-Parasitas-Manual-Editorial-V1.md) preservam o histórico. Referências antigas à próxima entrega refletem a data de cada documento.
 
 Ao encerrar uma etapa, atualizar o ponto de retomada e registrar data, decisão, motivo, evidência, documento afetado e pendência. Manter propostas identificadas até aprovação. Usar caminhos relativos, preservar versões anteriores e excluir credenciais e dados privados. Não publicar, comprar domínio, alterar contas ou enviar ao repositório remoto sem autorização.
 
