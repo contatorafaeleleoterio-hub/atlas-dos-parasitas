@@ -14,6 +14,6 @@
 
 **Regras que continuam** — Biblioteca visual antes da C07. Flow pelo navegador a partir do chat, com custo confirmado e autorização antes de gastar. T17 usa luz refletida (Ponton, p. 393). Ver [contexto](CONTEXTO_DO_PROJETO.md).
 
-**Arquivos tocados** — `videos/ep01/Auditoria-EP01.md` (novo) e `HANDOFF.md`. **Seguem sem commit, de sessão anterior:** contexto, decupagem, storyboard, `dados.js`, `gerar-storyboard.py`, `diagramas/`, `fichas/` e `thumbnails/grilo-v1`.
+**Arquivos tocados** — `videos/ep01/Auditoria-EP01.md` (novo) e `HANDOFF.md`. Contexto, decupagem, storyboard, `dados.js`, `gerar-storyboard.py`, `diagramas/`, `fichas/` e `thumbnails/grilo-v1`, de sessão anterior, também foram enviados ao GitHub, sem alteração.
 
 **Retomar com:** abrir a sessão nesta pasta (`#03_atlas_dos_parasitas`) e escrever "continuar".

@@ -6,7 +6,7 @@
 
 ## Onde retomar
 
-O Mestre aprovou o roteiro V2 do EP01 em 30/12/2026. Começar pela decupagem visual dos 22 takes. A leitura cronometrada e o teste de C07 ficam para depois da biblioteca.
+O Mestre aprovou o roteiro V2 do EP01 em 30/12/2026. [Decupagem dos 22 takes](videos/ep01/Decupagem-EP01.md) concluída. Retomar pela revisão das [fichas V1](videos/ep01/fichas/README.md). A leitura cronometrada e o teste de C07 ficam para depois da biblioteca.
 
 Quem assumir o projeto deve ler este arquivo, o manual V2 e a versão mais recente do roteiro do episódio. Para trabalhos visuais, consultar também a [identidade](docs/identidade.md), os [prompts](docs/prompts.md) e as peças originais. Se houver conflito entre um estudo e o roteiro, registrar a divergência e corrigir o trecho antes da produção.
 

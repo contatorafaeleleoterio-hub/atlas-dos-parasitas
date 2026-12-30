@@ -1,0 +1,31 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atlas dos Parasitas · EP01</title>
+<style>
+*{box-sizing:border-box}body{background:#061820;color:#fff4dd;font:16px system-ui;margin:0 auto;padding:16px;max-width:1040px}header,nav,section{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}b,small{color:#65ded4;letter-spacing:1px}button{background:#123542;color:inherit;border:1px solid #34616b;border-radius:8px;padding:10px;cursor:pointer;font-weight:bold}button:hover,.on{background:#ffc670;color:#061820}figure{position:relative;margin:15px auto 0;max-width: min(100%,105vh);aspect-ratio:16/9}img{width:100%;height:100%;object-fit:cover;border-radius:12px}span{position:absolute;left:4%;top:6%;background:#061820cc;padding:.3em .6em;border-radius:5px;font-size:clamp(10px,1.5vw,17px)}progress{width:100%;accent-color:#63ddd3;margin:8px 0;height:6px}p{font-size:clamp(17px,2vw,22px);line-height:1.4;margin:12px 0}aside{color:#aec5c9;margin:10px 0 18px}nav{gap:5px}nav button{padding:7px}strong{margin-left:auto;color:#ffc670}a{color:#72ddd2}footer{margin-top:20px;font-size:13px}
+</style>
+<header><b>ATLAS DOS PARASITAS · 01</b><button id="test">Teste do labirinto · 48 s</button></header>
+<figure><img id="frame"><span id="tag"></span></figure>
+<progress id="bar"></progress>
+<section><button id="prev">←</button><button id="play">Reproduzir</button><button id="next">→</button><strong id="time"></strong></section>
+<p id="voice"></p><aside id="note"></aside><nav id="list"></nav>
+<footer>Storyboard · quadros estáticos com locução escrita · sem áudio<br><a href="Atlas-dos-Parasitas-EP01-Roteiro-V2.md">Roteiro V2</a> · <a href="https://doi.org/10.1046/j.1420-9101.2002.00410.x">Thomas et al.</a> · <a href="https://research-management.mq.edu.au/ws/portalfiles/portal/62257325/Publisher%20version%20%28open%20access%29.pdf#page=2">Ponton et al.</a></footer>
+<script src="dados.js"></script><script>
+const $=id=>document.getElementById(id), pics={1:'grilo-agua',2:'verme-v1',3:'grilo-borda',4:'piscina-geral',16:'piscina-geral',20:'piscina-geral',21:'grilo-borda',22:'verme-v1'};
+let i=1,run=false,elapsed=0,start=0,quiz=false;
+function show(n){
+ i=n;elapsed=0;start=performance.now();let [id,time,sec,voice,type,action,label]=takes[n-1];
+ $('frame').src=pics[n]?'fichas/'+pics[n]+'.png':'diagramas/'+id+'.svg';
+ $('frame').alt=id+' · '+label;$('tag').hidden=!pics[n];$('tag').textContent='Reconstrução'+(n==1?' · tempo condensado':label.startsWith('sem')?'':' · '+label);
+ $('voice').textContent=voice;$('time').textContent=id+' · '+time;$('bar').max=sec;$('bar').value=0;
+ $('note').textContent=(pics[n]?'Referência provisória · ':'Montagem · ')+action;
+ $('note').hidden=quiz;$('list').hidden=quiz;$('list').style.display=quiz?'none':'flex';
+ [...$('list').children].forEach((el,j)=>el.classList.toggle('on',j==n-1));
+ $('test').textContent=quiz?'Sair do teste':'Teste do labirinto · 48 s';
+}
+function toggle(on){if(run)elapsed=(performance.now()-start)/1000;run=on;start=performance.now()-elapsed*1000;$('play').textContent=run?'Pausar':'Reproduzir'}
+function go(n){toggle(false);quiz=false;show(Math.min(22,Math.max(1,n)))}
+takes.forEach(([id],j)=>{let el=document.createElement('button');el.textContent=id;el.onclick=()=>go(j+1);$('list').append(el)})
+$('prev').onclick=()=>go(i-1);$('next').onclick=()=>go(i+1);$('play').onclick=()=>toggle(!run);
+$('test').onclick=()=>{if(quiz)return go(i);quiz=true;show(12);toggle(true)};
+onkeydown=e=>{if(e.key=='ArrowRight')go(i+1);if(e.key=='ArrowLeft')go(i-1)};
+setInterval(()=>{if(!run)return;let t=(performance.now()-start)/1000;$('bar').value=t;if(t>=+takes[i-1][2]){if(quiz&&i==15){go(15);$('voice').textContent='Quem entrou na água? Em que etapa apareceu a diferença entre os grupos?';$('note').textContent='Teste encerrado.'}else if(i==22){toggle(false);elapsed=0}else show(i+1)}},50);show(1)
+</script></html>
