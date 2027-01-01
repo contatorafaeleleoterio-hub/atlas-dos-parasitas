@@ -1,16 +1,16 @@
 # Roteiro padrão: início e fim da série sobre os parasitas
 
 **Regra de Rafael (01/01/2027):** daqui para frente, todo vídeo animado usa este início e este fim, sempre na ordem abaixo, e o vídeo precisa casar com o início.
-**Status:** no mesmo dia ele viu o primeiro teste, gostou dos desenhos do início e rejeitou a voz e o texto dele. Depois escolheu, entre 3 roteiros, o início "Porta sem fala". O vídeo com esse início foi feito no mesmo dia e mandado para ele: falta aprovar. Dos detalhes do fim ele ainda não falou. Código em `videos/01-lombriga/apoio/serie/`.
+**Status:** em 01/01/2027 Rafael aprovou, vendo em vídeo, o início "Porta sem fala". No mesmo dia rejeitou o primeiro fim, que era falado e contava os parasitas, e descreveu outro: sem fala e sem número. O fim novo está feito e encaixado no vídeo inteiro da lombriga; falta ele aprovar. Código do início e do fim em `videos/01-lombriga/apoio/serie/`; do vídeo inteiro, em `videos/01-lombriga/apoio/final/`.
 **Vale para:** todos os vídeos animados que apresentam um parasita. Exemplo preenchido: lombriga.
 **Não vale para:** os vídeos de história, como o EP01. Se saírem, serão outra série do canal. Estes vídeos não citam casos nem episódios de lá.
-**Tempos:** estimados pelo ritmo medido da voz, 2,4 palavras por segundo. O tempo certo sai na gravação. No teste, o fim ficou com 20 s.
+**Tempos:** o início tem 6 s e o fim tem 15 s, medidos no vídeo. Na abertura e no conteúdo, calcular 2,4 palavras por segundo; o tempo certo sai na gravação.
 
 ## A ideia em 3 linhas
 
 - O canal é uma coleção de vidros. Cada episódio abre um vidro e, no fim, devolve o vidro aceso e com nome.
 - No início a etiqueta mostra "?". No fim ela ganha o nome. Os vidros apagados são a curiosidade para o próximo.
-- Quem escolhe o próximo vidro é o público, nos comentários.
+- O fim deixa uma pergunta aberta na tela: qual parasita você quer conhecer melhor? Nenhum vídeo diz quantos existem.
 
 ## Ordem de todo episódio
 
@@ -21,7 +21,7 @@ Sempre estas 4 partes, nesta ordem:
 | 1. Início padrão: porta, estante, vidro, sem fala | 6 s | Só o lugar do vidro e o parasita que sai dele |
 | 2. Abertura do episódio | cerca de 13 s | Própria de cada parasita. A da lombriga está aprovada e fica igual |
 | 3. Conteúdo | 3min26s na lombriga | Tudo |
-| 4. Fim padrão: vidro, coleção, votação | cerca de 20 s | Nome, número e as três opções |
+| 4. Fim padrão: vidro, estante, pergunta, porta fechada, sem fala | 15 s | Só o parasita que volta para o vidro e o nome dele |
 
 ### O vídeo casa com o início
 
@@ -72,43 +72,25 @@ O miolo do vídeo, como já é hoje: quem é, onde vive, como identificar e como
 
 ---
 
-## 4. Fim padrão (cerca de 20 s)
+## 4. Fim padrão: a porta fecha, sem fala (15 s)
 
-Entra logo depois da última frase do conteúdo.
+Entra em corte seco, logo depois da última frase do conteúdo.
 
-### F1 • De volta para o vidro (0 a 2 s)
+**O que ele pediu depois do teste:** nenhuma fala e nenhum número. A mão guarda o parasita no vidro e o vidro na estante, a música toca, a câmera se afasta, a porta fecha e acaba no nome do canal.
 
-- **Fala:** Hoje você conheceu a lombriga.
-- **Ação:** a saída do vidro ao contrário. O parasita entra, a tampa fecha e a mão cola a etiqueta.
-- **Na tela:** Lombriga, *Ascaris lumbricoides*, 1 de 848.
-- **Som:** tampa fechando, batida da etiqueta.
+| Tempo | Na tela | Som |
+|---|---|---|
+| 0 a 1,7 s | A mão segura o vidro aberto e o parasita volta para dentro | Música, deslize e bolhas |
+| 1,7 a 3 s | A outra mão põe a tampa. A etiqueta troca o "?" pelo nome: Lombriga, *Ascaris lumbricoides* | Tampa e batida da etiqueta |
+| 3 a 4,7 s | O vidro volta para o lugar dele e fica aceso, com um visto dourado. A câmera se afasta e a parede inteira acende, sem mostrar onde acaba | Vidro na prateleira e tinidos |
+| 4,7 a 8,2 s | "Qual parasita você quer conhecer melhor?" e, embaixo, "Deixe nos comentários" | Uma nota por linha |
+| 8,2 a 9,5 s | A câmera recua até o corredor e a mão puxa a porta | Passos, rangido e a porta batendo |
+| 9,5 a 15 s | Porta fechada. As letras da placa acendem: Atlas dos Parasitas. Embaixo, pequeno: "Animação e voz criadas com inteligência artificial" | As 5 notas do início, de trás para frente, e o acorde final |
 
-### F2 • A coleção (2 a 5 s)
-
-- **Fala:** Faltam oitocentos e quarenta e sete parasitas.
-- **Ação:** a mão devolve o vidro ao mesmo lugar, e ele fica aceso. A câmera se afasta e mostra todos os outros, ainda no escuro.
-- **Na tela:** o contador vai de 848 para 847.
-- **Som:** as mesmas 5 notas, de trás para frente.
-
-### F3 • A votação (5 a 11 s)
-
-- **Fala:** Qual desses você quer conhecer no próximo episódio: o oxiúro, o piolho ou a giárdia?
-- **Ação:** três vidros acendem, cada um quando é chamado, e o parasita se mexe.
-- **Na tela:** 1 Oxiúro, 2 Piolho, 3 Giárdia, na metade esquerda. A direita fica livre para os cartões clicáveis do YouTube.
-- **Som:** uma nota por vidro.
-
-### F4 • O pedido (11 a 14 s)
-
-- **Fala:** Deixa o número nos comentários. Até a próxima.
-- **Ação:** os três números pulsam, um de cada vez.
-- **Na tela:** Comente 1, 2 ou 3.
-
-### F5 • Assinatura (14 a 20 s)
-
-- **Fala:** nenhuma.
-- **Ação:** as luzes da estante se apagam do fundo para a frente. Ficam acesos os três vidros, com os parasitas se mexendo, e a marca.
-- **Na tela:** Atlas dos Parasitas; "Animação e voz criadas com inteligência artificial".
-- **Som:** a trilha abaixa até sumir.
+- **Número aberto:** nada diz quantos parasitas existem, quantos faltam ou quantos vídeos vão sair. Quem assiste só percebe que são muitos.
+- **Cartões do YouTube:** os últimos 5,5 s ficam parados na porta. É onde entram os cartões de vídeo e inscrição, que só podem aparecer nos últimos 5 a 20 s.
+- **Muda por episódio:** só o parasita que volta para o vidro e o nome na etiqueta.
+- **Versão que ficou de fora:** a falada, com contagem e votação entre três parasitas. O texto dela está no commit `06f8ec6`.
 
 ---
 
@@ -116,13 +98,11 @@ Entra logo depois da última frase do conteúdo.
 
 | Item | Lombriga |
 |---|---|
-| Número do vidro (o "faltam" sai dele) | 1 de 848, faltam 847 |
 | Lugar do vidro na estante | Sorteado uma vez; fica sendo dele |
 | Nome popular e científico | Lombriga, *Ascaris lumbricoides* |
 | Desenho do parasita | Pronto |
 | Onde a tela abre depois do vidro | Na boca |
 | Abertura do episódio | Aprovada |
-| Três opções da votação | Oxiúro, piolho, giárdia |
 
 Todo o resto é desenhado uma vez só: porta, mão, estante, luzes, notas e texto fixo.
 
@@ -133,37 +113,31 @@ Todo o resto é desenhado uma vez só: porta, mão, estante, luzes, notas e text
 | Vidro em lugar aleatório | Sorteado, e o lugar fica guardado | Nos episódios seguintes ele aparece aceso ali |
 | A mão sai da sala com o vidro | O parasita sai do vidro ali mesmo | Encurta o início e emenda na abertura aprovada |
 | A mão vem e abre a porta | Já começa na maçaneta | Os vídeos estudados na [pesquisa do projeto](pesquisa-monetizacao-e-formatos.md) entram direto na história |
-| "800 e poucos" | 848, só no fim | É o número da lista científica de 2021 |
-| Mostrar todos os vidros | Os já vistos ficam acesos | Quem volta vê a coleção crescer |
-| "Qual você gostaria de conhecer?" | Três vidros numerados | Responder com um número é mais fácil que escrever um nome |
+| Mostrar todos os vidros | Os já vistos ficam acesos, com um visto dourado | Quem volta vê a coleção crescer |
 
 ## Regras
 
-1. **Votação:** só entra parasita que dá para produzir. Estes três são os mais vistos da [pesquisa de demanda](Atlas-dos-Parasitas-Demanda-YouTube-V3.md), fora a lombriga, que já tem vídeo, e o bicho-de-pé, que a pesquisa descartou. Um verme, um inseto e um microscópico: o voto também mostra de qual tipo o público gosta.
-2. **Próximo episódio:** se houve voto, seguir o voto. Sem voto, escolher pela pesquisa de demanda. O início padrão não comenta isso.
-3. **Comentário fixado:** repetir as três opções no topo dos comentários.
+1. **Sem número:** nenhum vídeo fala ou mostra quantos parasitas existem, quantos faltam ou quantos episódios vão sair.
+2. **Próximo episódio:** ler os comentários. Se pediram um parasita que dá para produzir, ele vem primeiro. Sem pedido, escolher pela [pesquisa de demanda](Atlas-dos-Parasitas-Demanda-YouTube-V3.md). O vídeo não promete qual será o próximo.
+3. **Comentário fixado:** repetir a pergunta do fim no topo dos comentários.
 4. **Público do vídeo no YouTube:** o Atlas é para adultos curiosos e estudantes, então marcar que não é conteúdo para crianças. No modo infantil o YouTube desliga os comentários e a tela final, e ele pode mudar a marcação se achar que o vídeo é infantil.
 5. **Desenho fiel:** nenhum parasita com cara de gente. Conferir cada um com foto de referência antes de desenhar.
-6. **Parasita só de animal:** não está nos 848. Tirar o "de 848" e não descontar do contador.
-7. **Risco a acompanhar:** o conteúdo passa a começar perto dos 19 s; hoje começa aos 13 s. Se o gráfico de retenção do YouTube mostrar muita gente saindo nos primeiros 10 s, levar o número para Rafael decidir se muda o padrão de todos. Não mudar em um vídeo só.
+6. **Risco a acompanhar:** o conteúdo começa perto dos 19 s; sem o início padrão, começaria aos 13 s. Se o gráfico de retenção do YouTube mostrar muita gente saindo nos primeiros 10 s, levar o número para Rafael decidir se muda o padrão de todos. Não mudar em um vídeo só.
 
 ## Produção
 
-### Bloco 1 • Teste curto
+### Bloco 1 • Teste curto (feito)
 
-A primeira versão, de 44 s, foi feita e vista em 01/01/2027. A segunda, de 41 s, troca só o início e a fala do fim:
+Rafael viu dois testes em 01/01/2027. Os dois estão só no computador, em `videos/01-lombriga/apoio/serie/`:
 
-1. Rafael escolheu a "Porta sem fala" em 01/01/2027.
-2. O vídeo com esse início foi mandado para ele no mesmo dia (`videos/01-lombriga/apoio/serie/teste-porta-sem-fala.mp4`, só no computador).
-3. Falta ele ver e aprovar.
+1. `teste-inicio-e-fim.mp4` (44 s): gostou dos desenhos do início; rejeitou a voz e o texto dele.
+2. `teste-porta-sem-fala.mp4` (41 s): aprovou o início sem fala e rejeitou o fim falado.
 
-**Pronto quando:** a conferência não acusa erro nem trecho parado, e Rafael aprova o teste.
+### Bloco 2 • Vídeo da lombriga (feito, falta ele aprovar)
 
-### Bloco 2 • Vídeo da lombriga
-
-1. Tirar a parte 2 da cena 18 (a mulher do episódio um) e a assinatura antiga.
-2. Encaixar o início e o fim. O vídeo vai de 3min51s para cerca de 4min05s.
-3. Ajustar o som, conferir todos os quadros e exportar.
+1. Saíram a parte 2 da cena 18, que citava o episódio um, e a assinatura antiga.
+2. Entraram o início aprovado e o fim novo.
+3. Arquivo: `videos/01-lombriga/apoio/final/lombriga-final.mp4` (3min59s, só no computador). O fim começa aos 3min44s.
 
 **Pronto quando:** nenhum quadro tem erro, nada cita o episódio um, e Rafael aprova o vídeo.
 
@@ -204,11 +178,26 @@ Feita em 01/01/2027. Medi os primeiros 39 segundos de 34 vídeos de ciência, de
 
 **Limites:** isto mostra o que os grandes canais fazem, não que o começo seja a causa das views. A fala foi medida pela legenda, sem ouvir o áudio.
 
+## Pesquisa dos finais (os mesmos 34 vídeos)
+
+Feita em 01/01/2027, com fotos dos últimos 38 segundos de cada vídeo e, em parte deles, o tempo da última legenda.
+
+| Como termina | Vídeos |
+|---|---|
+| Tela fixa de marca, créditos ou convite nos últimos 8 s ou mais | 26: Kurzgesagt (12 de 12), TED-Ed (9 de 9) e 1 de cada: Nerdologia, Scientific American, INCRÍVEL, Ciência Todo Dia e The Infographics Show |
+| O personagem se despede falando; sobra uma tela legal de 3 a 5 s | 4: Peekaboo Kidz |
+| Só a marca, nos 3 s finais | 1: Nerdologia |
+| Fala até o fim ou acaba na história | 3: AsapSCIENCE, Zack D. Films e Dr Bob |
+
+- **Sem voz:** em 9 dos 10 vídeos com legenda lida no Kurzgesagt e no TED-Ed, os últimos 12 s ou mais não têm fala.
+- **O que isso apoia:** nos dois canais com mais vídeos na amostra, o padrão é acabar com a marca parada na tela e sem ninguém falando. É o que Rafael pediu.
+- **Limite:** mostra o que é comum, não que o fim traga views.
+
 ## Fontes, consultadas em 01/01/2027
 
-- **848 parasitas:** [Mathison e Sapp, ZooKeys 1069, 2021](https://doi.org/10.3897/zookeys.1069.67403). Espécies e subespécies já registradas como parasitas de gente, sem fungos e algas. Inclui casos muito raros. Lombriga, oxiúro, piolho, giárdia, tênia e carrapatos estão nela.
+- **Lista dos parasitas de gente:** [Mathison e Sapp, ZooKeys 1069, 2021](https://doi.org/10.3897/zookeys.1069.67403). Serve para conferir se um parasita pedido afeta pessoas. O total da lista não entra em vídeo nenhum.
 - **Tela final:** [Ajuda do YouTube](https://support.google.com/youtube/answer/6388789?hl=pt-BR). Ocupa os últimos 5 a 20 segundos, com até 4 elementos.
 - **Vídeo infantil:** [Ajuda do YouTube](https://support.google.com/youtube/answer/9527654?hl=pt-BR). Sem comentários, cards e telas finais.
 - **Início e encerramento iguais:** [políticas de monetização](https://support.google.com/youtube/answer/1311392?hl=pt-BR). Permitidos quando a maior parte do conteúdo muda.
 
-**Não verificado:** como a voz pronuncia "giárdia" e "piolho"; se a votação vai gerar comentários.
+**Não verificado:** se a pergunta do fim vai gerar comentários; o som, que foi medido por código e ninguém ouviu antes de mandar.

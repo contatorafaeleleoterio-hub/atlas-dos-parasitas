@@ -4,7 +4,7 @@ Como fazer a "ficha animada" de um parasita: quem é, onde vive, como se reprodu
 
 - **Modelo aprovado:** `videos/01-lombriga/apoio/teste-estilo/` (44 s: abertura + 7 trechos)
 - **Modelo do vídeo completo:** `videos/01-lombriga/apoio/completo/` (3min51s: abertura + 18 cenas; aprovado por Rafael em 01/01/2027)
-- **Início e fim iguais em todos os vídeos:** [roteiro padrão](roteiro-abertura-e-fim.md), código em `videos/01-lombriga/apoio/serie/`. Início escolhido por Rafael: "Porta sem fala"
+- **Início e fim iguais em todos os vídeos:** [roteiro padrão](roteiro-abertura-e-fim.md), código em `videos/01-lombriga/apoio/serie/`. Início aprovado por Rafael: "Porta sem fala". Fim também sem fala, refeito do jeito que ele descreveu
 - **Modelo de roteiro:** `videos/01-lombriga/apoio/roteiro-completo.md` (18 cenas, cada uma com fala, ação, texto na tela e fonte)
 - No GitHub estão o roteiro e o código. Vídeo, voz e imagens existem só no PC. Em outro computador, crie a pasta `teste-estilo/voz` e rode `voz.py`, `voz_abertura.py` e `som.py` antes de exportar.
 
@@ -17,7 +17,7 @@ Regra de Rafael em 01/01/2027: daqui para frente, todo vídeo animado tem estas 
 | 1. Início padrão (6 s) | Porta sem fala, parede de vidros, o parasita sai do vidro | O parasita e o lugar onde a tela abre |
 | 2. Abertura do episódio (11 a 13 s) | Fato estranho, nome e promessa | Tudo |
 | 3. Conteúdo | Quem é, onde vive, como identificar e como evitar | Tudo |
-| 4. Fim padrão (cerca de 20 s) | O parasita volta para o vidro, a coleção e a votação | Nome, número e as 3 opções |
+| 4. Fim padrão (15 s) | Sem fala e sem número: o parasita volta para o vidro e para a estante, a pergunta aparece na tela e a porta fecha com o nome do canal | O parasita e o nome dele |
 
 **O vídeo casa com o início:** o parasita que sai do vidro é o do vídeo, e a tela abre no lugar por onde ele entra no corpo (na lombriga, a boca; em outro, pode ser a pele). A abertura começa nesse mesmo lugar. Detalhes no [roteiro padrão](roteiro-abertura-e-fim.md).
 
@@ -31,7 +31,9 @@ Regra de Rafael em 01/01/2027: daqui para frente, todo vídeo animado tem estas 
 | Abertura apresentando o bicho | Aprovada | Ele quer algo "de cara", melhor que "vamos aprender sobre" |
 | Vídeo completo da lombriga | Aprovado | "Ficou muito legal". Pediu início e fim iguais em todos e nenhuma citação da história do EP01 |
 | Início padrão com voz falando da sala e do vidro | Desenhos aprovados; voz e texto rejeitados | "Muito estranho". Ele quer suspense sem explicar nada, que sirva para todos e siga um formato já usado pelos mais vistos |
-| Início "Porta sem fala": 6 s, sem voz, só a placa e um "?" escritos | Mandado em vídeo em 01/01/2027, falta a resposta | Ele escolheu este entre 3 roteiros |
+| Início "Porta sem fala": 6 s, sem voz, só a placa e um "?" escritos | Aprovado em vídeo em 01/01/2027 | Ele escolheu este entre 3 roteiros |
+| Fim falado, com contagem de parasitas e votação entre três | Rejeitado | "Muito limitado". Ele não quer que pareça que existe um número certo: "a gente deixa um número aberto" |
+| Fim sem fala: vidro, estante, pergunta na tela e a porta fechando com o nome | Mandado no vídeo inteiro em 01/01/2027, falta a resposta | Ele descreveu este fim |
 
 ## Ordem de trabalho
 
