@@ -113,6 +113,10 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 
 - **Decisão de Rafael em 01/01/2027: nada de vincular conta ou cartão para ter voz.** Ele quer caminho grátis e prefere a própria voz, gravada uma vez e copiada por uma ferramenta. Não insistir no Azure.
 - **A voz de hoje é rascunho.** O vídeo da lombriga e o EP01 usam `en-US-AndrewMultilingualNeural`, sem mudar velocidade nem tom. Serve para acertar o desenho, não para publicar (motivo abaixo).
+- **O que Rafael quer (01/01/2027):** a voz dele, soando como a narração que ele aprovou, e liberada para monetizar. Ele não entende de áudio e falou em timbre só como exemplo: os ajustes são por conta do assistente, e ele aprova ouvindo.
+  - Medidas da narração aprovada: 162 palavras por minuto, de 143 a 192 por cena (19 falas); tom mediano de 114 Hz, de 89 a 145 (5 falas); vídeo pronto com -15,3 LUFS, que é a medida de volume.
+  - Ordem dos ajustes na voz dele: barulho, ritmo, volume e, por último e só um pouco, o tom. Copiar o acabamento, não a pessoa.
+  - O `som.py` nivela a voz pelo pico. Na narração aprovada, o pico fica 17 dB acima do volume médio. Se na voz dele a diferença for maior, ela sai mais baixa que a aprovada: suavizar os picos antes.
 - **Ferramentas que copiam voz no PC, grátis e sem conta** (testes de 01/01/2027, com uma voz sintética livre no lugar da do Rafael):
   - **MOSS-TTS-Nano: descartada.** É leve, mas erra palavra. Em 4 tentativas acertou de 26 a 29 das 31 palavras da abertura, e "verme" saiu errado nas 4. A voz original, no mesmo teste, fez 30 e 31.
   - **[Qwen3-TTS 0.6B](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base), licença Apache 2.0: baixada, ainda sem teste.** Falta medir palavras certas, semelhança e tempo por fala.
@@ -122,8 +126,8 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 - **Só copiar a voz do Rafael.** Não copiar o Andrew nem a voz de outra pessoa.
 - **Como continuar:**
   1. Teste de 2 falas, no PowerShell, dentro de `%USERPROFILE%\.atlas-voz\teste`: `..\venv\Scripts\python.exe grava.py "$env:USERPROFILE/.atlas-voz" pm_alex-ref.wav ref.txt saida falas-teste.json`. O `confere.py` conta as palavras certas e o `mesma.py` mede a semelhança.
-  2. Rafael grava [o texto de 45 segundos](../videos/01-lombriga/apoio/narracao-propria/texto-para-gravar.md) e salva na Área de Trabalho como `minha-voz`. Converter com o ffmpeg para wav mono de 24 kHz e guardar o melhor trecho, de 10 a 15 s, como `amostra.wav` em `.atlas-voz`, com o texto exato dele em `amostra.txt`.
-  3. Mandar 2 falas com a voz copiada para ele ouvir. Só depois do OK, gravar as 20.
+  2. Rafael grava [o texto de 45 segundos](../videos/01-lombriga/apoio/narracao-propria/texto-para-gravar.md) no celular, de preferência em WAV, e passa pelo Google Drive. Procurar `minha-voz` em Downloads e na Área de Trabalho, com qualquer final. Converter com o ffmpeg para wav mono de 24 kHz e guardar o melhor trecho, de 10 a 15 s, como `amostra.wav` em `.atlas-voz`, com o texto exato dele em `amostra.txt`.
+  3. Gravar 2 falas com a voz copiada, igualar às medidas da narração aprovada e mandar para ele ouvir. Só depois do OK, gravar as 20.
   4. Em `videos/01-lombriga/apoio/narracao-propria/`, `voz.py` mostra quantas falas faltam e `voz.py --grava` grava. **A parte que grava ainda não foi testada.**
   5. Pôr a trilha (`python ../completo/som.py`), apontar `final/cena.html` para o `marcas.js` novo, trocar o quadro em que o fim começa em `final/montagem.js` e `final/som.py` e exportar.
 - Com o Andrew, escreva números e siglas por extenso, senão podem sair em inglês.
