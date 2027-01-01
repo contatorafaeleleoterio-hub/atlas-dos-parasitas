@@ -1,0 +1,139 @@
+# Guia do vídeo animado de apoio
+
+Como fazer a "ficha animada" de um parasita: quem é, onde vive, como se reproduz, como identificar e como evitar. Tudo desenhado por código, sem gastar crédito e sem placa de vídeo. Escrito em 01/01/2027, depois do teste da lombriga aprovado por Rafael ("ficou ótimo, gostei").
+
+- **Modelo aprovado:** `videos/01-lombriga/apoio/teste-estilo/` (44 s: abertura + 7 trechos)
+- **Modelo de roteiro:** `videos/01-lombriga/apoio/roteiro-completo.md` (18 cenas, cada uma com fala, ação, texto na tela e fonte)
+- A pasta `apoio` está só no PC, fora do GitHub.
+
+## O que ele aprovou e o que rejeitou
+
+| Versão | Resultado | Por quê |
+|---|---|---|
+| Piloto: imagens prontas do Codex com partes animadas | Rejeitado | "Uma imagem estática com um negócio se mexendo" |
+| Desenho animado por código, cena inteira no mesmo traço | Aprovado o estilo | Tudo se mexe, sem mistura de foto com desenho |
+| Mesmo estilo, traço refinado | Aprovado | Antes havia "umas partes meio estranhas" |
+| Abertura apresentando o bicho | Aprovada | Ele quer algo "de cara", melhor que "vamos aprender sobre" |
+
+## Ordem de trabalho
+
+1. **Fontes e roteiro.** Uma ação com começo e fim diferentes em cada cena. Ele aprova.
+2. **Voz de todas as cenas, já com a voz final.** O desenho segue a palavra falada. Trocar a voz depois obriga a refazer os tempos.
+3. **Teste curto** (30 a 45 s) com a abertura, o parasita novo e a cena mais difícil. Ele aprova.
+4. **Animar o resto** em blocos de 3 ou 4 cenas, olhando uma folha de quadros por bloco.
+5. **Som**, exportação, conferência e entrega.
+
+Não pule o teste curto. Foi ele que mostrou cedo que o piloto estava no caminho errado.
+
+## Abertura
+
+**Fórmula (cerca de 11 s):** fato estranho no corpo de quem assiste → nome do bicho → promessa do vídeo.
+
+> Tem um verme que entra pela boca, passa pelo pulmão e vai morar no intestino. O nome dele é lombriga. E hoje você vai conhecer essa inquilina de ponta a ponta.
+
+**Na tela:** o percurso acontece enquanto é falado, depois surge o nome em letras grandes com o nome científico, e a câmera chega perto do bicho.
+
+**De onde veio:** falas iniciais dos vídeos mais vistos do assunto, lidas pelas legendas em 01/01/2027. As imagens não foram assistidas.
+
+| Vídeo | Visualizações | Como começa |
+|---|---|---|
+| [Kurzgesagt, ameba](https://www.youtube.com/watch?v=7OPg-ksxZ4Y) | 15,2 mi | Apresenta o vilão pelo nome e pelo poder |
+| [Kurzgesagt, doenças esquecidas](https://www.youtube.com/watch?v=qNWWrDBRBqk) | 13,3 mi | História chocante |
+| [TED-Ed](https://www.youtube.com/watch?v=g09BQes-B7E) | 4,8 mi | Pergunta em forma de enigma |
+| [Discovery Brasil, lombriga](https://www.youtube.com/watch?v=wTbMCVLB0Yc) | 2,7 mi | Direto no choque |
+| [SciShow](https://www.youtube.com/watch?v=ABeBqbBy2Lo) | 2,1 mi | Diz que você não mora sozinho no seu corpo |
+| [Chamo Gutiérrez, lombriga](https://www.youtube.com/watch?v=gmnTED4_vf8) | 1,4 mi | Apresenta aos 3 s e promete o trajeto |
+
+Nenhum dos lidos abre com "vamos aprender sobre". São poucos vídeos: serve de direção, não de prova.
+
+**Para o próximo parasita:** ache o fato mais estranho dele que tenha fonte e use a mesma fórmula com outra frase. Para pesquisar de novo: `apoio/aberturas/busca.py` (lista por visualizações) e `abre.py` (falas iniciais).
+
+## Estilo aprovado
+
+- **Livro ilustrado.** Fora do corpo: papel e cores quentes. Dentro do corpo: azul-petróleo.
+- **Ponto dourado = ovo ou infecção**, do começo ao fim do vídeo.
+- **Traço à mão que treme** 8 vezes por segundo. É o que tira a cara de imagem parada.
+- **Lente redonda turquesa** para mostrar o que está por dentro.
+- **Parasita fiel à anatomia,** sem olhos nem cara de gente. A lombriga não tem anéis, afina nas duas pontas e tem 3 lábios.
+- **Pessoas simples,** com cabelo, queixo e mãos bem resolvidos. É onde o olho percebe defeito primeiro.
+- **A palavra falada dispara a mudança na tela.** A imagem troca a cada poucos segundos.
+- **Passagem em círculo** ao entrar ou sair do corpo; corte seco no resto.
+- **Som acompanha a ação,** com trilha leve que fica mais funda dentro do corpo e abaixa durante a fala.
+
+## Peças que dá para reaproveitar
+
+Copie a pasta `teste-estilo` para o episódio novo, junto com `exporta.py` e `gera.py`, e troque só o necessário.
+
+| Arquivo | O que tem | No próximo parasita |
+|---|---|---|
+| `traco.js` | Traço, cores, câmera, pessoas, mãos, nuvem, árvore, lente, lombriga e ovo | Reaproveita quase tudo. Desenhe de novo o parasita (`verme`) e o ovo (`ovo`) |
+| `cenas.js` | Sala, rua, corpo com órgãos, intestino por dentro, pão, terra, copo, folha e a montagem | Corpo, intestino, rua e objetos servem. Troque a ordem e os tempos |
+| `abertura.js` | Percurso do ovo e letreiro com o nome | Troque o percurso, o nome (`NOME`) e os tempos |
+| `som.py` | Trilha e ruídos feitos por código, sem música de terceiros | As funções servem. Troque a lista de tempos |
+| `voz.py`, `voz_abertura.py` | Gravam a fala e guardam o segundo de cada palavra | Troque os textos e a voz |
+| `exporta.py` | Transforma a cena em vídeo ou em fotos de conferência | Igual |
+| `gera.py` | Exporta em 3 partes, junta com o som e confere | Igual |
+
+**Comandos**, dentro de `apoio`:
+
+```powershell
+cd teste-estilo; python som.py; cd ..
+python gera.py teste-estilo 43.95 teste-estilo/teste-estilo.mp4
+```
+
+Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode `python exporta.py fotos PASTA 1.5 4.2 7.8`.
+
+**Tempo medido:** 44 s de vídeo exportam em cerca de 2 minutos neste PC. Por essa conta, 4min30s levariam uns 12 minutos (estimativa).
+
+## Voz
+
+- **A do teste (Antônio) é provisória.** Para o EP01, Rafael escolheu `en-US-AndrewMultilingualNeural`, sem mudar velocidade nem tom. O roteiro de apoio pede a mesma voz do EP01.
+- Com o Andrew, escreva números e siglas por extenso, senão podem sair em inglês.
+- O gravador (edge-tts 7.4.3) fica em uma pasta temporária do Windows, `%TEMP%\atlas_voice_lib`. Se ela sumir: `python -m pip install --target "$env:TEMP\atlas_voice_lib" edge-tts==7.4.3`.
+- A versão 7.2.8, instalada no Python, dá erro 403. É a versão, não o serviço fora do ar.
+- Licença da voz para vídeo monetizado: pendente.
+
+## Erros desta vez e como evitar
+
+**Desenho**
+
+| O que aconteceu | O que fazer |
+|---|---|
+| Imagem pronta com um pedaço animado ficou falsa | Cena inteira no mesmo traço |
+| A lombriga formava uma ponta nas curvas fechadas | O contorno descarta pontos que caem dentro do próprio corpo (já está em `verme`) |
+| A lombriga nascia embolada | Fazer entrar já esticada, de fora da tela |
+| Letreiro com emenda visível quando o bicho atravessava a letra | Cortar a letra em duas partes alinhadas ao pixel |
+| Legenda colada no desenho, vapor na frente do rosto | Olhar a folha de quadros procurando sobreposição |
+| Cabeça sem cabelo ou queixo, mordida do pão em ziguezague | Ampliar pessoas, mãos e objetos antes de entregar |
+| Vídeo começava 0,3 s parado | A primeira ação começa no segundo zero |
+
+**Técnica**
+
+| O que aconteceu | O que fazer |
+|---|---|
+| Dois trechos com o mesmo nome quebraram a cena | Nomes únicos entre os arquivos e `node --check arquivo.js` depois de mexer |
+| Colocar a abertura no começo deslocou todos os tempos do desenho e do som | Contar o tempo de cada cena a partir do início dela |
+| Primeiro arquivo com 233 MB e cor fora do padrão | O `exporta.py` já sai leve e com a cor certa |
+| O teste de imagem parada não acusou nada porque o aviso estava escondido | Usar a conferência do `gera.py` |
+| As duas gravações tinham volumes diferentes | `fala()`, no `som.py`, iguala |
+| Eu disse que o gravador de voz estava bloqueado, e era só a versão antiga | Testar a outra versão antes de dizer que não dá |
+| `ConnectionResetError` durante a exportação | Inofensivo |
+
+## Ferramentas avaliadas
+
+- **Flow:** gasta crédito. Deixar para o episódio principal.
+- **Imagens do Codex:** ficaram boas e com anatomia coerente, mas misturadas com animação foram rejeitadas. Usam o limite da conta do ChatGPT.
+- **Stickman Video Director:** não instalada. Não achei sinal de código malicioso, mas traz 3 programas fechados que não deu para verificar, ocupa cerca de 1,3 GB e pesa para este PC. Ficaram só as ideias: palavra dispara a ação, traço à mão, som no tempo do gesto.
+
+## Antes de entregar
+
+- `gera.py` sem imagem parada, sem tela preta e com todos os quadros.
+- Folha de quadros olhada uma vez. Se ele disser que não precisa conferir, parar e entregar.
+- Dizer que o som foi medido, não ouvido.
+
+## Antes de publicar
+
+- Revisão por profissional de saúde: sinais, diagnóstico e tratamento.
+- Aviso de IA na tela. O teste ainda não tem.
+- Voz final e licença.
+- Autorização dele.

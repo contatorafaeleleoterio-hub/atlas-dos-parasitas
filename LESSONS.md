@@ -7,3 +7,9 @@
 O erro foi validar duração, áudio e decodificação sem conferir atuação. Antes de gerar em lote, assistir ao piloto sem som e comparar início, meio e fim. Se apenas o enquadramento mudar, reprovar. Conferir também a primeira fala e o encerramento contra as decisões mais recentes de Rafael.
 
 Créditos de imagem e de vídeo são diferentes. Se faltar saldo para a ação prevista, avisar Rafael antes de prosseguir. Não comprar créditos, trocar de conta por conta própria ou reduzir a entrega para fotos.
+
+## Vídeo animado de apoio
+
+Antes de fazer um vídeo animado por código, ler o [guia do vídeo animado](docs/guia-video-animado.md): estilo aprovado, fórmula de abertura, peças reaproveitáveis, erros e consertos. As lições desse formato ficam só lá.
+
+Três que valem para qualquer vídeo: teste curto aprovado antes do completo; voz final gravada antes de marcar os tempos do desenho; nada de imagem pronta com um pedaço animado.
