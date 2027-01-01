@@ -19,3 +19,7 @@ Para começar algo depois de um download, esperar o programa que baixa terminar,
 ## EP01 — Continuidade da alface
 
 Em c04-a, a palavra “muda” gerou uma planta genérica. Rafael pediu um pé de alface reconhecível. Em novas versões, manter a alface crespa ainda enraizada no canteiro e a mesma variedade na pia e no sanduíche.
+
+## Envio ao GitHub
+
+Antes de pedir o OK para enviar, listar os tipos de arquivo e o tamanho de todos os commits pendentes, inclusive os de outras sessões. Em 01/01/2027 o pedido dizia “código e texto”, mas um dos 21 commits levava 48 imagens (131 MB), e foi preciso pedir o OK de novo.
