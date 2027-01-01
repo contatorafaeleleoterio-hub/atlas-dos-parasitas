@@ -4,7 +4,7 @@ Como fazer a "ficha animada" de um parasita: quem é, onde vive, como se reprodu
 
 - **Modelo aprovado:** `videos/01-lombriga/apoio/teste-estilo/` (44 s: abertura + 7 trechos)
 - **Modelo de roteiro:** `videos/01-lombriga/apoio/roteiro-completo.md` (18 cenas, cada uma com fala, ação, texto na tela e fonte)
-- A pasta `apoio` está só no PC, fora do GitHub.
+- No GitHub estão o roteiro e o código. Vídeo, voz e imagens existem só no PC. Em outro computador, crie a pasta `teste-estilo/voz` e rode `voz.py`, `voz_abertura.py` e `som.py` antes de exportar.
 
 ## O que ele aprovou e o que rejeitou
 
