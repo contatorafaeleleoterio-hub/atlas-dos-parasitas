@@ -31,6 +31,7 @@ Regra de Rafael em 01/01/2027: daqui para frente, todo vídeo animado tem estas 
 | Abertura apresentando o bicho | Aprovada | Ele quer algo "de cara", melhor que "vamos aprender sobre" |
 | Vídeo completo da lombriga | Aprovado | "Ficou muito legal". Pediu início e fim iguais em todos e nenhuma citação da história do EP01 |
 | Início padrão com voz falando da sala e do vidro | Desenhos aprovados; voz e texto rejeitados | "Muito estranho". Ele quer suspense sem explicar nada, que sirva para todos e siga um formato já usado pelos mais vistos |
+| Início "Porta sem fala": 6 s, sem voz, só a placa e um "?" escritos | Mandado em vídeo em 01/01/2027, falta a resposta | Ele escolheu este entre 3 roteiros |
 
 ## Ordem de trabalho
 

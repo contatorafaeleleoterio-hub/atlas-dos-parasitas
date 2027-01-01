@@ -1,7 +1,7 @@
 # Roteiro padrão: início e fim da série sobre os parasitas
 
 **Regra de Rafael (01/01/2027):** daqui para frente, todo vídeo animado usa este início e este fim, sempre na ordem abaixo, e o vídeo precisa casar com o início.
-**Status:** no mesmo dia ele viu o primeiro teste, gostou dos desenhos do início e rejeitou a voz e o texto dele. Depois escolheu, entre 3 roteiros, o início "Porta sem fala". Falta ver em vídeo e aprovar. Dos detalhes do fim ele ainda não falou. Código em `videos/01-lombriga/apoio/serie/`.
+**Status:** no mesmo dia ele viu o primeiro teste, gostou dos desenhos do início e rejeitou a voz e o texto dele. Depois escolheu, entre 3 roteiros, o início "Porta sem fala". O vídeo com esse início foi feito no mesmo dia e mandado para ele: falta aprovar. Dos detalhes do fim ele ainda não falou. Código em `videos/01-lombriga/apoio/serie/`.
 **Vale para:** todos os vídeos animados que apresentam um parasita. Exemplo preenchido: lombriga.
 **Não vale para:** os vídeos de história, como o EP01. Se saírem, serão outra série do canal. Estes vídeos não citam casos nem episódios de lá.
 **Tempos:** estimados pelo ritmo medido da voz, 2,4 palavras por segundo. O tempo certo sai na gravação. No teste, o fim ficou com 20 s.
@@ -40,16 +40,16 @@ Sempre estas 4 partes, nesta ordem:
 
 | Tempo | Na tela | Som |
 |---|---|---|
-| 0 a 1 s | Porta de laboratório com a placa "Atlas dos Parasitas". A mão já está na maçaneta e gira | Trinco |
-| 1 a 2 s | A porta abre, a luz azul escapa e a câmera entra junto | Rangido; a música começa baixa |
-| 2 a 3,5 s | As luzes acendem: uma parede inteira de vidros, com os bichos se mexendo lá dentro | As 5 notas da marca |
-| 3,5 a 4,5 s | A câmera chega em um vidro só, em um lugar qualquer. A mão pega | A música para; uma batida grave |
-| 4,5 a 5,5 s | A tampa sai. O parasita do dia escorrega para fora e vem para a câmera | Tampa e deslize |
-| 5,5 a 6 s | A tela fecha em um círculo e abre na boca | Entra a abertura aprovada: "Tem um verme que entra pela boca…" |
+| 0 a 1 s | Porta de laboratório com a placa "Atlas dos Parasitas". A mão já está na maçaneta e gira | Corredor quieto e trinco |
+| 1 a 2,3 s | A porta abre e a câmera entra junto. As luzes acendem do meio para os lados | Rangido e as 5 notas da marca |
+| 2,3 a 3,8 s | Uma parede inteira de vidros, com os bichos se mexendo lá dentro. A câmera mergulha até um só | Vidros tinindo; a música acelera |
+| 3,8 a 4,5 s | A mão pega o vidro. A etiqueta tem só um "?" | A música para; uma batida grave |
+| 4,5 a 5,3 s | A tampa sai. O parasita do dia sobe pela boca do vidro | Tampa, deslize e bolhas |
+| 5,3 a 6 s | Ele vira de frente para a câmera e abre a boca. A tela abre de dentro dela para a boca da pessoa | Sopro crescendo e um gole; entra a abertura aprovada: "Tem um verme que entra pela boca…" |
 
 - **Na tela:** só o nome na placa da porta e um "?" na etiqueta do vidro. Nada de número, nome de sala ou gente passando.
 - **Não passar de 6 s:** os 3 vídeos mais vistos da amostra já começam falando.
-- **Muda por episódio:** só o parasita do vidro e o lugar onde a tela abre.
+- **Muda por episódio:** só o parasita do vidro, o jeito de ele vir para a câmera e o lugar onde a tela abre.
 - **Opções que ficaram de fora:** boca primeiro e porta depois; porta com boas-vindas. O texto das duas está no commit `91b21ff`.
 
 ---
@@ -151,10 +151,11 @@ Todo o resto é desenhado uma vez só: porta, mão, estante, luzes, notas e text
 
 ### Bloco 1 • Teste curto
 
-A primeira versão, de 44 s, foi feita e vista em 01/01/2027. Falta acertar o início:
+A primeira versão, de 44 s, foi feita e vista em 01/01/2027. A segunda, de 41 s, troca só o início e a fala do fim:
 
 1. Rafael escolheu a "Porta sem fala" em 01/01/2027.
-2. Refazer só o início, com os desenhos que já existem, e mandar o vídeo para ele.
+2. O vídeo com esse início foi mandado para ele no mesmo dia (`videos/01-lombriga/apoio/serie/teste-porta-sem-fala.mp4`, só no computador).
+3. Falta ele ver e aprovar.
 
 **Pronto quando:** a conferência não acusa erro nem trecho parado, e Rafael aprova o teste.
 

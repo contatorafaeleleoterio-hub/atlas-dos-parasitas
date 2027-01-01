@@ -48,24 +48,28 @@ def compasso(t,a,jeito,ate=99):  # jeito: 2 cheio, 1 fundo, 0 só o manto
         elif jeito==1 and k%2==0:poe(mus,q,marimba(a[[0,0,2,0,1,0,3,0][k]]+(12 if k==6 else 0)),.42)
         if jeito and k in(0,3,6):poe(mus,q,pizz(a[0]-12),.5)
 
-# ---------- início: quatro compassos que terminam no segundo exato em que a abertura começa
-d=cena('ini');C0=DUR['ini']-16*B
-for i,(a,j) in enumerate(((LAM,1),(FA,2),(SOL,2),(MI,1))):compasso(C0+i*4*B,a,j)
-leito(0,2.6,60,380,.1)
-p=d('porta');sopro(0,.3,500,2600,.1);estalo(p-.3,.05,1500,6000,.3);baque(p-.1,210,.3);estalo(p-.08,.06,900,5000,.4);range_(p,.82,.2);sopro(p+.1,1.5,120,1100,.16)
-c0,c1=d('porta')+.3,d('oito')-.1  # os mesmos tempos de acende() em inicio.js
-for i in range(27):q=c0+(c1-c0)*i/26;estalo(q,.045,1400,6500,.1);pop(q,250+19*i,.055);baque(q,70,.05)
-baque(c1+.02,80,.26);brilha(c1+.04,.07);pop(d('parasitas')-.02,620,.16)
-t=d('Todos');sopro(t-.3,1.3,160,2200,.26);marca(t+.05,MARCA,.3,.62)
-for i in range(13):tinido(t+.5+.13*i+.03*R.random(),90+int(9*R.random()),.05)
-sopro(t+.9,1.5,200,1500,.14)
-for i in range(4):pop(d('gente')-.25+.17*i,430+80*i,.26)
-u=d('um');sopro(u-.42,.5,300,1900,.18);baque(u-.02,150,.25);tinido(u,91,.26);desliza(u-.25,.4,420,150,.1)
-sopro(u+.1,.65,200,1500,.3);tinido(u+.66,86,.13);baque(u+.64,120,.25)
-s=d('sair');estalo(s-.02,.09,700,4500,.42);desliza(s,.16,240,620,.24);tinido(s+.08,88,.08);sopro(s+.1,.6,300,1800,.1)
-leito(s+.15,DUR['ini']+.1,70,480,.08);desliza(s+.3,1.15,170,360,.045);bolhas(s+.2,DUR['ini']-.2,12,v=.05)
-for i in range(6):estalo(s+.42+.2*i,.1,400,1800,.07)
-sopro(DUR['ini']-.62,.85,180,1900,.42)
+# ---------- início sem fala: dez tempos de .6 s até a abertura. A música nasce com a porta, para quando a mão pega o vidro e volta crescendo até a boca
+d=cena('ini');F=DUR['ini'];p,l,a,m,h,k=map(d,('porta','luz','acesa','mergulho','mao','tampa'))
+leito(-.4,p+.6,60,380,.14);estalo(.02,.06,700,3200,.2);baque(.02,120,.22)
+for i in range(5):estalo(.14+.13*i,.03,1800,6500,.07+.02*i)
+p0=d('trinco');estalo(p0-.02,.05,1500,6000,.42);baque(p0,210,.34);tinido(p0+.01,81,.06);range_(p,.8,.26);sopro(p+.05,1.5,120,1100,.22)
+poe(mus,0,manto(45,4.4),.24);poe(mus,p,manto(57,3.4),.14);marca(1.2,MARCA,.3,.62)
+for i in range(27):q=l+(a-l)*i/26;estalo(q,.045,1400,6500,.1);pop(q,250+19*i,.055);baque(q,70,.05)  # os mesmos tempos de acende() em inicio.js
+baque(a+.02,80,.34);brilha(a+.04,.08)
+for i in range(8):tinido(a+.05+.13*i+.03*R.random(),90+int(9*R.random()),.05)
+for i,(t,n) in enumerate(((2.4,57),(2.7,69),(3,72),(3.15,69),(3.3,76),(3.45,72),(3.6,79),(3.75,80))):poe(mus,t,marimba(n,.9),.34+.03*i)
+for t in(1.2,1.8,2.4,3,3.6):poe(mus,t,pizz(45),.5)
+sopro(m-.05,1.1,200,2400,.34);desliza(m,.95,150,440,.06)
+i,n=int(h*SR),int(.1*SR);mus[i:i+n]*=np.linspace(1,0,n);mus[i+n:]=0  # a mão pegou: silêncio na música
+q=tt(1.5);poe(fx,h-.01,np.minimum(q/.004,1)*(np.sin(6.283*(54*q+1.4*(1-np.exp(-q*12))))*np.exp(-q*4)+.6*np.sin(6.283*109*q)*np.exp(-q*5)),.42)
+tinido(h,86,.26);estalo(h,.06,900,5000,.26);leito(h,F+.3,70,420,.1);sopro(h+.1,.6,200,1500,.24);bolhas(h+.15,k,5,v=.06);pop(h+.34,470,.28);baque(4.2,58,.34)
+estalo(k-.02,.09,700,4500,.5);desliza(k,.16,240,620,.34);tinido(k+.08,88,.12);sopro(k+.05,.5,300,1800,.14)
+desliza(k+.15,.7,150,330,.1);bolhas(k+.1,k+.85,10,v=.08)
+for i in range(6):estalo(k+.25+.12*i,.08,400,1800,.1)
+poe(mus,k,manto(52,3),.3);poe(mus,4.8,manto(53,2.4),.16);poe(mus,4.8,pizz(40),.5);poe(mus,5.4,pizz(40),.6);poe(mus,5.7,pizz(41),.6)
+sopro(5.02,.66,180,1600,.42);desliza(5.06,.52,120,430,.14);desliza(5.36,.3,260,110,.18);bolhas(5.3,5.8,9,f=160,df=240,v=.12)
+sopro(F-.5,.6,160,2000,.6);desliza(5.7,.12,130,390,.34);desliza(5.85,.1,120,330,.26)  # engole a tela
+
 # ---------- cartão do teste
 cena('cartao');sopro(-.05,.5,300,1900,.14);poe(mus,.05,manto(57,1.9),.2);poe(mus,.1,pizz(45),.5);poe(mus,1,pizz(52),.4)
 
@@ -104,9 +108,10 @@ def le(c):w=wave.open(c);return np.frombuffer(w.readframes(w.getnframes()),np.in
 v,q=le('voz/fala.wav');v=np.interp(np.arange(N)/SR,np.arange(len(v))/q,v,left=0,right=0)
 v/=abs(v).max();e=np.convolve(np.abs(v)[::48],np.ones(180)/180,'same');e=np.interp(np.arange(N),np.arange(len(e))*48,np.minimum(e/.06,1))
 fim=np.minimum(1,(N-np.arange(N))/(SR*1.2));voz=.80*v*fim;resto=(mus[:N]/abs(mus).max()*(.30-.15*e)+fx[:N]*(.62-.2*e))*fim
+resto[:round(INI['abertura']*SR)]*=1.55  # sem voz por cima, a trilha e os ruídos do início sobem
 # a abertura pronta: troca inteira nos 12,75 s dela e passa em 0,1 s para o cartão
 i,n=round(INI['abertura']*SR),round(DUR['abertura']*SR);k=int(.1*SR);ab=le('../completo/voz/teste.wav')[0][:n+k].copy();ab[n:]*=np.linspace(1,0,k)
-s=np.tanh((voz+resto)*1.05)*.93/np.tanh(1.05);dentro=np.ones(N);dentro[i:i+n]=0;dentro[i+n:i+n+k]=np.linspace(0,1,k);s=s*dentro;s[i:i+n+k]+=ab
+s=np.tanh((voz+resto)*1.05)*.93/np.tanh(1.05);dentro=np.ones(N);dentro[i:i+n]=0;dentro[i-2880:i]=np.linspace(1,0,2880);dentro[i+n:i+n+k]=np.linspace(0,1,k);s=s*dentro;s[i:i+n+k]+=ab
 o=wave.open('voz/teste.wav','wb');o.setnchannels(1);o.setsampwidth(2);o.setframerate(SR);o.writeframes((s*32767).clip(-32767,32767).astype(np.int16).tobytes());o.close()
 # conferência: quanto a voz fica acima do resto e o volume geral de cada trecho
 db=lambda q:20*np.log10(np.sqrt(np.mean(q*q))+1e-9);print('pico %.2f  duração %.3f s'%(abs(s).max(),N/SR))

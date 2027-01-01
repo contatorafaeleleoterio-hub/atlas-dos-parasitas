@@ -21,7 +21,7 @@ function devolve(t){if(t>GUARDA+.5)return;const k=1-passa(t,GUARDA-.5,GUARDA),v=
   const pinca=()=>{if(r<1)em(200*e+190*r,-133-170*e-150*r,1,.55*r,()=>{if(t<GUARDA){x.translate(0,133);rolha();x.translate(0,-133)}luvaPinca()})};
   if(t>=GUARDA){pinca();return}
   if(h<1){x.save();x.translate(-190*h,150*h);luvaAtras();x.restore()}
-  vidro('lombriga',f,{tampa:0,tremula:1.8*Math.sin(t*9)*(1-passa(t,.9,2.2)),dentro:()=>lombrigaAnda(f,d,t,1)});
+  vidro('lombriga',f,{tampa:0,tremula:1.8*Math.sin(t*9)*(1-passa(t,.9,2.2)),dentro:()=>lombrigaAnda(f,d,t)});
   t<F.nome-.06?ficha(1-passa(t,F.nome-.2,F.nome-.06),f):ficha(pula(t,F.nome-.06,.32)*(1-passa(t,GUARDA-.2,GUARDA)),f,'Lombriga','Ascaris lumbricoides');
   if(h<1){x.save();x.translate(-190*h,150*h);luvaFrente();x.restore()}pinca()}))}
 

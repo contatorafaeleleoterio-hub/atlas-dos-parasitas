@@ -1,4 +1,4 @@
-"""Grava as falas do início e do fim padrão com a voz do canal e guarda o segundo de cada palavra.
+"""Grava a fala do fim padrão com a voz do canal e guarda o segundo de cada palavra. O início não tem fala: os tempos dele estão em ACONTECE.
 Uso, dentro desta pasta: python voz.py   (fala já gravada é pulada; para refazer uma, apague o .mp3 e o .json dela)
 Lê as falas de docs/roteiro-abertura-e-fim.md. Gera voz/fala.wav, voz/falas.json e marcas.js."""
 import asyncio,json,os,pathlib,re,subprocess,sys,wave
@@ -6,7 +6,8 @@ import numpy as np
 sys.path.insert(0,os.path.join(os.environ['TEMP'],'atlas_voice_lib'))
 import edge_tts
 A=pathlib.Path(__file__).resolve().parent;V=A/'voz';SR=24000;VOZ='en-US-AndrewMultilingualNeural'
-PARTES={'ini':('A',.3,.45),'fim':('F',.35,5.0)} # letra dos blocos no roteiro, silêncio antes e depois
+PARTES={'fim':('F',.35,5.0)} # letra dos blocos no roteiro, silêncio antes e depois
+INICIO,ACONTECE=6.0,[[.82,'trinco'],[.95,'porta'],[1.25,'luz'],[2.3,'acesa'],[2.8,'mergulho'],[3.85,'mao'],[4.5,'tampa']] # início sem fala: o desenho e o som leem estes segundos
 ABERTURA,CARTAO=12.75,1.75 # a abertura aprovada entra inteira; o cartão só existe no teste
 def texto(letra):
     s=(A.parents[3]/'docs/roteiro-abertura-e-fim.md').read_text('utf8')
@@ -25,15 +26,14 @@ async def grava(k,txt):
     sys.exit(f'Não gravou {k}. Rode de novo.')
 async def todas():
     for k,(l,_,_) in PARTES.items():await grava(k,texto(l))
-asyncio.run(todas());t,cenas,marcas,sons=0,[],{},[]
+asyncio.run(todas());t,cenas,marcas,sons=0,[],{'ini':ACONTECE},[]
+for c,d in(('ini',INICIO),('abertura',ABERTURA),('cartao',CARTAO)):cenas.append([c,round(t,4),d]);sons.append(np.zeros(round(d*SR)));t+=d
 for k,(_,antes,depois) in PARTES.items():
     pal=json.loads((V/f'{k}.json').read_text('utf8'))
     y=np.frombuffer(subprocess.check_output(['ffmpeg','-loglevel','error','-i',str(V/f'{k}.mp3'),'-ar',str(SR),'-ac','1','-f','s16le','pipe:1']),'<i2').astype(float)
     y=y[:int((pal[-1][0]+pal[-1][1]+.15)*SR)];n=1200;y[-n:]*=np.linspace(1,0,n)
     d=round((antes+len(y)/SR+depois)*24)/24;q=np.zeros(round(d*SR));i=int(antes*SR);q[i:i+len(y)]=y
     marcas[k]=[[round(antes+a,2),p] for a,_,p in pal];cenas.append([k,round(t,4),round(d,4)]);sons.append(q);t+=d
-    if k=='ini':
-        for c,d in(('abertura',ABERTURA),('cartao',CARTAO)):cenas.append([c,round(t,4),d]);sons.append(np.zeros(round(d*SR)));t+=d
 with wave.open(str(V/'fala.wav'),'wb') as w:w.setparams((1,2,SR,0,'NONE','NONE'));w.writeframes(np.concatenate(sons).astype('<i2').tobytes())
 (V/'falas.json').write_text(json.dumps({'cenas':cenas,'marcas':marcas},ensure_ascii=False),'utf8')
 (A/'marcas.js').write_text('// Gerado por voz.py. TRECHOS: nome, início e duração. DITAS: segundo de cada palavra, contado do início do trecho.\nconst TRECHOS='+json.dumps(cenas)+';\nconst DITAS='+json.dumps(marcas,ensure_ascii=False)+';\n','utf8')
