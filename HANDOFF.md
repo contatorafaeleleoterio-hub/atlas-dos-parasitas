@@ -1,15 +1,10 @@
 # Handoff — Atlas dos Parasitas — 01/01/2027
 
-**Status** — Pré-produção do EP01 (lombriga). Nada publicado, nenhum crédito gasto. O vídeo e a miniatura ainda não existem.  
-**Feito nesta sessão** — Falas refinadas e organizadas pelos 48 takes, título novo, ficha científica na cena 14, texto da miniatura trocado para "CASO REAL / 12,5 CM", folha de publicação pronta e aviso no começo do roteiro.  
-**O que vale** — [Roteiro](videos/01-lombriga/roteiro.md), 24 cenas, 10min40s. As [4 páginas de imagens](videos/01-lombriga/imagens/) são só guia visual: texto diferente nelas não conta e elas não precisam ser refeitas por isso (ordem do Mestre, 01/01/2027).  
-**Publicação** — [Folha do YouTube](videos/01-lombriga/publicacao-youtube.md): título, descrição, tags, configurações e teste de títulos prontos para colar. Conferir os capítulos com o vídeo final.  
-**Regra do Mestre** — Usar somente esse roteiro. Versões antigas foram apagadas por ordem dele: não recuperar do Git, não citar, não guardar cópia. A tabela "O que mudou na V1" fala do texto apagado: ignorar. Os códigos T01 a T49 dela não são os números dos quadros.  
-**Conferido** — Os dois casos batem com os artigos originais. Ciclo, tempos e medidas batem com a [pesquisa](docs/pesquisa-lombriga-fontes.md). Fontes 7 a 13 do roteiro não foram reabertas, menos a 10.  
-**Onde parou** — Roteiro e folha de publicação prontos. Falta ler em voz alta e passar por profissional de saúde.  
-**Só se gerar os quadros em alta** — Quadro 01: a sombra deve terminar em 12,5, não perto do 13. Quadro 40: vermes lisos, sem marcas que pareçam anéis. As páginas têm cerca de 1254 × 1254, pouco para vídeo 16:9.  
-**Sequência de execução** — 1. Gravar e conferir a narração. 2. Criar os quadros individuais em alta resolução (16:9), usando as pranchas como referência e a narração para definir os cortes. 3. Confirmar custo e autorização e enviar ao Flow os quadros que precisam de movimento.
-**Não revisado** — `videos/01-lombriga/preparacao-flow.md` apareceu na pasta, não foi feito nesta sessão e está fora do Git. Perguntar ao Mestre antes de usar ou apagar.  
-**Regras que continuam** — Tratamento só por princípio ativo. Sem inventar. Flow só com custo confirmado e autorização. Ver [contexto](CONTEXTO_DO_PROJETO.md). Este repositório é público.  
-**Arquivos tocados** — `HANDOFF.md` e, em `videos/01-lombriga`, `roteiro.md`, `README.md` e `publicacao-youtube.md`.  
-**Retomar com:** abrir a sessão nesta pasta (`#03_atlas_dos_parasitas`) e escrever "continuar".  
+**Status** — Pré-produção do EP01 (lombriga). Rafael aprovou o [plano de produção](videos/01-lombriga/plano-de-producao.md). O episódio completo e a miniatura seguem pendentes.
+**Feito nesta sessão** — Plano salvo e metadados conferidos das duas prévias locais de 14 s, ambas em 960 × 540 com faixa de áudio. A voz, a imagem e a correspondência com o roteiro aguardam avaliação.
+**Próximo passo com “continuar”** — Assistir à [abertura narrada](videos/01-lombriga/abertura-narrada.mp4) e à [investigativa](videos/01-lombriga/abertura-investigativa.mp4). Comparar com o take 01 do [roteiro vigente](videos/01-lombriga/roteiro.md), verificar voz, pausa e marca de 12,5 cm e apresentar a melhor base a Rafael.
+**Depois da abertura** — Gravar por cena e montar o primeiro corte com as [quatro pranchas](videos/01-lombriga/imagens/). Só depois finalizar os quadros individuais em 16:9. No quadro 40, conferir o corpo liso, sem marcas de anéis.
+**Fonte vigente** — Usar somente o roteiro atual, com 24 cenas, 48 takes e previsão de 10min40s. As pranchas são guia visual. Ignorar a tabela de alterações da V1 e não recuperar, citar ou copiar roteiros apagados.
+**Revisão pendente** — Fazer leitura em voz alta e obter revisão por profissional de saúde. Os dois casos já foram conferidos com os artigos originais. Das fontes 7 a 13, apenas a 10 foi reaberta. Tratamento só por princípio ativo.
+**Autorizações** — Confirmar custo e autorização antes do Flow. Consultar Rafael antes de usar ou apagar `videos/01-lombriga/preparacao-flow.md`. A [folha do YouTube](videos/01-lombriga/publicacao-youtube.md) está pronta para ajustar os capítulos após a montagem. Publicação depende de autorização.
+**Arquivos da sessão** — `HANDOFF.md` e `videos/01-lombriga/plano-de-producao.md`. As duas prévias estão disponíveis localmente, fora do Git. Repositório público.
