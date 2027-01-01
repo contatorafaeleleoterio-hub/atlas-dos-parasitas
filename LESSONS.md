@@ -13,3 +13,7 @@ Créditos de imagem e de vídeo são diferentes. Se faltar saldo para a ação p
 Antes de fazer um vídeo animado por código, ler o [guia do vídeo animado](docs/guia-video-animado.md): estilo aprovado, fórmula de abertura, peças reaproveitáveis, erros e consertos. As lições desse formato ficam só lá.
 
 Três que valem para qualquer vídeo: teste curto aprovado antes do completo; voz final gravada antes de marcar os tempos do desenho; nada de imagem pronta com um pedaço animado.
+
+## EP01 — Continuidade da alface
+
+Em c04-a, a palavra “muda” gerou uma planta genérica. Rafael pediu um pé de alface reconhecível. Em novas versões, manter a alface crespa ainda enraizada no canteiro e a mesma variedade na pia e no sanduíche.
