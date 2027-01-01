@@ -1,6 +1,8 @@
 # Atlas dos Parasitas  •  Episódio 01
 # Ela mexia na terra sem luvas. Algo crescia dentro dela.
 
+**AVISO · O que vale é este documento.** Em 1º de janeiro de 2027 mudaram o título, as falas e o texto da miniatura. As 4 páginas de imagens foram feitas antes disso e não foram alteradas. Elas servem só como guia visual. Se algum texto escrito nelas for diferente daqui, vale o que está aqui. Não é preciso refazer as páginas por causa do texto.
+
 **Roteiro de gravação e direção visual · V2 · 31 de dezembro de 2026 · Falas ajustadas e organizadas por take em 1º de janeiro de 2027**  
 Documentário de suspense para público geral. Janela de montagem de 10min40s. Testar a 145 palavras por minuto, reservando as pausas mais longas para os atos I e II. Só os trechos em bloco de citação são narrados, sem as indicações entre colchetes. Cada fala está abaixo do número e da legenda do take dela, de 01 a 48. Se um plano pedir imagem que não existe nos 48 takes, vale o take. Os números entre colchetes remetem às fontes no fim.
 
