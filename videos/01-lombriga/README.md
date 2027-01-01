@@ -1,12 +1,14 @@
 # Comece aqui · EP. 01 · O mistério dos 12,5 cm
 
+**Trabalho atual: imagens individuais da V3.** Siga [prompts/imagens-v3.md](prompts/imagens-v3.md), começando só pelo lote 1. O resto deste arquivo trata das páginas em grade, que já estão prontas.
+
 Guia para o agente que gera as páginas do storyboard no ChatGPT.
-Se o Rafael mandou só o link deste arquivo, **as 4 páginas já estão prontas: não gere nenhuma de novo.** Pergunte o que ele quer fazer. As instruções abaixo só valem se ele pedir para refazer uma página.
+Se o Rafael mandou só o link deste arquivo, **as 4 páginas já estão prontas: não gere nenhuma de novo.** Faça o trabalho atual, indicado acima. As instruções abaixo só valem se ele pedir para refazer uma página.
 
 ## O projeto
 
 Storyboard cinematográfico do primeiro vídeo do canal Atlas dos Parasitas: 48 quadros em 4 páginas de 12. Depois, cada quadro vira cena de vídeo no Google Flow.
-O planejamento está fechado. Não reinicie, não mude a ordem dos quadros e não reescreva as legendas.
+O planejamento está fechado. Não reinicie, não mude a ordem dos quadros e não reescreva as legendas. Isso vale para as páginas de imagens. A ordem no vídeo é a do [roteiro](roteiro.md).
 
 ## Situação das páginas
 

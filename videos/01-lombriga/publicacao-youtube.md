@@ -60,20 +60,21 @@ COMO PREVENIR
 
 CAPÍTULOS
 00:00 O verme de 12,5 cm
-00:34 Três amostras sem nenhum ovo
-01:21 Como se pega lombriga
-02:41 Do intestino aos pulmões
-03:37 De volta pela garganta
-04:03 O que a lombriga come
-04:35 200 mil ovos por dia
-05:01 Por que o exame deu negativo
-05:30 O DNA revela o parasita
-06:28 O caso do rapaz de 18 anos
-07:49 Sinais de urgência
-08:17 Sintomas de lombriga
-08:50 Tratamento
-09:42 Como prevenir
-10:12 A última pista
+00:21 Três exames e nenhum ovo
+00:38 Os sintomas que não combinavam
+01:17 Como se pega lombriga
+02:42 Do intestino aos pulmões
+03:43 De volta pela garganta
+04:13 O tamanho da lombriga
+04:44 O que a lombriga come
+05:03 200 mil ovos por dia
+05:52 O caso do rapaz de 18 anos
+07:26 Sinais de urgência
+07:56 Sintomas de lombriga
+08:22 Tratamento
+08:54 Como prevenir
+09:40 Por que o exame deu negativo
+11:11 A última pista
 
 SOBRE OS CASOS
 Os dois casos são reais e foram publicados em revistas médicas. Não se sabe por onde o parasita entrou no primeiro caso, nem se ele causou todos os sintomas. São casos incomuns e não mostram a frequência dessas complicações.
@@ -154,7 +155,7 @@ Precisa dos “recursos avançados”. Conferir em Configurações, Canal, Quali
 
 - [ ] Vídeo final montado e assistido inteiro.
 - [ ] Capítulos conferidos com o tempo do vídeo final. Os de agora seguem o roteiro.
-- [ ] Ficha científica aparece na cena 14.
+- [ ] Ficha científica aparece na cena 10.
 - [ ] Miniatura pronta e legível em tamanho pequeno.
 - [ ] Revisão por profissional de saúde.
 - [ ] “Uso de IA” marcado como Sim.
