@@ -1,5 +1,4 @@
 // Início padrão da série, sem fala: porta, parede de vidros, vidro escolhido, parasita vindo para a câmera. Tempo contado do começo do trecho.
-const quando=(n,p,k=0)=>DITAS[n].filter(d=>d[1]==p)[k][0]; // segundo da palavra (fim) ou do acontecimento (início)
 const I={fim:TRECHOS[0][2]};for(const[s,n]of DITAS.ini)I[n]=s;
 const FUGA=[940,500],VAO=[640,60,600,950],FOLHA=document.createElement('canvas'),KF=1.7;
 const naPorta=(u,v,a)=>{const s=1/(1+u*Math.sin(a)/1150);return[FUGA[0]+(VAO[0]+u*Math.cos(a)-FUGA[0])*s,FUGA[1]+(VAO[1]+v-FUGA[1])*s,s]}; // ponto da porta aberta no ângulo a
@@ -15,18 +14,21 @@ function pintaPorta(t,desce){const g=[x,E];FOLHA.width=600*KF;FOLHA.height=950*K
  forma(caixa(66,392,468,112,10),PETRO,{w:5,s:[-8,-9]});tinta(caixa(78,404,444,88,6),2.4,OURO,true);escrita('Atlas dos Parasitas',300,464,42,OURO);
  forma(caixa(522,520,42,150,12),LATAO,{w:4,s:[-7,-6]});cheia(oval(543,640,6),TINTA);em(543,566,1,-desce,()=>cano(reta([[0,0],[-168,0]]),27,LATAO,{l:4,luz:.5}));[x,E]=g}
 
-function corredor(t){const g=I.porta+.12,a=1.47*passa(t,I.porta-.02,I.porta+.86),desce=.45*passa(t,-.12,I.trinco)*(1-passa(t,I.porta+.3,I.porta+.5)),z=t<g?mix(1.55,1.68,passa(t,-.6,g)):1.68*Math.pow(5.6/1.68,passa(t,g,g+1.13)),c=passa(t,0,g+.6);if(z>5.5)return;
- cam(mix(1006,FUGA[0],c),mix(492,FUGA[1],c),z,()=>{
+function corredor(t){const g=I.porta+.12,c=passa(t,0,g+.6);pintaCorredor(t,{a:1.47*passa(t,I.porta-.02,I.porta+.86),desce:.45*passa(t,-.12,I.trinco)*(1-passa(t,I.porta+.3,I.porta+.5)),
+ z:t<g?mix(1.55,1.68,passa(t,-.6,g)):1.68*Math.pow(5.6/1.68,passa(t,g,g+1.13)),cx:mix(1006,FUGA[0],c),cy:mix(492,FUGA[1],c),luz:passa(t,I.porta,I.porta+.7),mao:passa(t,I.porta+.42,I.porta+.95)})}
+// a: ângulo da porta (0 fechada); desce: alavanca; luz: o que escapa da sala; mao: 0 na alavanca, 1 fora da tela. O fim usa a mesma porta
+function pintaCorredor(t,{z,cx,cy,a,desce,luz,mao}){if(z>5.5)return;
+ cam(cx,cy,z,()=>{
   pintaPorta(t,desce);const n=a<.005?1:80;for(let i=0;i<n;i++){const u=600*i/n,v=600*(i+1)/n,[X]=naPorta(u,0,a),[Z]=naPorta(v,0,a),[,Y,s]=naPorta((u+v)/2,0,a);x.drawImage(FOLHA,u*KF,0,(v-u)*KF,950*KF,X,Y,Z-X+(n>1?.6:0),950*s)}
   if(n>1){const q=[[0,0],[600,0],[600,950],[0,950]].map(([u,v])=>naPorta(u,v,a));x.fillStyle=`rgba(5,26,32,${.5*a/1.47})`;x.beginPath();q.forEach(([X,Y])=>x.lineTo(X,Y));x.fill()}
   // parede do corredor com o vão recortado
   x.save();x.beginPath();x.rect(-1500,-1500,5000,5000);x.rect(...VAO);x.clip('evenodd');
   x.fillStyle='#ead9b4';x.fillRect(-1500,-1500,5000,5000);x.fillStyle='#6fa39b';x.fillRect(-1500,600,5000,3000);x.fillStyle='#3f6f6a';x.fillRect(-1500,588,5000,14);
   forma(caixa(396,210,180,300,5),'#f6ecd2',{w:4.5,s:[-8,-9]});silhueta(486,484,.5,0,'#c98b6a',{t});
-  const k=passa(t,I.porta,I.porta+.7);if(k>0){x.globalAlpha=k*.6;halo(FUGA[0],FUGA[1],880,1,'130,236,226');x.globalAlpha=1}x.restore();
+  if(luz>0){x.globalAlpha=luz*.6;halo(FUGA[0],FUGA[1],880,1,'130,236,226');x.globalAlpha=1}x.restore();
   const[X,Y,w,h]=VAO;for(const o of[[[X-38,Y-38],[X+w+38,Y-38],[X+w+38,Y],[X-38,Y]],[[X-38,Y-2],[X,Y-2],[X,Y+h],[X-38,Y+h]],[[X+w,Y-2],[X+w+38,Y-2],[X+w+38,Y+h],[X+w,Y+h]]])forma(reta(o,1),'#7d4429',{w:5,s:[-7,-6]});
-  // a mão já começa na alavanca: desce, empurra a porta e solta
-  const[mx,my,ms]=naPorta(452,566+80*Math.sin(desce)+4,a),s=passa(t,I.porta+.42,I.porta+.95);em(mx+s*260,my+s*640,1.42*ms,1.3-.16*desce,luvaPunho)})}
+  // no início a mão já começa na alavanca: desce, empurra a porta e solta
+  const[mx,my,ms]=naPorta(452,566+80*Math.sin(desce)+4,a);em(mx+mao*260,my+mao*640,1.42*ms,1.3-.16*desce,luvaPunho)})}
 
 // --- a parede inteira e o mergulho até o vidro escolhido
 const FILAS=26,acende=c=>mix(I.luz,I.acesa,Math.abs(c-FILAS)/FILAS);
@@ -35,7 +37,7 @@ function parede848(t){const k=passa(t,I.mergulho,I.mao-.15),q=(1-k)*Math.pow(.36
 
 // --- o vidro na mão. Medidas do vidro; zero no meio da base
 function ficha(q,f,nome,sub){if(q<=0)return;const L=lin();risco([[28,-121],[42,-127],[56,-112]],L*.9,'#8a6a44');em(48,-120,q,.05+.03*Math.sin(GIRO*f),()=>{forma(reta([[8,0],[92,0],[92,48],[-2,48],[-2,10]],1),PAPEL,{w:L,s:[-3,-3.6]});anel(7.5,9.5,2.4,L*1.1,TINTA);
- if(nome){x.textAlign='center';x.fillStyle=TINTA;x.font='700 14.4px "Segoe Print"';x.fillText(nome,51,20);x.font='italic 400 7.6px Georgia';x.fillText(sub,46,31);x.font='700 7.6px "Segoe Print"';x.fillStyle='#a8452f';x.fillText('1 de 848',46,43)}
+ if(nome){x.textAlign='center';x.fillStyle=TINTA;x.font='700 14.4px "Segoe Print"';x.fillText(nome,51,25);x.font='italic 400 7.6px Georgia';x.fillText(sub,46,38)}
  else{x.textAlign='center';x.fillStyle=TINTA;x.font='700 40px "Segoe Print"';x.fillText('?',46,38)}})}
 // pontos de um caminho entre duas distâncias medidas sobre ele
 const fatia=(o,a,b,n)=>{const m=[0];for(let i=1;i<o.length;i++)m.push(m[i-1]+Math.hypot(...o[i].map((v,k)=>v-o[i-1][k])));return[...Array(n+1)].map((_,i)=>{const s=Math.max(0,Math.min(m[m.length-1]-.01,a+(b-a)*i/n));let l=0,h=m.length-1;while(h-l>1){const c=(l+h)>>1;m[c]<=s?l=c:h=c}const u=(s-m[l])/(m[h]-m[l]||1);return[...o[l].map((v,k)=>mix(v,o[h][k],u)),s]})};

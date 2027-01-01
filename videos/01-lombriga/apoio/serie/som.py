@@ -1,7 +1,7 @@
-# trilha e ruídos do início e do fim padrão, tudo gerado por código; junta com voz/fala.wav -> voz/teste.wav
+# trilha e ruídos do início e do fim padrão, tudo gerado por código e sem nenhuma voz -> voz/teste.wav
 # instrumentos copiados de ../completo/som.py. A abertura aprovada entra pronta, sem nenhuma mudança.
 import json,numpy as np,wave
-J=json.load(open('voz/falas.json',encoding='utf8'));INI={c:i for c,i,_ in J['cenas']};DUR={c:d for c,_,d in J['cenas']}
+M=open('marcas.js',encoding='utf8').read();pega=lambda n:json.loads(M.split('const '+n+'=')[1].split(';')[0]);TR,DITAS=pega('TRECHOS'),pega('DITAS');INI={c:i for c,i,_ in TR};DUR={c:d for c,_,d in TR}
 SR=48000;D=sum(DUR.values());N=round(SR*D);R=np.random.default_rng(3)
 mus=np.zeros(N+SR*4);fx=np.zeros(N+SR*4)
 Z=lambda t:t  # leva o tempo contado no trecho para o tempo do vídeo
@@ -37,7 +37,7 @@ def marca(t,notas,passo,v):
     for i,m in enumerate(notas):poe(mus,t+passo*i,marimba(m,1.6),v);poe(mus,t+passo*i,marimba(m+12,1),v*.3)
 def cena(c):
     global Z;Z=lambda t,i=INI[c]:i+t
-    return lambda p,n=0:[t for t,q in J['marcas'][c] if q==p][n]
+    return lambda p,n=0:[t for t,q in DITAS[c] if q==p][n]
 LAM,FA,SOL,MI=[57,60,64,69],[53,57,60,65],[55,59,62,67],[52,56,59,64];B=.6;DES=[0,2,1,3,2,1,3,2]
 def compasso(t,a,jeito,ate=99):  # jeito: 2 cheio, 1 fundo, 0 só o manto
     poe(mus,t,manto(a[0]-12 if jeito<2 else a[0],4*B+.5),.16 if jeito else .22)
@@ -73,49 +73,35 @@ sopro(F-.5,.6,160,2000,.6);desliza(5.7,.12,130,390,.34);desliza(5.85,.1,120,330,
 # ---------- cartão do teste
 cena('cartao');sopro(-.05,.5,300,1900,.14);poe(mus,.05,manto(57,1.9),.2);poe(mus,.1,pizz(45),.5);poe(mus,1,pizz(52),.4)
 
-# ---------- fim: seis compassos até o nome do canal, e a assinatura ao contrário
-d=cena('fim');T=d('Até')+1.2;C0=T-24*B
-compasso(C0-4*B,MI,0)
-for i,(a,j) in enumerate(((LAM,1),(FA,2),(SOL,1),(LAM,2),(FA,2),(MI,2))):compasso(C0+i*4*B,a,j)
-marca(T,MARCA[::-1],.3,.62);poe(mus,T,manto(57,4.6),.24);poe(mus,T,pizz(45),.6)
-for i,m in enumerate((57,64,69,72)):poe(mus,T+2.1+.3*i,marimba(m,1.6),.24)
-n,f,o,s7,q=d('lombriga'),d('Faltam'),d('oitocentos'),d('sete'),d('Qual');G=f-.24
+# ---------- fim sem fala: quatro compassos até a porta bater; depois a assinatura ao contrário, uma nota para cada pedaço do nome que acende, e o acorde final
+A=-.1417;i,n=round((INI['fim']+A)*SR),int(.06*SR)  # a música do fim entra antes do desenho, no tempo certo do conteúdo
+for f in(mus,fx):f[i-n:i]*=np.linspace(1,0,n);f[i:]=0  # o que vinha antes para aqui
+d=cena('fim');p,n,g,q,c,s,b=map(d,('tampa','nome','guarda','pergunta','comenta','sai','bate'))
+for i,(a,j) in enumerate(((LAM,1),(FA,2),(SOL,2),(MI,2))):compasso(A+i*4*B,a,j,b-.5)
 leito(-.05,1.35,70,480,.16);desliza(.02,1.05,380,150,.12);bolhas(0,1.3,12,v=.1);pop(1.16,300,.22)
 for i in range(4):estalo(.1+.2*i,.1,400,1800,.1)
-sopro(.95,.5,300,1900,.1);baque(1.42,130,.28);estalo(1.42,.07,700,4500,.24);tinido(1.44,88,.08)
+sopro(p-.47,.5,300,1900,.1);baque(p,130,.28);estalo(p,.07,700,4500,.24);tinido(p+.02,88,.08)
 sopro(n-.24,.25,500,2600,.14);baque(n-.02,170,.34);estalo(n-.02,.06,900,5000,.3)
-sopro(G-.5,.55,200,1500,.28);baque(G,150,.34);tinido(G,91,.24);brilha(G+.08,.1)
-sopro(G+.1,1.7,140,1500,.18);pop(f,430,.22);pop(o-.05,520,.2)
-for i in range(9):tinido(G+.5+.13*i,92+int(7*R.random()),.035)
-baque(s7+.1,95,.22);pop(s7+.1,760,.15);estalo(s7+.09,.07,900,5000,.14)
-desliza(q-.36,.42,300,70,.2);baque(q-.04,210,.24);estalo(q-.04,.05,1500,6000,.38);leito(q,d('oxiúro')-.3,60,360,.16);pop(q+.02,470,.24)
-for i in range(4):sopro(q+.25+.75*i,.7,250,1400,.13)
-for i in range(11):pop(q+.3+.26*i+.1*R.random(),300+260*R.random(),.08)
-sopro(d('oxiúro')-.75,.8,160,1500,.26)
-for i,w in enumerate(('oxiúro','piolho','giárdia')):
-    a=d(w);tinido(a-.2,93+i,.16);sopro(a-.02,.55,240,1900,.15);poe(fx,a+.36,marimba((69,72,76)[i],1),.16);pop(a+.36,520+120*i,.18);baque(a+.48,140,.1)
-x0=d('Deixa');sopro(x0-.1,.7,200,1600,.22);pop(x0+.44,560,.3)
-for i in range(3):pop(x0+.55+.22*i,520+120*i,.24)
-a=d('Até')
-for i in range(20):estalo(a+.1+1.1*i/20,.045,1400,6000,.13);pop(a+.1+1.1*i/20,620-20*i,.07)
-baque(T,80,.45);sopro(T,2.4,120,900,.14)
-for r in range(2):
-    for i in range(3):pop(a+1+.25*i+2.4*r,520+120*i,.13)
+sopro(g-.5,.55,200,1500,.28);baque(g,150,.34);tinido(g,91,.24);brilha(g+.08,.1);sopro(g+.1,1.7,140,1500,.18)
+for i in range(9):tinido(g+.5+.13*i,92+int(7*R.random()),.035)
+pop(q,430,.24);pop(q+.3,540,.28);pop(c,660,.24)
+sopro(s-.3,1.5,150,1500,.3)
+for i in range(3):baque(s+.02+.3*i,64,.2);estalo(s+.02+.3*i,.05,300,1600,.07)  # três passos para trás
+estalo(s+.56,.05,1500,6000,.3);baque(s+.58,210,.2);range_(s+.62,b-s-.66,.3)
+baque(b,58,.5);baque(b+.01,118,.36);estalo(b,.1,250,2600,.34);estalo(b+.1,.05,1500,6000,.42);baque(b+.1,210,.32)
+for i in range(7):tinido(b+.14+.07*i,90+int(9*R.random()),.04-.004*i)  # os vidros lá dentro ainda tremem
+poe(mus,b,manto(45,5.5),.24);poe(mus,b,manto(57,5.5),.2);poe(mus,b,pizz(45),.6);marca(b+.6,MARCA[::-1],.3,.62);poe(mus,b+2.4,pizz(45),.5)
+for i,m in enumerate((57,64,69,72)):poe(mus,b+2.4+.3*i,marimba(m,1.6),.24)
 
-# ---------- voz na frente; a trilha abaixa quando alguém fala. Mesma mistura do vídeo aprovado
-Z=lambda t:t
+# ---------- mistura
+Z=lambda t:t;mus[round((INI['fim']+A)*SR):]*=2.2  # no fim quem conta é a música
 def le(c):w=wave.open(c);return np.frombuffer(w.readframes(w.getnframes()),np.int16)/32768,w.getframerate()
-v,q=le('voz/fala.wav');v=np.interp(np.arange(N)/SR,np.arange(len(v))/q,v,left=0,right=0)
-v/=abs(v).max();e=np.convolve(np.abs(v)[::48],np.ones(180)/180,'same');e=np.interp(np.arange(N),np.arange(len(e))*48,np.minimum(e/.06,1))
-fim=np.minimum(1,(N-np.arange(N))/(SR*1.2));voz=.80*v*fim;resto=(mus[:N]/abs(mus).max()*(.30-.15*e)+fx[:N]*(.62-.2*e))*fim
-resto[:round(INI['abertura']*SR)]*=1.55  # sem voz por cima, a trilha e os ruídos do início sobem
+# 2,2301: o máximo da música no teste aprovado em 01/01/2027. Fica fixo para o início sair sempre igual
+s=(mus[:N]/2.2301288084575055*.30+fx[:N]*.62)*np.minimum(1,(N-np.arange(N))/(SR*1.2))
+s[:round(INI['abertura']*SR)]*=1.55;s[round((INI['fim']+A)*SR):]*=1.55  # sem voz por cima, a trilha e os ruídos sobem
 # a abertura pronta: troca inteira nos 12,75 s dela e passa em 0,1 s para o cartão
 i,n=round(INI['abertura']*SR),round(DUR['abertura']*SR);k=int(.1*SR);ab=le('../completo/voz/teste.wav')[0][:n+k].copy();ab[n:]*=np.linspace(1,0,k)
-s=np.tanh((voz+resto)*1.05)*.93/np.tanh(1.05);dentro=np.ones(N);dentro[i:i+n]=0;dentro[i-2880:i]=np.linspace(1,0,2880);dentro[i+n:i+n+k]=np.linspace(0,1,k);s=s*dentro;s[i:i+n+k]+=ab
+s=np.tanh(s*1.05)*.93/np.tanh(1.05);dentro=np.ones(N);dentro[i:i+n]=0;dentro[i-2880:i]=np.linspace(1,0,2880);dentro[i+n:i+n+k]=np.linspace(0,1,k);s=s*dentro;s[i:i+n+k]+=ab
 o=wave.open('voz/teste.wav','wb');o.setnchannels(1);o.setsampwidth(2);o.setframerate(SR);o.writeframes((s*32767).clip(-32767,32767).astype(np.int16).tobytes());o.close()
-# conferência: quanto a voz fica acima do resto e o volume geral de cada trecho
 db=lambda q:20*np.log10(np.sqrt(np.mean(q*q))+1e-9);print('pico %.2f  duração %.3f s'%(abs(s).max(),N/SR))
-for c in INI:
-    i,j=int(INI[c]*SR),int((INI[c]+DUR[c])*SR);m=e[i:j]>.5;print(c,'volume %.1f dB'%db(s[i:j]),'| trecho mais quieto %.0f dB'%min(db(s[k:k+SR//2]) for k in range(i,j-SR//2+1,SR//4)),'| voz acima do resto %.1f dB'%(db(voz[i:j][m])-db(resto[i:j][m])) if m.any() else '')
-    if m.any():  # os pontos em que o resto mais disputa com a voz
-        P=sorted((db(voz[a:a+SR//2][e[a:a+SR//2]>.5])-db(resto[a:a+SR//2][e[a:a+SR//2]>.5]),round(a/SR-INI[c],2)) for a in range(i,j-SR//2+1,SR//4) if (e[a:a+SR//2]>.5).mean()>.5);print('   mais apertado:',' '.join('%.0f dB em %.2f |'%x for x in P[:9]))
+for c in INI:i,j=round(INI[c]*SR),round((INI[c]+DUR[c])*SR);print(c,'volume %.1f dB'%db(s[i:j]),'| trecho mais quieto %.0f dB'%min(db(s[k:k+SR//2]) for k in range(i,j-SR//2+1,SR//4)))

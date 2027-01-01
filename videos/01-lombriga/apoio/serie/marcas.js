@@ -1,3 +1,5 @@
-// Gerado por voz.py. TRECHOS: nome, início e duração. DITAS: segundo de cada palavra, contado do início do trecho.
-const TRECHOS=[["ini", 0, 6.0], ["abertura", 6.0, 12.75], ["cartao", 18.75, 1.75], ["fim", 20.5, 20.5833]];
-const DITAS={"ini": [[0.82, "trinco"], [0.95, "porta"], [1.25, "luz"], [2.3, "acesa"], [2.8, "mergulho"], [3.85, "mao"], [4.5, "tampa"]], "fim": [[0.41, "Hoje"], [0.66, "você"], [0.95, "conheceu"], [1.73, "a"], [1.79, "lombriga"], [2.95, "Faltam"], [3.38, "oitocentos"], [4.08, "e"], [4.17, "quarenta"], [4.57, "e"], [4.62, "sete"], [5.11, "parasitas"], [6.35, "Qual"], [6.56, "desses"], [6.9, "você"], [7.14, "quer"], [7.39, "conhecer"], [7.9, "no"], [8.03, "próximo"], [8.53, "episódio"], [9.5, "o"], [9.57, "oxiúro"], [10.54, "o"], [10.61, "piolho"], [11.21, "ou"], [11.34, "a"], [11.39, "giárdia"], [12.31, "Deixa"], [12.75, "o"], [12.8, "número"], [13.15, "nos"], [13.3, "comentários"], [14.5, "Até"], [14.79, "a"], [14.85, "próxima"]]};
+// Os tempos do início e do fim padrão, em segundos. Desenho e som leem daqui.
+// TRECHOS: nome, início e duração no teste. DITAS: segundo de cada acontecimento, contado do início do trecho.
+const TRECHOS=[["ini",0,6.0],["abertura",6.0,12.75],["cartao",18.75,1.75],["fim",20.5,15.0]];
+const DITAS={"ini":[[0.82,"trinco"],[0.95,"porta"],[1.25,"luz"],[2.3,"acesa"],[2.8,"mergulho"],[3.85,"mao"],[4.5,"tampa"]],
+"fim":[[1.66,"tampa"],[2.11,"nome"],[3.46,"guarda"],[4.66,"pergunta"],[5.86,"comenta"],[8.19,"sai"],[9.46,"bate"]]};
