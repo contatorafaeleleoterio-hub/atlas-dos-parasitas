@@ -37,9 +37,11 @@ Regra de Rafael em 01/01/2027: daqui para frente, todo vídeo animado tem estas 
 
 ## Ordem de trabalho
 
-1. **Fontes e roteiro.** O roteiro já sai com as 4 partes da [ordem fixa](#ordem-fixa-de-todo-vídeo). Uma ação com começo e fim diferentes em cada cena. Ele aprova.
+Regra de Rafael em 01/01/2027: ele dá o tema e recebe o vídeo inteiro pronto. O processo completo, com o "pronto quando" de cada etapa, está na skill `atlas-episodio`, caminho A.
+
+1. **Fontes e roteiro.** O roteiro já sai com as 4 partes da [ordem fixa](#ordem-fixa-de-todo-vídeo). Uma ação com começo e fim diferentes em cada cena. Não parar para aprovar texto: ele decide vendo.
 2. **Voz de todas as cenas, já com a voz final.** O desenho segue a palavra falada. Trocar a voz depois obriga a refazer os tempos.
-3. **Teste curto** (30 a 45 s) com a abertura, o parasita novo e a cena mais difícil. Ele aprova.
+3. **Teste curto** (30 a 45 s) com a abertura, o parasita novo e a cena mais difícil. No formato já aprovado, mandar no chat e seguir sem esperar. Só formato novo para e espera o OK dele.
 4. **Animar o resto** em blocos de 3 ou 4 cenas, olhando uma folha de quadros por bloco.
 5. **Som**, exportação, conferência e entrega.
 
@@ -84,7 +86,31 @@ Nenhum dos lidos abre com "vamos aprender sobre". São poucos vídeos: serve de 
 
 ## Peças que dá para reaproveitar
 
-Copie a pasta `teste-estilo` para o episódio novo, junto com `exporta.py` e `gera.py`, e troque só o necessário.
+Copie a base inteira da lombriga, com as pastas nos mesmos nomes, porque uma chama a outra: `teste-estilo` (traço e abertura), `completo` (conteúdo), `serie` (início e fim) e `final` (montagem). São 35 arquivos, sem vídeo, voz nem imagem. No Git Bash, na raiz do projeto, trocando `02-oxiuros`:
+
+```bash
+B=videos/01-lombriga/apoio; D=videos/02-oxiuros/apoio
+git ls-files $B | grep -E '/(teste-estilo|completo|serie|final)/|/(exporta|gera|nomes|foto|leve)\.py$' | while read -r f; do d="$D/${f#$B/}"; mkdir -p "$(dirname "$d")"; cp "$f" "$d"; done
+```
+
+**Onde mexer para trocar o parasita**
+
+| O que muda | Onde, dentro de `apoio` |
+|---|---|
+| Falas e cenas | `roteiro-completo.md`, novo. O `voz.py` lê as falas dali: título `### Cena N` e linha `- **Fala:**` |
+| Quantidade de falas e pausa depois de cada uma | `completo/voz.py`: o `20` do `assert len(L)==20` e a lista `DEPOIS` |
+| Abertura: nome, nome científico e percurso | `teste-estilo/abertura.js`: `NOME`, `LETRA`, `ROTA` e o texto do nome científico |
+| Desenho do parasita e do ovo | `teste-estilo/traco.js`: `verme`, `serp`, `ovo`, `ovinho`. De perto: `labios`, `larva` e `casca`, em `completo/pecas.js` |
+| Cenas, ordem e cortes | `completo/parte1.js` a `parte4.js` e `completo/montagem.js`. Sem `ANCORA` nem `antigo`: só existem porque 4 partes da lombriga nasceram antes da voz final |
+| Ruídos presos às palavras | `completo/som.py` |
+| Trecho que o conferidor olha | `python confere.py 1 0-SEGUNDOS`: sem isso ele usa a duração da lombriga |
+| Vidro e lugar na estante | `serie/colecao.js`: `LUGAR`. Já têm desenho: lombriga, tênia, oxiúro, tricuro, fascíola, esquistossomo, piolho, carrapato, pulga, berne, sarna, giárdia, tripanossomo, ameba, toxoplasma e plasmódio |
+| Parasita saindo e voltando, e os nomes | `serie/inicio.js` (`lombrigaAnda`, `lombrigaVem`) e `serie/fim.js` (`LUGAR.lombriga` e a etiqueta) |
+| Quadro em que o conteúdo e o fim começam | `final/montagem.js` (`MEIO`, `FINAL_`) e os mesmos números em `final/som.py` |
+
+O `serie/confere.py` compara a abertura com a da lombriga aprovada: no episódio novo, ignore essa diferença.
+
+**As peças, uma a uma**
 
 | Arquivo | O que tem | No próximo parasita |
 |---|---|---|
@@ -95,6 +121,9 @@ Copie a pasta `teste-estilo` para o episódio novo, junto com `exporta.py` e `ge
 | `voz.py`, `voz_abertura.py` | Gravam a fala e guardam o segundo de cada palavra | Troque os textos e a voz |
 | `exporta.py` | Transforma a cena em vídeo ou em fotos de conferência | Igual |
 | `gera.py` | Exporta em 3 partes, junta com o som e confere | Igual |
+| `nomes.py` | Acusa nome repetido entre os arquivos de uma cena | Igual. `python nomes.py` com todos os .js citados no `cena.html` |
+| `foto.py` | Folha de fotos no segundo de uma cena ou no instante de uma palavra | Igual. `python foto.py completo folha.jpg 3 c04:0.5,2.1 c15:p4` |
+| `leve.py` | Cópia em 720p com menos de 30 MiB, para mandar no chat | Igual. `python leve.py ENTRADA.mp4 SAIDA.mp4` |
 
 **Comandos**, dentro de `apoio`:
 
@@ -126,10 +155,13 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 - **Só copiar a voz do Rafael.** Não copiar o Andrew nem a voz de outra pessoa.
 - **Como continuar:**
   1. Teste de 2 falas, no PowerShell, dentro de `%USERPROFILE%\.atlas-voz\teste`: `..\venv\Scripts\python.exe grava.py "$env:USERPROFILE/.atlas-voz" pm_alex-ref.wav ref.txt saida falas-teste.json`. O `confere.py` conta as palavras certas e o `mesma.py` mede a semelhança.
-  2. Rafael grava [o texto de 45 segundos](../videos/01-lombriga/apoio/narracao-propria/texto-para-gravar.md) no celular, de preferência em WAV, e passa pelo Google Drive. Procurar `minha-voz` em Downloads e na Área de Trabalho, com qualquer final. Converter com o ffmpeg para wav mono de 24 kHz e guardar o melhor trecho, de 10 a 15 s, como `amostra.wav` em `.atlas-voz`, com o texto exato dele em `amostra.txt`.
-  3. Gravar 2 falas com a voz copiada, igualar às medidas da narração aprovada e mandar para ele ouvir. Só depois do OK, gravar as 20.
-  4. Em `videos/01-lombriga/apoio/narracao-propria/`, `voz.py` mostra quantas falas faltam e `voz.py --grava` grava. **A parte que grava ainda não foi testada.**
-  5. Pôr a trilha (`python ../completo/som.py`), apontar `final/cena.html` para o `marcas.js` novo, trocar o quadro em que o fim começa em `final/montagem.js` e `final/som.py` e exportar.
+  2. **Achar as gravações do Rafael.** Ele vai ler [o texto inteiro](../videos/01-lombriga/apoio/narracao-propria/texto-para-gravar.md) 2 ou 3 vezes. Combinado em 01/01/2027: gravar pelo link [vocaroo.com](https://vocaroo.com/), sem instalar nada, e colar o link no chat. Se ele usar outro gravador, os áudios chegam em Downloads com qualquer nome (wav, m4a, mp3, aac, ogg, amr). Guardar em `.atlas-voz` e converter com o ffmpeg para wav mono.
+  3. **Escolher a melhor:** palavras certas das 531 (faster-whisper), barulho nos 5 s de silêncio do começo, nenhum estouro e ritmo perto de 162 palavras por minuto.
+  4. **Mandar 2 falas em 2 versões para ele ouvir:** a voz de verdade, tratada, e a copiada pelo Qwen (amostra de 10 a 15 s em `amostra.wav`, com o texto exato em `amostra.txt`). Dizer o tempo antes. Só seguir depois do OK dele.
+  5. **Voz de verdade na lombriga:** cortar nas pausas de 2 s entre os 19 parágrafos e gerar o `marcas.js` com o segundo de cada palavra. **Esse corte ainda não existe.** O texto não tem a fala `c18b`, que o vídeo final já não usa, mas `som.py`, `voz.py` e `parte4.js`, em `completo`, e `narracao-propria/voz.py` ainda contam com ela: tirar dos quatro.
+  6. **Voz copiada nos próximos vídeos**, para sair do tema ao vídeo sem gravação nova. Em `videos/01-lombriga/apoio/narracao-propria/`, `voz.py` mostra quantas falas faltam e `voz.py --grava` grava. **A parte que grava ainda não foi testada.**
+  7. Pôr a trilha (`python ../completo/som.py`), apontar `final/cena.html` para o `marcas.js` novo, trocar o quadro em que o fim começa em `final/montagem.js` e `final/som.py` e exportar.
+- **Vocaroo, testado em 01/01/2027** no PC, com tela de celular e som falso (não em celular de verdade): abre sem conta e grava mono em MP3 de 96 kbit/s. Na engrenagem, "Remover ruído de fundo" e "Autoajuste de volume" vêm ligados; desligados, o navegador recebe o pedido sem os 3 filtros de ligação. O áudio vai para o servidor deles já durante a gravação e quem tem o link ouve: baixar logo e lembrar o Rafael de apagar, no mesmo navegador em que gravou.
 - Com o Andrew, escreva números e siglas por extenso, senão podem sair em inglês.
 - O gravador (edge-tts 7.4.3) fica em uma pasta temporária do Windows, `%TEMP%\atlas_voice_lib`. Se ela sumir: `python -m pip install --target "$env:TEMP\atlas_voice_lib" edge-tts==7.4.3`. Para o kit do Azure, o mesmo comando com `azure-cognitiveservices-speech==1.53.2`.
 - A versão 7.2.8, instalada no Python, dá erro 403. É a versão, não o serviço fora do ar.
@@ -174,12 +206,20 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 | Uma luz apagava antes de a outra acender e a tela ficava preta por 0,1 s | Cruzar as duas: a nova começa antes de a velha sumir |
 | A câmera se afastou além do fundo e apareceu uma moldura preta em 3 cenas | Pintar o fundo maior que a tela (`marLargo`, `papelao`). O `confere.py` acusa a tela descoberta |
 | Selo de "certo" cobria um número; etiquetas cortadas na borda | Olhar o último segundo de cada cena, quando todos os elementos já entraram |
+| Ovo em cima do rosto, tênia atrás da etiqueta, placa cobrindo os pés | Olhar também o primeiro quadro depois de cada corte |
+| Detalhe importante pequeno demais; etiqueta comprida demais | Mais zoom; etiqueta em 2 linhas, separadas por uma barra em pé |
+| Curva com poucos pontos quebrou 4 quadros | Mínimo de 20 pontos. `curva()` muda a quantidade conforme a distância: para duas bordas paralelas, usar sempre a mesma quantidade |
+| Círculo com raio negativo derrubou o quadro: o seno de 3,1416 já é negativo | Usar 3.14 ou travar o raio em zero |
+| Objeto surgia crescendo do nada | Surgir por transparência, não por tamanho |
+| Brilho lavava a placa; luz saía em faixas | Recortar o brilho na forma e pintar a mesma luz num retângulo só |
 
 **Técnica**
 
 | O que aconteceu | O que fazer |
 |---|---|
-| Dois trechos com o mesmo nome quebraram a cena | Nomes únicos entre os arquivos e `node --check arquivo.js` depois de mexer |
+| Dois arquivos com o mesmo nome global derrubaram a página inteira | `nomes.py` com todos os .js da página e `node --check arquivo.js` depois de mexer |
+| Exportei 3 vezes por defeito achado depois, de 8 a 10 min cada | `confere.py 1`, com todos os quadros, antes da **primeira** exportação |
+| `diz` chamado fora da função da cena quebrou a página | Chamar só dentro da função: `diz` é carregado depois |
 | Colocar a abertura no começo deslocou todos os tempos do desenho e do som | Contar o tempo de cada cena a partir do início dela |
 | Primeiro arquivo com 233 MB e cor fora do padrão | O `exporta.py` já sai leve e com a cor certa |
 | O teste de imagem parada não acusou nada porque o aviso estava escondido | Usar a conferência do `gera.py` |
@@ -188,6 +228,13 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 | `ConnectionResetError` durante a exportação | Inofensivo |
 | 92 fotos sem erro, e mesmo assim 4 quadros quebravam a cena | Rodar `confere.py`, do completo, antes de exportar: desenha os quadros sem gravar e acusa os que dão erro (1 a cada 2 quadros, uns 5 min para 3min51s; antes da entrega final, todos) |
 | Ruídos da cena de alerta quase cobriam a voz | Medir voz contra trilha e ruídos, cena por cena. O `som.py` do completo imprime; manter 11 dB ou mais |
+| Pico do som estourou | Baixar o ganho geral e a batida grave |
+| Sopro cortado de repente no fim | Descida de 60 ms |
+| A trilha do fim, sem fala, saía mais baixa que o resto | Nivelar em −18 LUFS, com pico de −1,5 dB |
+| O aviso de IA sumia antes de dar para ler | Deixar 1,5 s a mais no fim |
+| O chat recusou o vídeo acima de 30 MiB | `leve.py` |
+| O gravador caiu com `ConnectionClosedBeforeAudio` | Esperar 20 s e repetir |
+| CDC, NCBI e Microsoft recusam programa | Abrir no navegador do app |
 
 ## Ferramentas avaliadas
 
@@ -198,7 +245,7 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 ## Antes de entregar
 
 - As 4 partes na ordem fixa, e o parasita do vidro é o do vídeo.
-- `confere.py` com 0 erros e 0 telas descobertas.
+- `nomes.py` sem repetição e, antes da primeira exportação, `confere.py 1` com 0 erros e 0 telas descobertas.
 - `gera.py` sem imagem parada, sem tela preta e com todos os quadros.
 - Folha de quadros olhada uma vez. Se ele disser que não precisa conferir, parar e entregar.
 - Dizer que o som foi medido, não ouvido.

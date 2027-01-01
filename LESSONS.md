@@ -12,7 +12,7 @@ Créditos de imagem e de vídeo são diferentes. Se faltar saldo para a ação p
 
 Antes de fazer um vídeo animado por código, ler o [guia do vídeo animado](docs/guia-video-animado.md): estilo aprovado, fórmula de abertura, peças reaproveitáveis, erros e consertos. As lições desse formato ficam só lá.
 
-Três que valem para qualquer vídeo: teste curto aprovado antes do completo; voz final gravada antes de marcar os tempos do desenho; nada de imagem pronta com um pedaço animado.
+Três que valem para qualquer vídeo: teste curto antes do completo (no formato já aprovado, mandar e seguir; formato novo espera o OK); voz final gravada antes de marcar os tempos do desenho; nada de imagem pronta com um pedaço animado.
 
 Para começar algo depois de um download, esperar o programa que baixa terminar, não a pasta chegar a um tamanho. O `du -sm` conta em MiB e o site em MB: em 01/01/2027 a espera pedia 2.515, a pasta completa marca 2.399, e o teste nunca começava.
 
