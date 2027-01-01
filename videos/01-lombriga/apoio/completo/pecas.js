@@ -1,1 +1,28 @@
-// pecas
+// ---------- peças usadas em mais de uma cena
+// corte seco dentro da cena: lista de [segundo, desenho]
+const cortes=(t,l)=>{let i=l.length-1;while(i&&l[i][0]>t)i--;x.save();l[i][1](t);x.restore()};
+function etiqueta(s,X,Y,q,tam=50,cor=OURO,g=-.02){if(q<=0)return;em(X,Y,q,g,()=>{x.font=`700 ${tam}px "Segoe Print"`;const L=x.measureText(s).width/2+tam*.55,f=caixa(-L,-tam*.95,2*L,tam*1.9,14);chao(f,[7,9]);forma(f,cor,{s:null});escrita(s,0,tam*.36,tam)})}
+// cartão com desenho redondo à esquerda e uma ou duas linhas
+function carta(X,Y,q,linhas,icone,{w=620,h=176,tam=44,cor=PAPEL,roda=TURQ}={}){if(q<=0)return;em(X,Y,q,0,()=>{const f=caixa(-w/2,-h/2,w,h,16);chao(f,[10,13]);forma(f,cor,{s:null});forma(oval(-w/2+92,0,66),roda,{s:[-6,-6],w:3.6});em(-w/2+92,0,1,0,icone);linhas.forEach((s,i)=>escrita(s,-w/2+180,tam*.36+(i-(linhas.length-1)/2)*tam*1.28,tam,TINTA,{al:'left'}))})}
+const madeira=(y,cor='#8a5138')=>{x.fillStyle=cor;x.fillRect(-900,y,3900,1500);tinta(reta([[-700,y],[2700,y]],0,40),6)};
+const papelao=t=>{x.fillStyle='#e9d6ad';x.fillRect(0,0,W,H);for(let i=0;i<14;i++)tinta(curva([[-40,i*90],[600,i*90+26*Math.sin(i+t*.6)],[1300,i*90-20],[1960,i*90+10]],0,40),3,'rgba(170,120,60,.17)')};
+const azulejos=(a='#9ccac4',b='#b4d8d2')=>{for(let i=0;i<14;i++)for(let j=0;j<8;j++){x.fillStyle=(i*7+j*3)%5<2?b:a;x.fillRect(i*146-40,j*146-30,146,146)}for(let i=0;i<14;i++)tinta(reta([[i*146-40,-20],[i*146-40,1100]],0,60),4,'rgba(244,234,212,.75)');for(let j=0;j<8;j++)tinta(reta([[-20,j*146-30],[1940,j*146-30]],0,60),4,'rgba(244,234,212,.75)')};
+function estrela(X,Y,r,a=1,cor='#fff7e0'){if(r<=0||a<=0)return;const o=[];for(let i=0;i<8;i++){const g=i*.7854-1.5708,k=i%2?.3:1;o.push([X+r*k*Math.cos(g),Y+r*k*Math.sin(g)])}x.save();x.globalAlpha*=a;forma(reta(o,1),cor,{w:3,s:null,tr:.4});x.restore()}
+function comprimido(X,Y,r,g=0){em(X,Y,r/40,g,()=>{forma(curva([[-40,0],[-28,-22],[0,-29],[28,-22],[40,0],[40,13],[28,35],[0,42],[-28,35],[-40,13]],1),'#d9d2c2',{s:null});forma(oval(0,0,40,29),'#fffaf0',{w:3,s:[-4,-4]});tinta(reta([[-26,15],[26,-15]]),3.4,'rgba(42,31,27,.55)')})}
+// página de calendário. vi de 0 a 1 vira a folha de uma para a outra; cada folha é [título, desenho]
+function calendario(X,Y,e,a,b,vi){em(X,Y,e,0,()=>{for(const s of[-90,90])tinta(reta([[s,-190],[s*.7,-900]],0,30),4);const pag=([tit,des],cor)=>{forma(caixa(-190,-190,380,400,12),cor,{s:null});em(0,62,1,0,des);forma(caixa(-190,-190,380,104,12),'#c95f4a',{s:null});escrita(tit,0,-118,58,PAPEL)};
+ chao(caixa(-190,-190,380,400,12),[16,20],.3);pag(vi>0?b:a,PAPEL);if(vi>0&&vi<1){x.save();x.translate(0,-190);x.scale(1,Math.cos(vi*3.1416));x.translate(0,190);if(vi<.5)pag(a,'#ede1c6');else forma(caixa(-190,-190,380,400,12),'#dfd2b4',{s:null});x.restore()}
+ for(const s of[-90,90])forma(oval(s,-180,13),PAPEL,{s:null})})}
+// tesoura com as pontas para +x. ab = abertura em radianos
+function tesoura(X,Y,g,e,ab){em(X,Y,e,g,()=>{for(const k of[1,-1])em(0,0,1,k*ab,()=>{cano(curva([[-10,0],[-70,k*16],[-112,k*40]]),22,'#d9694f',{l:4});anel(-150,k*58,40,34/E**0,TINTA);anel(-150,k*58,40,24,'#d9694f');forma(curva([[-22,-13],[60,-16],[170,k*-4],[196,k*2],[168,11],[60,14],[-22,13]],1),'#dfe6e2',{s:[-5,-6]})});forma(oval(0,0,9),OURO,{s:null,w:3})})}
+// mão inteira com braço e manga, dedos para +x. lado=-1 espelha. suja de 0 a 1
+const TERRINHA=[[-22,-12,12],[6,14,14],[-6,-20,8],[22,-2,10],[-30,14,8],[58,-26,7],[74,-6,8],[66,13,8],[50,30,7],[26,-50,6],[40,8,7],[92,-10,5],[84,12,5],[70,31,5]];
+function maoGrande(X,Y,g,e,pele,camisa,{lado=1,fecha=0,suja=0}={}){em(X,Y,e*lado,g,()=>{const D=[[24,-27,58],[32,-9,70],[32,10,66],[24,28,52]].map(([a,b,c])=>[[a-14,b],[a+c*.5*(1-.35*fecha),b*(1.12-.2*fecha)],[a+c*(1-.55*fecha),b*(1.2-.3*fecha)+7*fecha]]);
+ uniao([{o:curva([[-30,0],[-90,0],[-300,0]]),l:[56,70]},{o:curva([[-44,-27],[0,-37],[34,-33],[40,0],[34,34],[0,38],[-44,27]],1)},...D.map(o=>({o:curva(o),l:[20.5,17]})),{o:curva([[-14,-24],[14,-50],[42-14*fecha,-60+14*fecha]]),l:[24,17]}],pele);
+ for(const b of[-18,0,19])risco([[28,b],[50-8*fecha,b*1.05]],3);for(const o of D){const a=o[1],b=o[2],d=Math.hypot(b[0]-a[0],b[1]-a[1]),u=[(b[0]-a[0])/d,(b[1]-a[1])/d];forma(oval(b[0]+2*u[0],b[1]+2*u[1],6,4.8,Math.atan2(u[1],u[0])),suja>.25?mescla('#f0cdb0','#5d3a26',lim(suja)*.8):clara(pele,.45),{w:1.6,s:null,tr:.2});risco([[a[0]+3,a[1]-5],[a[0]+6,a[1]],[a[0]+3,a[1]+5]],2,'rgba(42,31,27,.45)')}
+ if(suja>.03)TERRINHA.forEach(([a,b,r],i)=>{const k=lim(suja*1.5-hash(i)*.5);if(k>.05)forma(mancha(a*(a>45?1-.25*fecha:1),b,r*k,i),i%3?'#6b452d':'#5d3a26',{w:1.4,s:[-1.5,-1.5],tr:.3})});
+ cano(reta([[-330,0],[-128,0]]),96,camisa,{l:4.4});cano(reta([[-140,0],[-122,0]]),100,clara(camisa,.18),{l:4.4})})}
+// espuma: bolas brancas que crescem com k e escorrem com sai (0 a 1)
+function espuma(cx,cy,rx,ry,k,vai,t,n=26){const P=[];for(let i=0;i<n;i++){const a=i*2.4,d=Math.sqrt((i+.5)/n),q=lim(k*1.6-hash(i+3)*.6),s=lim(vai*1.5-hash(i+40)*.5),r=(38+44*hash(i+9))*sai(q,0,1)*(1-s*.75);if(q>0&&s<1)P.push([cx+rx*d*Math.cos(a)+6*Math.sin(t*9+i),cy+ry*d*Math.sin(a)+5*Math.cos(t*8+i*2)+460*s*s,r])}
+ if(!P.length)return;uniao(P.map(([a,b,r])=>({o:oval(a,b,r,r*.92)})),'#fffaf0',{l:4,s:[-12,-14],sc:'rgba(90,160,170,.30)'});P.forEach(([a,b,r],i)=>{if(r>24){tinta(arco([[a-r*.55,b-r*.1],[a-r*.3,b-r*.55],[a+r*.15,b-r*.62]]),3.4,'rgba(79,166,164,.5)');if(i%3==0)anel(a+r*.25,b+r*.2,r*.22,2.6,'rgba(79,166,164,.55)')}})}
+const bolhinha=(X,Y,r,a=1)=>{x.save();x.globalAlpha*=a;x.fillStyle='rgba(220,246,246,.45)';x.beginPath();x.arc(X,Y,r,0,7);x.fill();anel(X,Y,r,2.8,'#3f8f94');tinta(arco([[X-r*.6,Y-r*.1],[X-r*.45,Y-r*.48],[X-r*.05,Y-r*.62]]),3,'#fff');x.restore()};
