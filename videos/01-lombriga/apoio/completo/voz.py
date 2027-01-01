@@ -7,7 +7,7 @@ sys.path.insert(0,os.path.join(os.environ['TEMP'],'atlas_voice_lib'))
 import edge_tts
 A=pathlib.Path(__file__).resolve().parent;V=A/'voz';SR=24000;VOZ='en-US-AndrewMultilingualNeural'
 ANTES=.25 # silêncio antes da fala em cada cena
-DEPOIS={'abertura':.75,'c05':1.0,'c10':1.1,'c13':1.0,'c18':.7,'c18b':2.6} # respiro depois da fala; nas outras, 0,6 s
+DEPOIS={'abertura':.75,'c05':1.0,'c10':1.1,'c13':1.0,'c18':.7,'c18b':4.1} # respiro depois da fala; nas outras, 0,6 s
 def falas():
     s=(A.parent/'roteiro-completo.md').read_text('utf8');o=[]
     for b in re.split(r'^#+ ',s,flags=re.M):

@@ -26,6 +26,7 @@ Aprovado por Rafael em 01/01/2027. Em produção por rodadas no mesmo dia (meta 
 - **Bloco 3, pronto:** cenas 2 a 5 desenhadas e conferidas em 27 fotos. Peças novas em `pecas.js`: `silhueta`, `fitaMetrica`, `labios`, `microscopio`, `bancada`, `espinha`.
 - **Bloco 4, pronto:** cenas 7, 8 e 10 desenhadas e conferidas em 53 fotos. Peças novas em `pecas.js`: `intestino`, `larva`, `casca`, `ovoCru`, `corpoAberto` (com `SANGUE`, `TRAQUEIA`, `ENGOLE`) e `parada`.
 - **Bloco 5, pronto:** cenas 11, 12 e 13 desenhadas e conferidas em 51 fotos. Peças novas em `parte3.js`: `salaCasa`, `lentePeito`, `oxiuro`, `tenia`, `frasco`.
+- **Bloco 6 pronto (01/01/2027):** cenas 14, 16, 17, 18 e a chamada do episódio 1 desenhadas em `completo/parte4.js`, com a assinatura em função própria. 60 fotos olhadas, sem erro na página; textos da cena 14 iguais ao roteiro. O respiro final ganhou 1,5 s para dar tempo de ler o aviso de IA: o vídeo passa a ter 231,08 s. Falta o Bloco 7.
 
 ## Como vai funcionar
 
