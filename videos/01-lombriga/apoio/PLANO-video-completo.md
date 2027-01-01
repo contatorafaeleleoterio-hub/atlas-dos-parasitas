@@ -25,6 +25,7 @@ Aprovado por Rafael em 01/01/2027. Em produção por rodadas no mesmo dia (meta 
 - **Bloco 2, pronto:** cena 15 desenhada com as mãos inteiras (o plano B não foi preciso). Trecho com voz em `apoio/completo/cena15-maos.mp4`. Aprovação de Rafael pendente; a produção seguiu sem esperar, como a meta manda.
 - **Bloco 3, pronto:** cenas 2 a 5 desenhadas e conferidas em 27 fotos. Peças novas em `pecas.js`: `silhueta`, `fitaMetrica`, `labios`, `microscopio`, `bancada`, `espinha`.
 - **Bloco 4, pronto:** cenas 7, 8 e 10 desenhadas e conferidas em 53 fotos. Peças novas em `pecas.js`: `intestino`, `larva`, `casca`, `ovoCru`, `corpoAberto` (com `SANGUE`, `TRAQUEIA`, `ENGOLE`) e `parada`.
+- **Bloco 5, pronto:** cenas 11, 12 e 13 desenhadas e conferidas em 51 fotos. Peças novas em `parte3.js`: `salaCasa`, `lentePeito`, `oxiuro`, `tenia`, `frasco`.
 
 ## Como vai funcionar
 
