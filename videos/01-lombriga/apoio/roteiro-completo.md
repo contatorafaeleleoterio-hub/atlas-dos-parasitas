@@ -1,6 +1,6 @@
 # Ficha da lombriga • vídeo de apoio
 
-**Status:** estilo e abertura aprovados por Rafael em 01/01/2027 no teste de 44 s. Falta animar o vídeo completo.
+**Status:** vídeo completo feito e aprovado por Rafael em 01/01/2027. Falta tirar a parte 2 da cena 18 e pôr o início e o fim do [roteiro padrão](../../../docs/roteiro-abertura-e-fim.md).
 **Formato:** desenho animado por código, 1920×1080, no estilo de `teste-estilo/teste-estilo.mp4`. Sem imagens do Codex. Narração com a voz do EP01.
 **Como fazer:** `docs/guia-video-animado.md`
 **Duração estimada:** 4min30s, 18 cenas, no ritmo de fala medido no EP01.
@@ -158,6 +158,7 @@ As letras em "Fonte" estão explicadas no fim.
 
 - **Fala:** Adulta, ela passa da régua. No começo, é um ovo que ninguém vê a olho nu. É ali que dá para cortar o caminho.
 - **Fala, parte 2:** No episódio um, uma mulher eliminou uma lombriga, e três amostras não mostraram nenhum ovo. Veja por quê.
+- **Vai sair:** a parte 2, a pedido de Rafael em 01/01/2027. A linha fica aqui até a troca, porque o `voz.py` lê as falas deste arquivo.
 - **Ação:** começa com a lombriga da cena 1 sobre a régua. Ela encolhe de trás para frente, vira larva, depois ovo, e some na ponta de um dedo. A luz apaga e entra a assinatura.
 - **Na tela:** Atlas dos Parasitas
 - **Fonte:** A, caso do EP01 (fonte J da pesquisa)

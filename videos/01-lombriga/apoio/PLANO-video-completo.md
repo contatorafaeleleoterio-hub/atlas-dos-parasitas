@@ -22,12 +22,13 @@ São 7 blocos, um por sessão. Você aprova em 2 pontos: as mãos (bloco 2) e o 
 Aprovado por Rafael em 01/01/2027. Em produção por rodadas no mesmo dia (meta dada por ele: entregar pronto, com provas). Retomar com: "continuar o vídeo de apoio".
 
 - **Bloco 1, pronto:** 20 falas gravadas (Andrew entrega o tempo por palavra), total de 229,6 s (3min50s, e não 4min30s). Abertura e cenas 1, 6 e 9 conferidas em 20 fotos no segundo das palavras.
-- **Bloco 2, pronto:** cena 15 desenhada com as mãos inteiras (o plano B não foi preciso). Trecho com voz em `apoio/completo/cena15-maos.mp4`. Aprovação de Rafael pendente; a produção seguiu sem esperar, como a meta manda.
+- **Bloco 2, pronto:** cena 15 desenhada com as mãos inteiras (o plano B não foi preciso). Trecho com voz em `apoio/completo/cena15-maos.mp4`. Aprovada junto com o vídeo completo.
 - **Bloco 3, pronto:** cenas 2 a 5 desenhadas e conferidas em 27 fotos. Peças novas em `pecas.js`: `silhueta`, `fitaMetrica`, `labios`, `microscopio`, `bancada`, `espinha`.
 - **Bloco 4, pronto:** cenas 7, 8 e 10 desenhadas e conferidas em 53 fotos. Peças novas em `pecas.js`: `intestino`, `larva`, `casca`, `ovoCru`, `corpoAberto` (com `SANGUE`, `TRAQUEIA`, `ENGOLE`) e `parada`.
 - **Bloco 5, pronto:** cenas 11, 12 e 13 desenhadas e conferidas em 51 fotos. Peças novas em `parte3.js`: `salaCasa`, `lentePeito`, `oxiuro`, `tenia`, `frasco`.
 - **Bloco 6 pronto (01/01/2027):** cenas 14, 16, 17, 18 e a chamada do episódio 1 desenhadas em `completo/parte4.js`, com a assinatura em função própria. 92 fotos olhadas, sem erro na página; textos da cena 14 iguais ao roteiro. O respiro final ganhou 1,5 s para dar tempo de ler o aviso de IA: o vídeo passa a ter 231,08 s.
-- **Bloco 7, falta só a aprovação de Rafael (01/01/2027):** som em `completo/som.py`, com a voz 11 dB ou mais acima da trilha e dos ruídos em todas as cenas (medido, não ouvido). Vídeo em `completo/lombriga-completo.mp4`, só no PC: 231,08 s, 1920×1080, 5.546 quadros. Na conferência do arquivo inteiro apareceram e foram corrigidos: 4 quadros com erro na chamada do episódio 1, um instante sem luz na cena 3, o selo que cobria o número 2 na cena 4 e a borda da tela descoberta nas cenas 3, 4 e 18. O teste virou `completo/confere.py`.
+- **Bloco 7, pronto e aprovado por Rafael (01/01/2027):** som em `completo/som.py`, com a voz 11 dB ou mais acima da trilha e dos ruídos em todas as cenas (medido, não ouvido). Vídeo em `completo/lombriga-completo.mp4`, só no PC: 231,08 s, 1920×1080, 5.546 quadros. Na conferência do arquivo inteiro apareceram e foram corrigidos: 4 quadros com erro na chamada do episódio 1, um instante sem luz na cena 3, o selo que cobria o número 2 na cena 4 e a borda da tela descoberta nas cenas 3, 4 e 18. O teste virou `completo/confere.py`.
+- **Depois deste plano:** Rafael pediu início e fim iguais em todos os vídeos, sem a parte 2 da cena 18. Segue no [roteiro padrão](../../../docs/roteiro-abertura-e-fim.md).
 
 ## Como vai funcionar
 

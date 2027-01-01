@@ -3,7 +3,8 @@
 Como fazer a "ficha animada" de um parasita: quem é, onde vive, como se reproduz, como identificar e como evitar. Tudo desenhado por código, sem gastar crédito e sem placa de vídeo. Escrito em 01/01/2027, depois do teste da lombriga aprovado por Rafael ("ficou ótimo, gostei").
 
 - **Modelo aprovado:** `videos/01-lombriga/apoio/teste-estilo/` (44 s: abertura + 7 trechos)
-- **Modelo do vídeo completo:** `videos/01-lombriga/apoio/completo/` (3min51s: abertura + 18 cenas, feito em 01/01/2027; aprovação de Rafael pendente)
+- **Modelo do vídeo completo:** `videos/01-lombriga/apoio/completo/` (3min51s: abertura + 18 cenas; aprovado por Rafael em 01/01/2027)
+- **Início e fim iguais em todos os vídeos:** [roteiro padrão](roteiro-abertura-e-fim.md), escrito em 01/01/2027, ainda não desenhado
 - **Modelo de roteiro:** `videos/01-lombriga/apoio/roteiro-completo.md` (18 cenas, cada uma com fala, ação, texto na tela e fonte)
 - No GitHub estão o roteiro e o código. Vídeo, voz e imagens existem só no PC. Em outro computador, crie a pasta `teste-estilo/voz` e rode `voz.py`, `voz_abertura.py` e `som.py` antes de exportar.
 
@@ -15,6 +16,7 @@ Como fazer a "ficha animada" de um parasita: quem é, onde vive, como se reprodu
 | Desenho animado por código, cena inteira no mesmo traço | Aprovado o estilo | Tudo se mexe, sem mistura de foto com desenho |
 | Mesmo estilo, traço refinado | Aprovado | Antes havia "umas partes meio estranhas" |
 | Abertura apresentando o bicho | Aprovada | Ele quer algo "de cara", melhor que "vamos aprender sobre" |
+| Vídeo completo da lombriga | Aprovado | "Ficou muito legal". Pediu início e fim iguais em todos e nenhuma citação da história do EP01 |
 
 ## Ordem de trabalho
 
@@ -27,6 +29,8 @@ Como fazer a "ficha animada" de um parasita: quem é, onde vive, como se reprodu
 Não pule o teste curto. Foi ele que mostrou cedo que o piloto estava no caminho errado.
 
 ## Abertura
+
+Antes dela entra o início padrão da série (porta, estante e vidro), igual em todos: [roteiro padrão](roteiro-abertura-e-fim.md).
 
 **Fórmula (cerca de 11 s):** fato estranho no corpo de quem assiste → nome do bicho → promessa do vídeo.
 
