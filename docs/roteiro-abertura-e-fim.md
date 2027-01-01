@@ -1,9 +1,9 @@
 # Roteiro padrão: início e fim da série sobre os parasitas
 
-**Status:** escrito em 01/01/2027 a partir da ideia de Rafael. Aguardando a aprovação dele. Nada foi desenhado ainda.
+**Status:** escrito em 01/01/2027 a partir da ideia de Rafael. Bloco 1 feito no mesmo dia: teste de 44 s pronto, aguardando a aprovação dele. Código em `videos/01-lombriga/apoio/serie/`.
 **Vale para:** todos os vídeos animados que apresentam um parasita. Exemplo preenchido: lombriga.
 **Não vale para:** os vídeos de história, como o EP01. Se saírem, serão outra série do canal. Estes vídeos não citam casos nem episódios de lá.
-**Tempos:** estimados pelo ritmo medido da voz, 2,4 palavras por segundo. O tempo certo sai na gravação.
+**Tempos:** estimados pelo ritmo medido da voz, 2,4 palavras por segundo. O tempo certo sai na gravação. No teste, o início ficou com 9,8 s e o fim com 20 s.
 
 ## A ideia em 3 linhas
 
