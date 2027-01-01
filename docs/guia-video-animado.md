@@ -4,9 +4,22 @@ Como fazer a "ficha animada" de um parasita: quem é, onde vive, como se reprodu
 
 - **Modelo aprovado:** `videos/01-lombriga/apoio/teste-estilo/` (44 s: abertura + 7 trechos)
 - **Modelo do vídeo completo:** `videos/01-lombriga/apoio/completo/` (3min51s: abertura + 18 cenas; aprovado por Rafael em 01/01/2027)
-- **Início e fim iguais em todos os vídeos:** [roteiro padrão](roteiro-abertura-e-fim.md), código em `videos/01-lombriga/apoio/serie/`. Três inícios em roteiro, aguardando a escolha de Rafael
+- **Início e fim iguais em todos os vídeos:** [roteiro padrão](roteiro-abertura-e-fim.md), código em `videos/01-lombriga/apoio/serie/`. Início escolhido por Rafael: "Porta sem fala"
 - **Modelo de roteiro:** `videos/01-lombriga/apoio/roteiro-completo.md` (18 cenas, cada uma com fala, ação, texto na tela e fonte)
 - No GitHub estão o roteiro e o código. Vídeo, voz e imagens existem só no PC. Em outro computador, crie a pasta `teste-estilo/voz` e rode `voz.py`, `voz_abertura.py` e `som.py` antes de exportar.
+
+## Ordem fixa de todo vídeo
+
+Regra de Rafael em 01/01/2027: daqui para frente, todo vídeo animado tem estas 4 partes, sempre nesta ordem.
+
+| Parte | O que é | O que muda em cada parasita |
+|---|---|---|
+| 1. Início padrão (6 s) | Porta sem fala, parede de vidros, o parasita sai do vidro | O parasita e o lugar onde a tela abre |
+| 2. Abertura do episódio (11 a 13 s) | Fato estranho, nome e promessa | Tudo |
+| 3. Conteúdo | Quem é, onde vive, como identificar e como evitar | Tudo |
+| 4. Fim padrão (cerca de 20 s) | O parasita volta para o vidro, a coleção e a votação | Nome, número e as 3 opções |
+
+**O vídeo casa com o início:** o parasita que sai do vidro é o do vídeo, e a tela abre no lugar por onde ele entra no corpo (na lombriga, a boca; em outro, pode ser a pele). A abertura começa nesse mesmo lugar. Detalhes no [roteiro padrão](roteiro-abertura-e-fim.md).
 
 ## O que ele aprovou e o que rejeitou
 
@@ -21,7 +34,7 @@ Como fazer a "ficha animada" de um parasita: quem é, onde vive, como se reprodu
 
 ## Ordem de trabalho
 
-1. **Fontes e roteiro.** Uma ação com começo e fim diferentes em cada cena. Ele aprova.
+1. **Fontes e roteiro.** O roteiro já sai com as 4 partes da [ordem fixa](#ordem-fixa-de-todo-vídeo). Uma ação com começo e fim diferentes em cada cena. Ele aprova.
 2. **Voz de todas as cenas, já com a voz final.** O desenho segue a palavra falada. Trocar a voz depois obriga a refazer os tempos.
 3. **Teste curto** (30 a 45 s) com a abertura, o parasita novo e a cena mais difícil. Ele aprova.
 4. **Animar o resto** em blocos de 3 ou 4 cenas, olhando uma folha de quadros por bloco.
@@ -140,6 +153,7 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 
 ## Antes de entregar
 
+- As 4 partes na ordem fixa, e o parasita do vidro é o do vídeo.
 - `confere.py` com 0 erros e 0 telas descobertas.
 - `gera.py` sem imagem parada, sem tela preta e com todos os quadros.
 - Folha de quadros olhada uma vez. Se ele disser que não precisa conferir, parar e entregar.
