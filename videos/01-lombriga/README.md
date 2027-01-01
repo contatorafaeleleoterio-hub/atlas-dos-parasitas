@@ -56,3 +56,4 @@ O planejamento está fechado. Não reinicie, não mude a ordem dos quadros e nã
 ## Outros arquivos
 
 - [roteiro.md](roteiro.md): roteiro completo, para tirar dúvida sobre o sentido de uma cena. Se ele divergir do prompt na imagem ou na legenda, vale o prompt.
+- [publicacao-youtube.md](publicacao-youtube.md): título, descrição, tags e configurações para publicar no YouTube.
