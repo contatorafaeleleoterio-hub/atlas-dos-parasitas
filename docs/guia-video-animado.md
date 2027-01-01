@@ -111,19 +111,39 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 
 ## Voz
 
-- **A do teste (Antônio) é provisória.** Para o EP01, Rafael escolheu `en-US-AndrewMultilingualNeural`, sem mudar velocidade nem tom. O roteiro de apoio pede a mesma voz do EP01.
+- **Decisão de Rafael em 01/01/2027: nada de vincular conta ou cartão para ter voz.** Ele quer caminho grátis e prefere a própria voz, gravada uma vez e copiada por uma ferramenta. Não insistir no Azure.
+- **A voz de hoje é rascunho.** O vídeo da lombriga e o EP01 usam `en-US-AndrewMultilingualNeural`, sem mudar velocidade nem tom. Serve para acertar o desenho, não para publicar (motivo abaixo).
+- **Ferramentas que copiam voz no PC, grátis e sem conta** (testes de 01/01/2027, com uma voz sintética livre no lugar da do Rafael):
+  - **MOSS-TTS-Nano: descartada.** É leve, mas erra palavra. Em 4 tentativas acertou de 26 a 29 das 31 palavras da abertura, e "verme" saiu errado nas 4. A voz original, no mesmo teste, fez 30 e 31.
+  - **[Qwen3-TTS 0.6B](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base), licença Apache 2.0: baixada, ainda sem teste.** Falta medir palavras certas, semelhança e tempo por fala.
+  - Mudar um pouco a voz funciona com o ffmpeg: `rubberband=pitch=0.92:formant=preserved,atempo=0.97` deixa mais grave e mais lenta.
+  - O segundo de cada palavra sai do faster-whisper. Das 217 palavras que comandam o desenho, metade fica a até 0,04 s do tempo certo e 90% a até 0,11 s. Doze passam de 0,15 s, a pior com 0,5 s: conferir no vídeo.
+- **Onde está:** `%USERPROFILE%\.atlas-voz` (3,9 GB), com o programa, os modelos e a pasta `teste`. Fica fora do projeto porque a amostra da voz do Rafael vai para lá. Ela é dado pessoal: nunca no repositório nem em site.
+- **Só copiar a voz do Rafael.** Não copiar o Andrew nem a voz de outra pessoa.
+- **Como continuar:**
+  1. Teste de 2 falas, no PowerShell, dentro de `%USERPROFILE%\.atlas-voz\teste`: `..\venv\Scripts\python.exe grava.py "$env:USERPROFILE/.atlas-voz" pm_alex-ref.wav ref.txt saida falas-teste.json`. O `confere.py` conta as palavras certas e o `mesma.py` mede a semelhança.
+  2. Rafael grava [o texto de 45 segundos](../videos/01-lombriga/apoio/narracao-propria/texto-para-gravar.md) e salva na Área de Trabalho como `minha-voz`. Converter com o ffmpeg para wav mono de 24 kHz e guardar o melhor trecho, de 10 a 15 s, como `amostra.wav` em `.atlas-voz`, com o texto exato dele em `amostra.txt`.
+  3. Mandar 2 falas com a voz copiada para ele ouvir. Só depois do OK, gravar as 20.
+  4. Em `videos/01-lombriga/apoio/narracao-propria/`, `voz.py` mostra quantas falas faltam e `voz.py --grava` grava. **A parte que grava ainda não foi testada.**
+  5. Pôr a trilha (`python ../completo/som.py`), apontar `final/cena.html` para o `marcas.js` novo, trocar o quadro em que o fim começa em `final/montagem.js` e `final/som.py` e exportar.
 - Com o Andrew, escreva números e siglas por extenso, senão podem sair em inglês.
 - O gravador (edge-tts 7.4.3) fica em uma pasta temporária do Windows, `%TEMP%\atlas_voice_lib`. Se ela sumir: `python -m pip install --target "$env:TEMP\atlas_voice_lib" edge-tts==7.4.3`. Para o kit do Azure, o mesmo comando com `azure-cognitiveservices-speech==1.53.2`.
 - A versão 7.2.8, instalada no Python, dá erro 403. É a versão, não o serviço fora do ar.
 - **Licença da voz, conferida em 01/01/2027: a gravação atual não serve para vídeo monetizado.** O YouTube exige direito comercial sobre todo som e imagem do vídeo ([regra](https://support.google.com/youtube/answer/2490020)). O edge-tts é um programa gratuito não oficial, e não achei documento da Microsoft que libere uso comercial do áudio dele ([o fórum dela responde o mesmo](https://learn.microsoft.com/en-us/answers/questions/6102333/is-microsoft-edge-tts-permitted-for-commercial-use)).
-- **Caminho com permissão escrita:** gravar a mesma voz, `en-US-AndrewMultilingualNeural`, no Azure Speech, plano pago (S0). Os [termos da Microsoft](https://www.microsoft.com/licensing/terms/productoffering/MicrosoftAzure/MCA) dão uso comercial só a quem está no plano pago; o grátis (F0) não serve, e áudio feito nele [teria de ser refeito](https://learn.microsoft.com/en-us/answers/questions/5805156/please-clarify-the-conflicting-information-regardi).
+- **Como alguém saberia de quem é a voz** (pergunta de Rafael, conferido em 01/01/2027):
+  - No arquivo não há marca escrita. Nos 20 mp3 da narração, o único nome legível é LAME, o programa que compacta mp3. No vídeo final, só o do ffmpeg.
+  - A Microsoft documenta uma marca que não se ouve, nas vozes copiadas de pessoas ([nota dela](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/speech-service/text-to-speech/transparency-note)). Para voz pronta, como o Andrew, não achei documento que diga que põe nem que não põe.
+  - O YouTube compara o vídeo com arquivos entregues pelos donos de direitos ([Content ID](https://support.google.com/youtube/answer/2797370)). Não achei nada que diga que ele reconhece a voz de uma empresa.
+  - O problema é de licença, não de detecção: o YouTube pode pedir prova de direito comercial sobre o som, e o programa não oficial não dá essa prova.
+- **Voz própria copiada por IA:** o YouTube põe esse caso na lista do que [não precisa ser declarado](https://support.google.com/youtube/answer/14328491). O aviso do fim padrão pode ficar.
+- **Guardado, Rafael recusou em 01/01/2027:** gravar a mesma voz, `en-US-AndrewMultilingualNeural`, no Azure Speech, plano pago (S0). Os [termos da Microsoft](https://www.microsoft.com/licensing/terms/productoffering/MicrosoftAzure/MCA) dão uso comercial só a quem está no plano pago; o grátis (F0) não serve, e áudio feito nele [teria de ser refeito](https://learn.microsoft.com/en-us/answers/questions/5805156/please-clarify-the-conflicting-information-regardi).
   - Custo: US$ 15 (R$ 85,16) por 1 milhão de caracteres, antes de impostos, na [tabela da Microsoft](https://prices.azure.com/api/retail/prices). A narração da lombriga tem 2.922 caracteres: cerca de R$ 0,25 por gravação completa.
   - Direitos: a cláusula não cita royalties nem prazo para usar o áudio. Em troca, a Microsoft exige avisar que a voz é sintética ([código de conduta](https://learn.microsoft.com/en-us/legal/ai-code-of-conduct)). O aviso do fim padrão cumpre isso: não tirar.
   - A conta é do Rafael, pelo botão "Pré-pago" da [página da Microsoft](https://azure.microsoft.com/pt-br/pricing/purchase-options/azure-account), que quer dizer pagar só pelo uso. No Brasil só passa [cartão de crédito](https://azure.microsoft.com/pt-br/pricing/offers/ms-azr-0003p/): débito, pré-pago e [virtual](https://learn.microsoft.com/en-us/azure/cost-management-billing/troubleshoot-billing/troubleshoot-declined-card) são recusados.
   - O kit de programação do Azure também informa o segundo de cada palavra ([`WordBoundary`](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis)), que é do que o `marcas.js` precisa.
   - Não verificado: se a fala sai idêntica à atual. O gravador compara palavra por palavra e diz se basta trocar o som ou se é preciso exportar o desenho de novo. Na voz de hoje, 2 falas gravadas outra vez saíram com os mesmos tempos.
   - Não verificado: se usar só o crédito grátis de conta nova conta como plano pago.
-- **Como regravar no Azure** (Rafael escolheu este caminho em 01/01/2027):
+- **Como regravar no Azure**, só se Rafael mudar de ideia:
   1. Rafael cria a conta.
   2. No portal do Azure, ele cria o recurso de fala: região East US e plano pago S0. O F0 é o grátis e não serve.
   3. Ele guarda a chave cifrada no próprio PC, sem mandar no chat: `Read-Host 'Cole a chave do Azure e aperte Enter' -AsSecureString | ConvertFrom-SecureString | Set-Content "$env:USERPROFILE\.atlas-azure"`.
@@ -131,7 +151,7 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
   5. Tempos iguais: trocar só o som do vídeo. Tempos diferentes: usar o `marcas.js` novo e exportar. Rafael vê o vídeo antes de publicar.
   - Testado sem a chave: custo, chave errada, leitura da chave cifrada e montagem, que saiu idêntica à aprovada com o mesmo áudio. A gravação de verdade ainda não foi testada.
 - **Regravar antes de publicar:** o YouTube [não deixa trocar um vídeo já publicado](https://support.google.com/youtube/answer/55770).
-- **Saída grátis, com outra voz:** Kokoro, [licença Apache 2.0](https://huggingface.co/hexgrad/Kokoro-82M), 3 vozes em português do Brasil. Não testada; trocaria a voz aprovada.
+- **Saída grátis, com voz pronta:** Kokoro, [licença Apache 2.0](https://huggingface.co/hexgrad/Kokoro-82M), 3 vozes em português do Brasil. Testada no PC do Rafael em 01/01/2027, sem conta e sem internet: 9 s de fala em 8 s, com 30 e 31 das 31 palavras certas em duas das vozes. Não copia voz.
 - Não achei regra do YouTube que proíba voz sintética. O risco é outro: canal com vídeos que parecem feitos no mesmo molde [não monetiza](https://support.google.com/youtube/answer/1311392). Início e fim iguais são aceitos; o conteúdo de cada parasita tem de mudar de verdade.
 
 ## Erros desta vez e como evitar

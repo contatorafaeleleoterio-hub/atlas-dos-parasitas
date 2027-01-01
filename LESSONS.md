@@ -14,6 +14,8 @@ Antes de fazer um vídeo animado por código, ler o [guia do vídeo animado](doc
 
 Três que valem para qualquer vídeo: teste curto aprovado antes do completo; voz final gravada antes de marcar os tempos do desenho; nada de imagem pronta com um pedaço animado.
 
+Para começar algo depois de um download, esperar o programa que baixa terminar, não a pasta chegar a um tamanho. O `du -sm` conta em MiB e o site em MB: em 01/01/2027 a espera pedia 2.515, a pasta completa marca 2.399, e o teste nunca começava.
+
 ## EP01 — Continuidade da alface
 
 Em c04-a, a palavra “muda” gerou uma planta genérica. Rafael pediu um pé de alface reconhecível. Em novas versões, manter a alface crespa ainda enraizada no canteiro e a mesma variedade na pia e no sanduíche.
