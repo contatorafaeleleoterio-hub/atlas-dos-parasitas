@@ -3,6 +3,7 @@
 Como fazer a "ficha animada" de um parasita: quem é, onde vive, como se reproduz, como identificar e como evitar. Tudo desenhado por código, sem gastar crédito e sem placa de vídeo. Escrito em 01/01/2027, depois do teste da lombriga aprovado por Rafael ("ficou ótimo, gostei").
 
 - **Modelo aprovado:** `videos/01-lombriga/apoio/teste-estilo/` (44 s: abertura + 7 trechos)
+- **Modelo do vídeo completo:** `videos/01-lombriga/apoio/completo/` (3min51s: abertura + 18 cenas, feito em 01/01/2027; aprovação de Rafael pendente)
 - **Modelo de roteiro:** `videos/01-lombriga/apoio/roteiro-completo.md` (18 cenas, cada uma com fala, ação, texto na tela e fonte)
 - No GitHub estão o roteiro e o código. Vídeo, voz e imagens existem só no PC. Em outro computador, crie a pasta `teste-estilo/voz` e rode `voz.py`, `voz_abertura.py` e `som.py` antes de exportar.
 
@@ -83,7 +84,9 @@ python gera.py teste-estilo 43.95 teste-estilo/teste-estilo.mp4
 
 Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode `python exporta.py fotos PASTA 1.5 4.2 7.8`.
 
-**Tempo medido:** 44 s de vídeo exportam em cerca de 2 minutos neste PC. Por essa conta, 4min30s levariam uns 12 minutos (estimativa).
+**Tempo medido neste PC:** 44 s de vídeo exportam em cerca de 2 minutos; 3min51s, em cerca de 8.
+
+**Para um vídeo com várias cenas, parta de `completo/`, não do teste.** Lá cada cena conta o tempo do próprio início e pergunta o segundo da palavra com `diz(cena, 'palavra')`. O `som.py` de lá usa as mesmas palavras. Trocar a voz ou a ordem das cenas não obriga a refazer os tempos à mão. Os textos da tela e as palavras-chave, sim, mudam com o parasita.
 
 ## Voz
 
@@ -106,6 +109,9 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 | Legenda colada no desenho, vapor na frente do rosto | Olhar a folha de quadros procurando sobreposição |
 | Cabeça sem cabelo ou queixo, mordida do pão em ziguezague | Ampliar pessoas, mãos e objetos antes de entregar |
 | Vídeo começava 0,3 s parado | A primeira ação começa no segundo zero |
+| Uma luz apagava antes de a outra acender e a tela ficava preta por 0,1 s | Cruzar as duas: a nova começa antes de a velha sumir |
+| A câmera se afastou além do fundo e apareceu uma moldura preta em 3 cenas | Pintar o fundo maior que a tela (`marLargo`, `papelao`). O `confere.py` acusa a tela descoberta |
+| Selo de "certo" cobria um número; etiquetas cortadas na borda | Olhar o último segundo de cada cena, quando todos os elementos já entraram |
 
 **Técnica**
 
@@ -118,6 +124,8 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 | As duas gravações tinham volumes diferentes | `fala()`, no `som.py`, iguala |
 | Eu disse que o gravador de voz estava bloqueado, e era só a versão antiga | Testar a outra versão antes de dizer que não dá |
 | `ConnectionResetError` durante a exportação | Inofensivo |
+| 92 fotos sem erro, e mesmo assim 4 quadros quebravam a cena | Rodar `confere.py`, do completo, antes de exportar: desenha os quadros sem gravar e acusa os que dão erro (1 a cada 2 quadros, uns 5 min para 3min51s; antes da entrega final, todos) |
+| Ruídos da cena de alerta quase cobriam a voz | Medir voz contra trilha e ruídos, cena por cena. O `som.py` do completo imprime; manter 11 dB ou mais |
 
 ## Ferramentas avaliadas
 
@@ -127,6 +135,7 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 
 ## Antes de entregar
 
+- `confere.py` com 0 erros e 0 telas descobertas.
 - `gera.py` sem imagem parada, sem tela preta e com todos os quadros.
 - Folha de quadros olhada uma vez. Se ele disser que não precisa conferir, parar e entregar.
 - Dizer que o som foi medido, não ouvido.
@@ -134,6 +143,6 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 ## Antes de publicar
 
 - Revisão por profissional de saúde: sinais, diagnóstico e tratamento.
-- Aviso de IA na tela. O teste ainda não tem.
+- Aviso de IA na tela. O completo já tem, junto da assinatura; o teste não.
 - Voz final e licença.
 - Autorização dele.
