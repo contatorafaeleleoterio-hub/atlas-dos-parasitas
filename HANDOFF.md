@@ -1,19 +1,19 @@
-# Handoff — Atlas dos Parasitas — 30/12/2026
+# Handoff — Atlas dos Parasitas — 01/01/2027
 
-**Status** — Pré-produção. O EP01 passou por auditoria e **não está pronto para produção**. Nada publicado, Flow sem uso, nenhum crédito gasto.
+**Status** — Pré-produção. O [roteiro V1 da lombriga](videos/lombriga/Atlas-dos-Parasitas-Lombriga-Roteiro-V1.md) virou base: o Mestre tem uma **versão melhorada**, feita a partir dele, e vai entregá-la na próxima sessão. Ela ainda não está nesta pasta. Nada publicado, Flow sem uso, nenhum crédito gasto.
 
-**Feito nesta sessão** — [Auditoria do EP01](videos/ep01/Auditoria-EP01.md) com notas, 22 takes avaliados, pesquisa com fontes (grilo, tênia, regras do YouTube), benchmark, sugestões de fala e duas estruturas de roteiro. Nenhuma melhoria executada.
+**Feito nesta sessão** — [Demanda no YouTube V3](docs/Atlas-dos-Parasitas-Demanda-YouTube-V3.md): 1.942 vídeos comparados; a lombriga, na busca "vermes", será o primeiro vídeo. Fontes médicas conferidas e roteiro completo escrito: 49 takes, 8:43 previstos, dois casos reais e cinco pausas de aula.
 
-**Onde parou** — [Roteiro V2](videos/ep01/Atlas-dos-Parasitas-EP01-Roteiro-V2.md) aprovado em 30/12/2026 (22 takes, 255 s), com V1 preservado. [Decupagem](videos/ep01/Decupagem-EP01.md), [fichas](videos/ep01/fichas/README.md), 14 diagramas e [storyboard](videos/ep01/storyboard.html) prontos na versão atual. Verme-base, piscina e borda aprovados.
+**Onde parou** — O grilo deixa de ser o primeiro vídeo e fica guardado. [Roteiro V2](videos/ep01/Atlas-dos-Parasitas-EP01-Roteiro-V2.md) aprovado em 30/12/2026 (22 takes, 255 s), com V1 preservado. [Decupagem](videos/ep01/Decupagem-EP01.md), [fichas](videos/ep01/fichas/README.md), 14 diagramas e [storyboard](videos/ep01/storyboard.html) prontos na versão atual. Verme-base, piscina e borda aprovados.
 
-**Direção do Mestre** — Suspense e terror, com começo, meio e fim; completo sem enrolar; contágio, reprodução, sintomas, exames, proteção e tratamento só por princípio ativo. Saúde humana só cabe em parasita humano.
+**Direção do Mestre** — Tom bem agressivo, suspense e terror, com começo, meio e fim; história com pausas para explicar o parasita com muita ilustração e exemplo; sintomas que quase ninguém liga a verme; prevenção bem clara; levar a pessoa a investigar e fazer revisão de saúde; servir como videoaula em escolas. Tratamento só por princípio ativo. Sem inventar. Saúde humana só cabe em parasita humano.
 
-**Próximo passo** — O Mestre decide qual parasita abre o canal: tênia (recomendada), grilo refeito ou comparar o primeiro minuto dos dois. Detalhes nas seções 9 e 16 da auditoria.
+**Próximo passo** — Receber do Mestre o novo roteiro e salvar como V2 em `videos/lombriga/`, preservando o V1. Conferir só os fatos novos ou alterados contra as fontes e limites do fim do V1 e apontar o que não tiver fonte, sem reescrever o texto dele. Com a aprovação, cronometrar a leitura e montar a biblioteca visual.
 
-**Blockers** — Perfil do grilo aprovado tem 4 patas do mesmo lado (o certo são 3): refazer antes de gerar vídeo. Thomas (2002) não lido no original. Teste de C07 com espectador e voz cronometrada seguem pendentes e dependem da decisão acima.
+**Blockers** — Entrega do novo roteiro pelo Mestre. Nenhum médico ou professor revisou o V1. Pendências do grilo (perfil com 4 patas, Thomas 2002, teste da C07) ficam guardadas com ele.
 
 **Regras que continuam** — Biblioteca visual antes da C07. Flow pelo navegador a partir do chat, com custo confirmado e autorização antes de gastar. T17 usa luz refletida (Ponton, p. 393). Ver [contexto](CONTEXTO_DO_PROJETO.md).
 
-**Arquivos tocados** — `videos/ep01/Auditoria-EP01.md` (novo) e `HANDOFF.md`. Contexto, decupagem, storyboard, `dados.js`, `gerar-storyboard.py`, `diagramas/`, `fichas/` e `thumbnails/grilo-v1`, de sessão anterior, também foram enviados ao GitHub, sem alteração.
+**Arquivos tocados** — `videos/lombriga/Atlas-dos-Parasitas-Lombriga-Roteiro-V1.md` (novo), `docs/Atlas-dos-Parasitas-Demanda-YouTube-V3.md` (novo) e `HANDOFF.md`.
 
 **Retomar com:** abrir a sessão nesta pasta (`#03_atlas_dos_parasitas`) e escrever "continuar".
