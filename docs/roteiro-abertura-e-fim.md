@@ -1,7 +1,7 @@
 # Roteiro padrão: início e fim da série sobre os parasitas
 
 **Regra de Rafael (01/01/2027):** daqui para frente, todo vídeo animado usa este início e este fim, sempre na ordem abaixo, e o vídeo precisa casar com o início.
-**Status:** em 01/01/2027 Rafael aprovou, vendo em vídeo, o início "Porta sem fala". No mesmo dia rejeitou o primeiro fim, que era falado e contava os parasitas, e descreveu outro: sem fala e sem número. O fim novo está feito e encaixado no vídeo inteiro da lombriga; falta ele aprovar. Código do início e do fim em `videos/01-lombriga/apoio/serie/`; do vídeo inteiro, em `videos/01-lombriga/apoio/final/`.
+**Status:** em 01/01/2027 Rafael aprovou, vendo em vídeo, o início "Porta sem fala", o fim sem fala e o vídeo inteiro da lombriga com os dois. Antes, tinha rejeitado um fim falado, que contava os parasitas. Código do início e do fim em `videos/01-lombriga/apoio/serie/`; do vídeo inteiro, em `videos/01-lombriga/apoio/final/`.
 **Vale para:** todos os vídeos animados que apresentam um parasita. Exemplo preenchido: lombriga.
 **Não vale para:** os vídeos de história, como o EP01. Se saírem, serão outra série do canal. Estes vídeos não citam casos nem episódios de lá.
 **Tempos:** o início tem 6 s e o fim tem 15 s, medidos no vídeo. Na abertura e no conteúdo, calcular 2,4 palavras por segundo; o tempo certo sai na gravação.
@@ -133,7 +133,7 @@ Rafael viu dois testes em 01/01/2027. Os dois estão só no computador, em `vide
 1. `teste-inicio-e-fim.mp4` (44 s): gostou dos desenhos do início; rejeitou a voz e o texto dele.
 2. `teste-porta-sem-fala.mp4` (41 s): aprovou o início sem fala e rejeitou o fim falado.
 
-### Bloco 2 • Vídeo da lombriga (feito, falta ele aprovar)
+### Bloco 2 • Vídeo da lombriga (feito e aprovado em 01/01/2027)
 
 1. Saíram a parte 2 da cena 18, que citava o episódio um, e a assinatura antiga.
 2. Entraram o início aprovado e o fim novo.

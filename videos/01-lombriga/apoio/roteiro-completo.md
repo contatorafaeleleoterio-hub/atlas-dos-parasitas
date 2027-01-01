@@ -1,6 +1,6 @@
 # Ficha da lombriga • vídeo de apoio
 
-**Status:** conteúdo feito e aprovado por Rafael em 01/01/2027. O vídeo inteiro, com o início e o fim do [roteiro padrão](../../../docs/roteiro-abertura-e-fim.md) e sem a parte 2 da cena 18, está em `final/lombriga-final.mp4`, só no computador. Falta ele aprovar.
+**Status:** conteúdo feito e aprovado por Rafael em 01/01/2027. O vídeo inteiro, com o início e o fim do [roteiro padrão](../../../docs/roteiro-abertura-e-fim.md) e sem a parte 2 da cena 18, está em `final/lombriga-final.mp4`, só no computador, e também foi aprovado por ele em 01/01/2027.
 **Formato:** desenho animado por código, 1920×1080, no estilo de `teste-estilo/teste-estilo.mp4`. Sem imagens do Codex. Narração com a voz do EP01.
 **Como fazer:** `docs/guia-video-animado.md`
 **Duração estimada:** 4min30s, 18 cenas, no ritmo de fala medido no EP01.

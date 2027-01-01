@@ -4,7 +4,7 @@ Como fazer a "ficha animada" de um parasita: quem é, onde vive, como se reprodu
 
 - **Modelo aprovado:** `videos/01-lombriga/apoio/teste-estilo/` (44 s: abertura + 7 trechos)
 - **Modelo do vídeo completo:** `videos/01-lombriga/apoio/completo/` (3min51s: abertura + 18 cenas; aprovado por Rafael em 01/01/2027)
-- **Início e fim iguais em todos os vídeos:** [roteiro padrão](roteiro-abertura-e-fim.md), código em `videos/01-lombriga/apoio/serie/`. Início aprovado por Rafael: "Porta sem fala". Fim também sem fala, refeito do jeito que ele descreveu
+- **Início e fim iguais em todos os vídeos:** [roteiro padrão](roteiro-abertura-e-fim.md), código em `videos/01-lombriga/apoio/serie/`. Início aprovado por Rafael: "Porta sem fala". Fim também sem fala, do jeito que ele descreveu, e também aprovado
 - **Modelo de roteiro:** `videos/01-lombriga/apoio/roteiro-completo.md` (18 cenas, cada uma com fala, ação, texto na tela e fonte)
 - No GitHub estão o roteiro e o código. Vídeo, voz e imagens existem só no PC. Em outro computador, crie a pasta `teste-estilo/voz` e rode `voz.py`, `voz_abertura.py` e `som.py` antes de exportar.
 
@@ -33,7 +33,7 @@ Regra de Rafael em 01/01/2027: daqui para frente, todo vídeo animado tem estas 
 | Início padrão com voz falando da sala e do vidro | Desenhos aprovados; voz e texto rejeitados | "Muito estranho". Ele quer suspense sem explicar nada, que sirva para todos e siga um formato já usado pelos mais vistos |
 | Início "Porta sem fala": 6 s, sem voz, só a placa e um "?" escritos | Aprovado em vídeo em 01/01/2027 | Ele escolheu este entre 3 roteiros |
 | Fim falado, com contagem de parasitas e votação entre três | Rejeitado | "Muito limitado". Ele não quer que pareça que existe um número certo: "a gente deixa um número aberto" |
-| Fim sem fala: vidro, estante, pergunta na tela e a porta fechando com o nome | Mandado no vídeo inteiro em 01/01/2027, falta a resposta | Ele descreveu este fim |
+| Fim sem fala: vidro, estante, pergunta na tela e a porta fechando com o nome | Aprovado no vídeo inteiro em 01/01/2027 | Ele descreveu este fim |
 
 ## Ordem de trabalho
 
@@ -115,7 +115,16 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 - Com o Andrew, escreva números e siglas por extenso, senão podem sair em inglês.
 - O gravador (edge-tts 7.4.3) fica em uma pasta temporária do Windows, `%TEMP%\atlas_voice_lib`. Se ela sumir: `python -m pip install --target "$env:TEMP\atlas_voice_lib" edge-tts==7.4.3`.
 - A versão 7.2.8, instalada no Python, dá erro 403. É a versão, não o serviço fora do ar.
-- Licença da voz para vídeo monetizado: pendente.
+- **Licença da voz, conferida em 01/01/2027: a gravação atual não serve para vídeo monetizado.** O YouTube exige direito comercial sobre todo som e imagem do vídeo ([regra](https://support.google.com/youtube/answer/2490020)). O edge-tts é um programa gratuito não oficial, e não achei documento da Microsoft que libere uso comercial do áudio dele ([o fórum dela responde o mesmo](https://learn.microsoft.com/en-us/answers/questions/6102333/is-microsoft-edge-tts-permitted-for-commercial-use)).
+- **Caminho com permissão escrita:** gravar a mesma voz, `en-US-AndrewMultilingualNeural`, no Azure Speech, plano pago (S0). Os [termos da Microsoft](https://www.microsoft.com/licensing/terms/productoffering/MicrosoftAzure/MCA) dão uso comercial só a quem está no plano pago; o grátis (F0) não serve, e áudio feito nele [teria de ser refeito](https://learn.microsoft.com/en-us/answers/questions/5805156/please-clarify-the-conflicting-information-regardi).
+  - Custo: US$ 15 (R$ 85,16) por 1 milhão de caracteres, antes de impostos, na [tabela da Microsoft](https://prices.azure.com/api/retail/prices). A narração da lombriga tem 2.922 caracteres: cerca de R$ 0,25 por gravação completa.
+  - A conta é do Rafael: o cadastro confere um cartão. Ele guarda a chave; ela não entra no repositório.
+  - O kit de programação do Azure também informa o segundo de cada palavra ([`WordBoundary`](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis)), que é do que o `marcas.js` precisa.
+  - Não verificado: se a fala sai idêntica à atual. Se mudar, regravar tudo, gerar os tempos de novo e exportar.
+  - Não verificado: se usar só o crédito grátis de conta nova conta como plano pago.
+- **Regravar antes de publicar:** o YouTube [não deixa trocar um vídeo já publicado](https://support.google.com/youtube/answer/55770).
+- **Saída grátis, com outra voz:** Kokoro, [licença Apache 2.0](https://huggingface.co/hexgrad/Kokoro-82M), 3 vozes em português do Brasil. Não testada; trocaria a voz aprovada.
+- Não achei regra do YouTube que proíba voz sintética. O risco é outro: canal com vídeos que parecem feitos no mesmo molde [não monetiza](https://support.google.com/youtube/answer/1311392). Início e fim iguais são aceitos; o conteúdo de cada parasita tem de mudar de verdade.
 
 ## Erros desta vez e como evitar
 
