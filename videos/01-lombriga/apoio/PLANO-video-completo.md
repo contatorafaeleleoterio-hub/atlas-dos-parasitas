@@ -19,7 +19,9 @@ São 7 blocos, um por sessão. Você aprova em 2 pontos: as mãos (bloco 2) e o 
 
 ## Status
 
-Aprovado por Rafael em 01/01/2027. Nenhum bloco começado. Próximo: bloco 1. Retomar com: "continuar o vídeo de apoio".
+Aprovado por Rafael em 01/01/2027. Em produção por rodadas no mesmo dia (meta dada por ele: entregar pronto, com provas). Retomar com: "continuar o vídeo de apoio".
+
+- **Bloco 1, pronto:** 20 falas gravadas (Andrew entrega o tempo por palavra), total de 229,6 s (3min50s, e não 4min30s). Abertura e cenas 1, 6 e 9 conferidas em 20 fotos no segundo das palavras.
 
 ## Como vai funcionar
 

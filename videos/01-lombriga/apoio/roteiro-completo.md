@@ -30,11 +30,11 @@ As letras em "Fonte" estão explicadas no fim.
 - **Na tela:** 30 cm
 - **Fonte:** A, C, D
 
-### Cena 2 • O nome
+### Cena 2 • Quanta gente tem
 
-- **Fala:** Esta é a lombriga. Nome científico: Ascaris lumbricoides. O centro de controle de doenças dos Estados Unidos calcula pelo menos setecentos e setenta milhões de pessoas infectadas.
+- **Fala:** O centro de controle de doenças dos Estados Unidos calcula pelo menos setecentos e setenta milhões de pessoas infectadas.
 - **Ação:** começa com uma silhueta humana e um ponto dourado na barriga. Outras vão surgindo, o contador sobe, e termina com uma multidão de pontos acesos.
-- **Na tela:** Lombriga, *Ascaris lumbricoides*, 770 milhões de pessoas ou mais
+- **Na tela:** 770 milhões de pessoas ou mais
 - **Fonte:** D
 
 ### Cena 3 • O formato
@@ -156,7 +156,8 @@ As letras em "Fonte" estão explicadas no fim.
 
 ### Cena 18 • Fechamento
 
-- **Fala:** Adulta, ela passa da régua. No começo, é um ovo que ninguém vê a olho nu. É ali que dá para cortar o caminho. No episódio um, uma mulher eliminou uma lombriga, e três amostras não mostraram nenhum ovo. Veja por quê.
+- **Fala:** Adulta, ela passa da régua. No começo, é um ovo que ninguém vê a olho nu. É ali que dá para cortar o caminho.
+- **Fala, parte 2:** No episódio um, uma mulher eliminou uma lombriga, e três amostras não mostraram nenhum ovo. Veja por quê.
 - **Ação:** começa com a lombriga da cena 1 sobre a régua. Ela encolhe de trás para frente, vira larva, depois ovo, e some na ponta de um dedo. A luz apaga e entra a assinatura.
 - **Na tela:** Atlas dos Parasitas
 - **Fonte:** A, caso do EP01 (fonte J da pesquisa)
@@ -172,7 +173,7 @@ As letras em "Fonte" estão explicadas no fim.
 | Corpo e intestino por dentro | 6 |
 | Engolir o ovo e os três caminhos | 9 |
 
-Faltam as outras 15 cenas. Como a abertura já diz o nome, a cena 2 pode começar direto no número de pessoas.
+Faltam as outras 15 cenas. Como a abertura já diz o nome, a cena 2 começa direto no número de pessoas. A cena 18 tem a fala em duas partes: a segunda cita o episódio um e sai fácil, se este vídeo for publicado antes dele.
 
 **Cena mais difícil:** a 15, porque mão em animação fica falsa com facilidade. Testar antes das outras. Se não convencer, mostrar a sujeira e a espuma bem de perto, sem a mão inteira.
 
