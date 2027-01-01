@@ -113,15 +113,23 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 
 - **A do teste (Antônio) é provisória.** Para o EP01, Rafael escolheu `en-US-AndrewMultilingualNeural`, sem mudar velocidade nem tom. O roteiro de apoio pede a mesma voz do EP01.
 - Com o Andrew, escreva números e siglas por extenso, senão podem sair em inglês.
-- O gravador (edge-tts 7.4.3) fica em uma pasta temporária do Windows, `%TEMP%\atlas_voice_lib`. Se ela sumir: `python -m pip install --target "$env:TEMP\atlas_voice_lib" edge-tts==7.4.3`.
+- O gravador (edge-tts 7.4.3) fica em uma pasta temporária do Windows, `%TEMP%\atlas_voice_lib`. Se ela sumir: `python -m pip install --target "$env:TEMP\atlas_voice_lib" edge-tts==7.4.3`. Para o kit do Azure, o mesmo comando com `azure-cognitiveservices-speech==1.53.2`.
 - A versão 7.2.8, instalada no Python, dá erro 403. É a versão, não o serviço fora do ar.
 - **Licença da voz, conferida em 01/01/2027: a gravação atual não serve para vídeo monetizado.** O YouTube exige direito comercial sobre todo som e imagem do vídeo ([regra](https://support.google.com/youtube/answer/2490020)). O edge-tts é um programa gratuito não oficial, e não achei documento da Microsoft que libere uso comercial do áudio dele ([o fórum dela responde o mesmo](https://learn.microsoft.com/en-us/answers/questions/6102333/is-microsoft-edge-tts-permitted-for-commercial-use)).
 - **Caminho com permissão escrita:** gravar a mesma voz, `en-US-AndrewMultilingualNeural`, no Azure Speech, plano pago (S0). Os [termos da Microsoft](https://www.microsoft.com/licensing/terms/productoffering/MicrosoftAzure/MCA) dão uso comercial só a quem está no plano pago; o grátis (F0) não serve, e áudio feito nele [teria de ser refeito](https://learn.microsoft.com/en-us/answers/questions/5805156/please-clarify-the-conflicting-information-regardi).
   - Custo: US$ 15 (R$ 85,16) por 1 milhão de caracteres, antes de impostos, na [tabela da Microsoft](https://prices.azure.com/api/retail/prices). A narração da lombriga tem 2.922 caracteres: cerca de R$ 0,25 por gravação completa.
-  - A conta é do Rafael: o cadastro confere um cartão. Ele guarda a chave; ela não entra no repositório.
+  - Direitos: a cláusula não cita royalties nem prazo para usar o áudio. Em troca, a Microsoft exige avisar que a voz é sintética ([código de conduta](https://learn.microsoft.com/en-us/legal/ai-code-of-conduct)). O aviso do fim padrão cumpre isso: não tirar.
+  - A conta é do Rafael, pelo botão "Pré-pago" da [página da Microsoft](https://azure.microsoft.com/pt-br/pricing/purchase-options/azure-account), que quer dizer pagar só pelo uso. No Brasil só passa [cartão de crédito](https://azure.microsoft.com/pt-br/pricing/offers/ms-azr-0003p/): débito, pré-pago e [virtual](https://learn.microsoft.com/en-us/azure/cost-management-billing/troubleshoot-billing/troubleshoot-declined-card) são recusados.
   - O kit de programação do Azure também informa o segundo de cada palavra ([`WordBoundary`](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis)), que é do que o `marcas.js` precisa.
-  - Não verificado: se a fala sai idêntica à atual. Se mudar, regravar tudo, gerar os tempos de novo e exportar.
+  - Não verificado: se a fala sai idêntica à atual. O gravador compara palavra por palavra e diz se basta trocar o som ou se é preciso exportar o desenho de novo. Na voz de hoje, 2 falas gravadas outra vez saíram com os mesmos tempos.
   - Não verificado: se usar só o crédito grátis de conta nova conta como plano pago.
+- **Como regravar no Azure** (Rafael escolheu este caminho em 01/01/2027):
+  1. Rafael cria a conta.
+  2. No portal do Azure, ele cria o recurso de fala: região East US e plano pago S0. O F0 é o grátis e não serve.
+  3. Ele guarda a chave cifrada no próprio PC, sem mandar no chat: `Read-Host 'Cole a chave do Azure e aperte Enter' -AsSecureString | ConvertFrom-SecureString | Set-Content "$env:USERPROFILE\.atlas-azure"`.
+  4. Na pasta `videos/01-lombriga/apoio/narracao-azure/`: `python voz.py` mostra o custo, `python voz.py --grava` grava e compara, `python ../completo/som.py` põe a trilha.
+  5. Tempos iguais: trocar só o som do vídeo. Tempos diferentes: usar o `marcas.js` novo e exportar. Rafael vê o vídeo antes de publicar.
+  - Testado sem a chave: custo, chave errada, leitura da chave cifrada e montagem, que saiu idêntica à aprovada com o mesmo áudio. A gravação de verdade ainda não foi testada.
 - **Regravar antes de publicar:** o YouTube [não deixa trocar um vídeo já publicado](https://support.google.com/youtube/answer/55770).
 - **Saída grátis, com outra voz:** Kokoro, [licença Apache 2.0](https://huggingface.co/hexgrad/Kokoro-82M), 3 vozes em português do Brasil. Não testada; trocaria a voz aprovada.
 - Não achei regra do YouTube que proíba voz sintética. O risco é outro: canal com vídeos que parecem feitos no mesmo molde [não monetiza](https://support.google.com/youtube/answer/1311392). Início e fim iguais são aceitos; o conteúdo de cada parasita tem de mudar de verdade.
