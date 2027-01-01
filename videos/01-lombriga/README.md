@@ -1,0 +1,60 @@
+# Comece aqui · EP. 01 · O mistério dos 12,5 cm
+
+Guia para o agente que gera as páginas do storyboard no ChatGPT.
+Se o Rafael mandou só o link deste arquivo, o pedido é: **gerar a próxima página pendente da tabela abaixo.**
+
+## O projeto
+
+Storyboard cinematográfico do primeiro vídeo do canal Atlas dos Parasitas: 48 quadros em 4 páginas de 12. Depois, cada quadro vira cena de vídeo no Google Flow.
+O planejamento está fechado. Não reinicie, não mude a ordem dos quadros e não reescreva as legendas.
+
+## Situação das páginas
+
+| Página | Título | Quadros | Situação | Prompt |
+|---|---|---|---|---|
+| 1 | O mistério dos 12,5 cm | 01 a 12 | **Aprovada** | [pagina-1.md](prompts/pagina-1.md), só para consulta |
+| 2 | A viagem da larva | 13 a 24 | Pendente | [pagina-2.md](prompts/pagina-2.md) |
+| 3 | A volta ao intestino | 25 a 36 | Pendente | [pagina-3.md](prompts/pagina-3.md) |
+| 4 | Dois meses de dor | 37 a 48 | Pendente | [pagina-4.md](prompts/pagina-4.md) |
+
+Se uma página já foi aprovada na conversa, ela conta como pronta, mesmo que a tabela ainda diga "Pendente".
+
+## O que fazer
+
+1. Abra a imagem da página 1 aprovada e analise antes de gerar qualquer coisa. Procure nesta ordem:
+   - Biblioteca do ChatGPT: `O mistério dos 12,5 cm(1).png`, ID `libfile_7314d0b54fcc8191b1d94dc9847afddc`
+   - Neste repositório: [imagens/pagina-1.png](imagens/pagina-1.png)
+   - Se não conseguir ver a imagem por nenhum dos dois caminhos, peça ao Rafael para anexar e espere. Não gere sem ela.
+2. Abra o arquivo de prompt da próxima página pendente e leia inteiro. Se não conseguir abrir, avise. Não invente o conteúdo.
+3. Gere a página com esse prompt, usando a imagem da página 1 como referência visual direta na ferramenta de imagem. Se já houver outras páginas aprovadas, use também.
+4. Confira o resultado com a lista abaixo. Se algo falhar, corrija antes de entregar.
+5. Entregue UMA página e espere a aprovação do Rafael. Só depois passe para a próxima.
+
+## O que preservar da página 1
+
+- Formato quadrado, grade de 3 colunas e 4 linhas, 12 imagens horizontais em 16:9.
+- Numeração e legendas abaixo das imagens.
+- Tipografia, cores, iluminação e composição.
+- Realismo cinematográfico e suspense científico.
+- Continuidade dos personagens e do parasita.
+- Cabeçalho e rodapé padronizados. Os textos exatos estão em cada prompt.
+
+**Exceção:** no quadro 01, a sombra do verme termina perto do 13. O certo é 12,5. Não copie esse erro no quadro 48.
+
+## Conferência antes de entregar
+
+- [ ] 12 quadros, sem repetir, faltar ou sobrar.
+- [ ] Números na sequência da página.
+- [ ] Legendas iguais às do prompt, com todos os acentos.
+- [ ] Cabeçalho, número da página e rodapé corretos.
+- [ ] Nenhum rosto, sangue, ferida, logotipo ou texto extra.
+- [ ] Verme, ovo e larva como descrito em CONTINUIDADE.
+
+## O que ignorar
+
+- A pasta `imagens/referencia-antiga` e qualquer versão vertical das pranchas.
+- Nos prompts, "CORREÇÃO" marca algo que estava errado nas versões antigas. Basta seguir a descrição.
+
+## Outros arquivos
+
+- [roteiro.md](roteiro.md): roteiro completo, para tirar dúvida sobre o sentido de uma cena. Se ele divergir do prompt na imagem ou na legenda, vale o prompt.

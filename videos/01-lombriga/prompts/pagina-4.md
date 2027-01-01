@@ -1,7 +1,7 @@
 # Página 4 · prompt
 
 ```text
-Refaça a prancha "Dois meses de dor" como UMA única imagem com 12 quadros. Use as pranchas anexadas como referência de estilo, luz, cores, personagens e aparência do verme. Se as páginas 1, 2 e 3 novas estiverem anexadas, elas mandam no visual. Siga a numeração nova abaixo, não a das pranchas antigas.
+Crie a prancha "Dois meses de dor" como UMA única imagem com 12 quadros. Use a página 1 aprovada ("O mistério dos 12,5 cm") e as páginas 2 e 3, se já estiverem prontas, como referência visual direta de formato, tipografia, estilo, luz, cores, personagens e aparência do verme. Ignore as versões antigas, verticais. Siga a numeração abaixo.
 
 FORMATO
 Folha quadrada, na maior resolução possível. Grade de 3 colunas por 4 linhas, lida da esquerda para a direita e de cima para baixo. Os 12 quadros têm o mesmo tamanho, horizontais, proporção 16:9. Número e legenda ficam numa faixa escura ABAIXO de cada quadro. Nada escrito por cima das imagens, exceto os números gravados na régua do quadro 48.
