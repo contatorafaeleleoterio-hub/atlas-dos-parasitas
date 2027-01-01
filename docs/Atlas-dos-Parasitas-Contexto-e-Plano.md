@@ -59,7 +59,7 @@ As etapas abaixo são propostas de trabalho. As decisões criativas e comerciais
 |---|---|---|
 | 01 | Definir formato editorial | Manual com público, duração de teste, voz, narrativa, fontes, visual, som, retenção e Shorts. Aplicar a estrutura a uma espécie como exercício. |
 | 02 | Pesquisar e priorizar 20 espécies | Tabela com nome comum e científico, pergunta central, evidências de interesse, concorrência, fontes e viabilidade visual. Justificar a escolha do piloto. |
-| 03 | Criar roteiro mestre | Modelo que relacione narração, imagem, tempo estimado e fonte de cada afirmação. Preencher uma versão para o piloto. |
+| 03 | Receber o roteiro do Mestre | Modelo que relacione narração, imagem, tempo estimado e fonte de cada afirmação. Preencher uma versão para o piloto. |
 | 04 | Escolher ferramentas | Testar a mesma cena curta em opções de narração, ilustração e edição. Registrar qualidade, custo, tempo, licença comercial e facilidade de correção. |
 | 05 | Produzir o piloto | Vídeo privado, legendas, thumbnail, título, descrição, referências e registro de revisão científica e audiovisual. |
 | 06 | Publicar e medir | Após revisão, publicar e registrar indicadores em 7 e 28 dias. Documentar uma hipótese de melhoria para o próximo vídeo. |
@@ -80,10 +80,6 @@ As etapas abaixo são propostas de trabalho. As decisões criativas e comerciais
 | Imagem e som | Alternar ilustrações, diagramas e registros licenciados. Priorizar a inteligibilidade da voz e evitar efeitos de choque. |
 | Retenção | Marcar no roteiro onde o espectador recebe uma resposta, vê uma transformação ou acompanha a troca de hospedeiro. |
 | Shorts | Extrair uma pergunta com resposta completa e contexto suficiente para funcionar isoladamente. |
-
-### Exemplo de exercício editorial
-
-A thumbnail existente pergunta **“Tênia — como ela se fixa?”**. Antes de roteirizar, escolher uma espécie de tênia e confirmar em fontes confiáveis quais estruturas pertencem a ela. A imagem deve mostrar o mesmo organismo e estágio descritos na narração. Se o desenho divergir, corrigir ou substituir a arte antes de publicar.
 
 ### Revisão científica
 

@@ -31,6 +31,6 @@ Contagens acumuladas indexadas no YouTube, sem soma entre vídeos. Seleção em 
 
 ## Próxima decisão
 
-Testar uma história de suspense científico com uma espécie, se houver conteúdo para 10–14 minutos. Preservar 6–9 minutos como alternativa do manual. Candidato por alcance temático — verme-crina-de-cavalo. Referência narrativa — lagarta. Para o grilo, usar [Thomas et al.](https://openurl.ebsco.com/contentitem/gcd%3A6591403?crl=c&id=ebsco%3Agcd%3A6591403&jrnl=1010061X) e distinguir Paragordius tricuspidatus da espécie citada pelo vídeo. O estudo encontrou maior probabilidade de entrada na água, sem evidência de detecção a distância.
+Testar uma história de suspense científico com uma espécie, se houver conteúdo para 10–14 minutos. Preservar 6–9 minutos como alternativa do manual. Candidato por alcance temático — verme-crina-de-cavalo. Referência narrativa — lagarta.
 
 Se autorizado, testar três histórias e uma coletânea exploratória. Registrar em 7, 14 e 28 dias impressões, CTR por origem, retenção aos 30 s, minutos médios, percentual médio, horas qualificadas e custo. Quatro minutos representam 40% de 10 min e 28,6% de 14 min. Um único vídeo de lista não isola o efeito do formato. Os limites de 10 mil views ou 4 min são critérios internos propostos. Nenhuma alteração do manual ou publicação foi realizada.

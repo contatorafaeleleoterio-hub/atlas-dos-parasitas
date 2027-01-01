@@ -1,19 +1,19 @@
 # Handoff — Atlas dos Parasitas — 01/01/2027
 
-**Status** — Pré-produção. O [roteiro V1 da lombriga](videos/lombriga/Atlas-dos-Parasitas-Lombriga-Roteiro-V1.md) virou base: o Mestre tem uma **versão melhorada**, feita a partir dele, e vai entregá-la na próxima sessão. Ela ainda não está nesta pasta. Nada publicado, Flow sem uso, nenhum crédito gasto.
+**Status** — Pré-produção. Roteiro novo e imagens do Mestre salvos sem alteração. Nada publicado, nenhum crédito gasto.
 
-**Feito nesta sessão** — [Demanda no YouTube V3](docs/Atlas-dos-Parasitas-Demanda-YouTube-V3.md): 1.942 vídeos comparados; a lombriga, na busca "vermes", será o primeiro vídeo. Fontes médicas conferidas e roteiro completo escrito: 49 takes, 8:43 previstos, dois casos reais e cinco pausas de aula.
+**Vigente** — [Roteiro da lombriga](videos/01-lombriga/roteiro.md), 24 cenas, 10min40s. [Imagens](videos/01-lombriga/imagens/): página 1 nova pronta (12 de 48 quadros). As 4 pranchas antigas ficam em `referencia-antiga`, só para anexar ao gerar as páginas 2 a 4.
 
-**Onde parou** — O grilo deixa de ser o primeiro vídeo e fica guardado. [Roteiro V2](videos/ep01/Atlas-dos-Parasitas-EP01-Roteiro-V2.md) aprovado em 30/12/2026 (22 takes, 255 s), com V1 preservado. [Decupagem](videos/ep01/Decupagem-EP01.md), [fichas](videos/ep01/fichas/README.md), 14 diagramas e [storyboard](videos/ep01/storyboard.html) prontos na versão atual. Verme-base, piscina e borda aprovados.
+**Regra do Mestre** — Usar somente esse roteiro. Os anteriores foram apagados em 01/01/2027 por ordem dele. Não recuperar do histórico do Git, não citar, não reaproveitar e não guardar cópia de versão antiga. A tabela "O que mudou na V1", no começo do roteiro, fala do texto apagado: ignorar. Os códigos T01 a T49 dela não são os números dos quadros.
 
-**Direção do Mestre** — Tom bem agressivo, suspense e terror, com começo, meio e fim; história com pausas para explicar o parasita com muita ilustração e exemplo; sintomas que quase ninguém liga a verme; prevenção bem clara; levar a pessoa a investigar e fazer revisão de saúde; servir como videoaula em escolas. Tratamento só por princípio ativo. Sem inventar. Saúde humana só cabe em parasita humano.
+**Conferido** — Os dois casos (Teerã e Rafsanjan) batem com os artigos originais. Ciclo, tempos e medidas batem com a [pesquisa](docs/pesquisa-lombriga-fontes.md). Fontes 7 a 13 do roteiro não foram reabertas.
 
-**Próximo passo** — Receber do Mestre o novo roteiro e salvar como V2 em `videos/lombriga/`, preservando o V1. Conferir só os fatos novos ou alterados contra as fontes e limites do fim do V1 e apontar o que não tiver fonte, sem reescrever o texto dele. Com a aprovação, cronometrar a leitura e montar a biblioteca visual.
+**Pendências nas imagens**
+- Página 1, quadro 01: a sombra termina perto do 13. Deve terminar em 12,5. Corrigir ao gerar o quadro em alta.
+- As páginas têm cerca de 1254 × 1254. Servem de guia, não de imagem final para vídeo 16:9.
 
-**Blockers** — Entrega do novo roteiro pelo Mestre. Nenhum médico ou professor revisou o V1. Pendências do grilo (perfil com 4 patas, Thomas 2002, teste da C07) ficam guardadas com ele.
+**Próximo passo** — Receber e conferir as páginas 2, 3 e 4, geradas com os [prompts](videos/01-lombriga/prompts/), e salvar como `pagina-2.png` a `pagina-4.png`. Depois, gerar quadro a quadro em alta.
 
-**Regras que continuam** — Biblioteca visual antes da C07. Flow pelo navegador a partir do chat, com custo confirmado e autorização antes de gastar. T17 usa luz refletida (Ponton, p. 393). Ver [contexto](CONTEXTO_DO_PROJETO.md).
-
-**Arquivos tocados** — `videos/lombriga/Atlas-dos-Parasitas-Lombriga-Roteiro-V1.md` (novo), `docs/Atlas-dos-Parasitas-Demanda-YouTube-V3.md` (novo) e `HANDOFF.md`.
+**Regras que continuam** — Tratamento só por princípio ativo. Sem inventar. Flow pelo navegador a partir do chat, com custo confirmado e autorização antes de gastar. Ver [contexto](CONTEXTO_DO_PROJETO.md).
 
 **Retomar com:** abrir a sessão nesta pasta (`#03_atlas_dos_parasitas`) e escrever "continuar".

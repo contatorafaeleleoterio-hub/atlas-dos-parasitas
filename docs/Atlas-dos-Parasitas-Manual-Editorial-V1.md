@@ -23,19 +23,6 @@ Preencher uma ficha por episódio. Se a pergunta não tiver resposta sustentada 
 
 Usar frases curtas. Apresentar a função antes do termo técnico. Evitar atribuir intenção ao parasita, exagerar riscos ou transformar uma ocorrência rara em regra. Na leitura em voz alta, substituir cada termo que exija uma explicação sem contribuir para a pergunta.
 
-## 3. Estrutura de teste para sete minutos
-
-| Tempo | Função | O que o espectador recebe |
-|---|---|---|
-| 0:00–0:30 | Abrir com o detalhe decisivo e a pergunta da capa | Uma pista concreta antes de qualquer apresentação do canal |
-| 0:30–1:15 | Identificar espécie, fase e hospedeiro | Resposta curta e localização do fenômeno |
-| 1:15–3:00 | Mostrar o mecanismo em detalhe | Uma sequência visual que explica como ocorre |
-| 3:00–5:00 | Recuar no ciclo de vida e voltar à cena inicial | Relação entre ambiente, transmissão e mudanças de fase |
-| 5:00–6:20 | Desfazer uma confusão comum | Uma distinção sustentada por evidência e seu limite |
-| 6:20–7:00 | Retomar a imagem de abertura | Resposta completa e convite para sugerir outra espécie |
-
-Adaptar os tempos à complexidade. Cortar repetições mesmo que o vídeo fique mais curto. Incluir distribuição, efeitos e história da descoberta quando ajudarem a responder à pergunta. Marcar no roteiro cada nova resposta, transformação ou troca de hospedeiro. Se um trecho apenas repetir a narração anterior, condensá-lo.
-
 ## 4. Evidência e revisão
 
 Começar por referências de parasitologia e revisões científicas. Consultar o estudo original para números, descobertas recentes e mecanismos específicos. Buscar confirmação independente para afirmações controversas. Conferir o texto integral pertinente e registrar divergências.
@@ -59,25 +46,6 @@ Conferir nome, sinônimos, hospedeiros e fases. Vincular cada frase relevante e 
 - Registrar autor, origem, licença, permissão comercial e crédito de cada recurso. Substituir materiais com direitos incertos.
 - Priorizar a voz, reduzir a trilha durante explicações e evitar efeitos de choque. Testar no alto-falante do celular. Revisar nomes científicos nas legendas e na pronúncia.
 
-## 6. Exercício de aplicação | Taenia saginata
-
-**Uso interno.** Espécie escolhida apenas para testar a pergunta da thumbnail existente. O piloto permanece aberto.
-
-| Bloco | Aplicação |
-|---|---|
-| Abertura | “Como a tênia do boi se prende ao intestino humano sem usar ganchos?” Mostrar a extremidade anterior ampliada. |
-| Identificação | Localizar o verme adulto no intestino delgado humano. Apresentar a estrutura de fixação, chamada escólex. |
-| Mecanismo | Destacar as quatro ventosas do escólex. Mostrar a posição de contato com a parede intestinal em esquema. Evitar simular forças ou movimentos sem fonte específica. |
-| Ciclo | Mostrar ovos eliminados com as fezes humanas, ingestão pelo bovino, fase larval nos músculos e ingestão de carne infectada crua ou malcozida. Retornar à fase adulta no ser humano. |
-| Distinção | Separar a fase larval no bovino da fase adulta ilustrada na abertura. Explicar que a ausência de ganchos vale para a espécie apresentada. |
-| Fecho | “A tênia do boi adulta se fixa ao intestino delgado pelo escólex, uma estrutura com quatro ventosas e sem ganchos.” Retomar o desenho inicial com as estruturas identificadas. |
-
-**Base consultada em 30/12/2026** — [CDC DPDx, Taeniasis](https://www.cdc.gov/dpdx/taeniasis/index.html). A seção *Life Cycle* sustenta o ciclo e o local de fixação. A seção *Taenia spp. scoleces*, figura C, documenta as quatro ventosas e a ausência de rostelo e ganchos em *T. saginata*. A consulta não autoriza automaticamente a reprodução da figura.
-
-**Pendência visual** — Comparar a arte V1 com a figura C antes de qualquer uso didático. Se o ângulo ocultar estruturas essenciais, usar um segundo esquema conferido. Preservar os arquivos de marca.
-
-**Short de teste** — “Essa tênia tem ganchos? A tênia do boi, chamada Taenia saginata, tem quatro ventosas na extremidade que a prende ao intestino delgado humano. Essa parte se chama escólex. Nessa espécie, ela não tem ganchos.” Exibir o nome e o desenho juntos, com a fonte na descrição. O trecho deve funcionar isoladamente.
-
 ## 7. Critérios para liberar um episódio
 
 - [ ] Uma pessoa sem formação em biologia consegue explicar a resposta após assistir à prévia.
@@ -95,6 +63,6 @@ Desde o piloto, registrar horas por tarefa, gastos diretos e retrabalho. Aos 7 e
 
 Como experimento opcional, medir cliques numa ficha visual gratuita. Cliques medem interesse em aprofundamento. A disposição a pagar exige teste próprio. Automatizar primeiro verificações repetitivas, como campos ausentes e nomes de arquivos, mantendo a revisão científica humana.
 
-**Registro de 30/12/2026** — A V1 transforma o plano inicial em critérios de produção e usa a pergunta da tênia para testar a estrutura sem antecipar a seleção do piloto. Aguardam avaliação o público, a duração, a ordem narrativa e o exemplo de Short. Após validação, a etapa 02 prevê comparar 20 espécies por interesse, concorrência, qualidade das fontes e viabilidade visual.
+**Registro de 30/12/2026** — A V1 transforma o plano inicial em critérios de produção. Aguardam avaliação o público e a duração. Após validação, a etapa 02 prevê comparar 20 espécies por interesse, concorrência, qualidade das fontes e viabilidade visual.
 
 **Documentos de origem** — Atlas-dos-Parasitas-Contexto-e-Plano.md, README.md, docs/identidade.md e docs/prompts.md.

@@ -59,5 +59,3 @@ Um exemplo por tema localizado em 30/12/2026. Contagens acumuladas indexadas, su
 |oxiúros|[Biologia com Samuel Cunha](https://www.youtube.com/watch?v=v-BCdtKR7eo)|2017-02-19|178467|
 |tênia|[Facilitando a Medicina](https://www.youtube.com/watch?v=Oo0J76L-hWY)|2020-11-02|125060|
 |tricuríase|[Biologia com Samuel Cunha](https://www.youtube.com/watch?v=VvQ7nBr17Ps)|2017-03-05|155070|
-
-Aguardar validação do piloto antes do roteiro mestre.

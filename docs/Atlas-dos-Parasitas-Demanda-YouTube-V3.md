@@ -37,7 +37,7 @@ Critério do Mestre: atender o que já é procurado no YouTube, não inventar te
 
 **Ressalva:** 4.744 curtidas para 1,1 mi é pouco (0,43%; a coletânea do canal Bacterium tem 2,9%). Pode ter havido anúncio pago ou empurrão externo; não dá para confirmar. Por isso a decisão se apoia também na demanda geral por vermes e no vídeo do Discovery.
 
-## Roteiros dos campeões
+## Como os campeões organizam o vídeo
 **[Lombriga, Marlon Valle, 8:30](https://www.youtube.com/watch?v=5ftPEKJTQ1A)**
 1. 0:00 sintoma sem explicação (tosse, falta de ar)
 2. 0:15 causa invisível: a pessoa engoliu algo microscópico
@@ -60,21 +60,8 @@ Critério do Mestre: atender o que já é procurado no YouTube, não inventar te
 4. **Annita ou albendazol?** Só esse comparativo tem 1,50 mi.
 5. Medo, nojo e memória de infância: assunto que gera relato.
 
-## Estrutura proposta (8 a 9 min)
-1. **0:00** Tosse que ninguém explica; o culpado não nasceu no pulmão
-2. **0:20** Promessa: como entra, como saber e qual remédio os órgãos de saúde indicam
-3. **0:45** Como pega
-4. **2:00** A viagem: intestino, fígado, pulmão, garganta
-5. **4:00** Sintomas, e por que muita gente não sente nada
-6. **5:15** Quando vira emergência: bolo de vermes
-7. **6:15** Exame e por que pode falhar
-8. **7:00** Remédio, por princípio ativo e sem dose
-9. **8:00** Como não pegar de novo
-
-Avisar no começo que o remédio será dito, e cumprir. Título de trabalho: "Lombriga: o verme que sobe até a garganta (e o remédio que mata)".
-
 ## Base médica já conferida
 - [OMS](https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections): cerca de 1,5 bilhão de pessoas com vermes transmitidos pelo solo (não só lombriga). Infecção leve costuma não dar sintoma; carga alta pode obstruir o intestino. Os ovos levam cerca de 3 semanas para infectar; não passa direto de pessoa a pessoa.
 - [CDC](https://www.cdc.gov/sth/hcp/clinical-care/index.html): albendazol, mebendazol e ivermectina para ascaridíase. Gravidez, amamentação e criança pequena exigem avaliação médica.
 - **Não repetir "todo adulto deve tomar":** a OMS indica tratamento periódico para grupos de risco em áreas endêmicas, não para adultos em geral.
-- **Conferido em 31/12/2026:** nitazoxanida (segunda linha na SBP), orientação do Ministério da Saúde, falha do exame de fezes e migração pulmonar. Fontes e limites no fim do [roteiro V1](../videos/lombriga/Atlas-dos-Parasitas-Lombriga-Roteiro-V1.md).
+- **Conferido em 31/12/2026:** nitazoxanida (segunda linha na SBP), orientação do Ministério da Saúde, falha do exame de fezes e migração pulmonar. Fontes e limites na [pesquisa da lombriga](pesquisa-lombriga-fontes.md).

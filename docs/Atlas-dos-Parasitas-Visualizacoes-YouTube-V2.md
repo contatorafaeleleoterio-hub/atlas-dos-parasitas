@@ -3,9 +3,7 @@
 
 A prioridade passa a ser visualizações acumuladas de vídeos individuais. A V1 permanece como histórico de buscas. Os 20 temas originais foram mantidos e o verme-crina-de-cavalo foi incluído. O ranking usa o maior exemplo da amostra por tema, sem somar canais. As contagens indexadas podem estar defasadas. As datas são de publicação. A seleção não mede a audiência típica, a origem geográfica nem a receita.
 
-## Decisão proposta
-
-Para um episódio centrado no comportamento de um parasita, testar “Por que um grilo entra na água quando carrega esse verme?”. O vídeo do Com Ciência Gaia cita Gordius aquaticus. Para o Atlas, propor Paragordius tricuspidatus, espécie estudada em grilos. A mudança de espécie é deliberada. O alcance pertence ao tema e não comprova procura pela espécie. [Estudo sobre entrada na água](https://openurl.ebsco.com/contentitem/gcd%3A6591403?crl=c&id=ebsco%3Agcd%3A6591403&jrnl=1010061X). Evitar afirmar que o verme dirige o grilo até água distante.
+## Leitura
 
 Para alcance em Shorts, priorizar piolho. Para uma aula de ciclo biológico, considerar esquistossomose. A giárdia também tem audiência em conteúdo clínico. A duração do vídeo do verme e dos demais itens sem confirmação de formato precisa ser verificada antes de projetar desempenho para 6–9 minutos.
 

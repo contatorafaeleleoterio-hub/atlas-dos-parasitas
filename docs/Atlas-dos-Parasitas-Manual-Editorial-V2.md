@@ -27,20 +27,6 @@ Usar frases curtas. Apresentar a função antes do termo técnico. Evitar atribu
 
 ## 3. Construção da história
 
-### Exemplo de montagem para 12 minutos
-
-| Tempo | Ação narrativa | O que mostrar |
-|---|---|---|
-| 0:00–0:15 | Abrir com uma consequência inesperada, sem saudação ou vinheta | Uma ação observável em contexto |
-| 0:15–1:00 | Fazer a pergunta central e entregar uma pista | Repetir a ação com um detalhe destacado |
-| 1:00–2:30 | Identificar a espécie e situar o hospedeiro | Nome popular, científico e ambiente |
-| 2:30–4:00 | Reconstruir como os dois se encontram | Entrada no hospedeiro ou lacuna documentada nessa etapa |
-| 4:00–6:30 | Explicar o obstáculo e o mecanismo proposto | Alternar detalhe anatômico e esquema. Indicar incertezas |
-| 6:30–8:30 | Mostrar o que muda para o hospedeiro | Comparação observada em estudo ou registro de campo |
-| 8:30–10:30 | Acompanhar a próxima fase do ciclo | Mudança de ambiente, estágio ou hospedeiro |
-| 10:30–11:40 | Voltar à abertura e responder à pergunta | Recuperar a cena com a explicação e seu limite |
-| 11:40–12:00 | Convidar o público a indicar uma espécie | Mostrar a ficha final e a localização das fontes |
-
 **Retenção.** Em cada bloco, registrar a pergunta em aberto, a informação nova e a imagem que ajuda a entendê-la. Entregar uma resposta parcial antes de abrir outra dúvida. Variar enquadramentos quando a informação mudar. Manter diagramas na tela pelo tempo de leitura. Fazer um único convite à inscrição depois da primeira explicação útil, se couber.
 
 **Variação.** Em um episódio, começar pelo efeito e voltar à origem. Em outro, acompanhar a mudança de hospedeiro ou reconstruir uma descoberta científica. Ajustar a ordem ao que foi observado. Na versão curta, unir apresentação e encontro, reduzir exemplos e preservar a evidência, o desfecho e as incertezas.
@@ -74,22 +60,9 @@ Combinar macro cinematográfico, registros reais licenciados e diagramas do Atla
 
 O título deve sugerir uma ação intrigante. A thumbnail deve acrescentar uma pista visual. Testar o modelo da V1 contra uma versão com poucas palavras. Verificar se ambos prometem algo demonstrado no episódio. Evitar sangue, fezes ou feridas como chamariz.
 
-## 6. Exercício de aplicação | Verme-crina-de-cavalo
+## 6. Shorts derivados
 
-**Candidato ao piloto, sujeito a validação.** O vídeo de grande alcance do Com Ciência Gaia cita *Gordius aquaticus*. Para contar a história do grilo, o recorte proposto é *Paragordius tricuspidatus* em *Nemobius sylvestris*. Não atribuir a uma espécie as imagens ou os resultados da outra.
-
-- **Título em teste** — Por que este grilo entra na água?
-- **Thumbnail em teste** — Grilo à margem da água e a frase “O que há dentro dele?”. Se for preciso mostrar o interior, usar um corte esquemático identificado.
-- **Abertura** — “O grilo entra na água. Pouco depois, um verme comprido sai do corpo dele. O que aconteceu antes desse salto?”
-- **Primeira resposta** — Apresentar a observação de que os grilos parasitados estudados entraram na água com maior frequência que os demais.
-- **Virada** — Perguntar se isso significa que o grilo consegue localizar água de longe. Explicar por que o estudo não sustenta essa conclusão.
-- **Fechamento** — Separar o comportamento observado do mecanismo ainda por verificar. Evitar atribuir intenção ao verme ou afirmar controle total do cérebro.
-
-**Base inicial** — [Thomas e colaboradores, 2002](https://openurl.ebsco.com/contentitem/gcd%3A6591403?crl=c&id=ebsco%3Agcd%3A6591403&jrnl=1010061X). Antes do roteiro, conferir o artigo integral, estudos posteriores, via de entrada, sequência da emergência e procedência das imagens. A abertura é uma proposta de reconstrução. Ajustar a cena à evidência disponível.
-
-### Shorts derivados
-
-Testar dois cortes independentes e um terceiro se houver uma descoberta adicional. Cada corte deve identificar o organismo, responder a uma pergunta e apontar para o episódio completo. No piloto, explorar a saída do verme, a comparação entre grilos e o limite da hipótese de detecção de água. Evitar três versões da mesma cena. Medir separadamente o alcance dos cortes e o tráfego para o vídeo longo.
+Testar dois cortes independentes e um terceiro se houver uma descoberta adicional. Cada corte deve identificar o organismo, responder a uma pergunta e apontar para o episódio completo. Evitar três versões da mesma cena. Medir separadamente o alcance dos cortes e o tráfego para o vídeo longo.
 
 ## 7. Critérios para liberar um episódio
 
@@ -104,7 +77,7 @@ Registrar correções com data, trecho afetado, versão anterior, correção, fo
 
 ### Autoria, IA e monetização
 
-- Guardar notas de pesquisa, versões do roteiro, referências visuais, licenças e registro das escolhas de montagem. A contribuição editorial deve aparecer na explicação, nas comparações e nos diagramas.
+- Guardar notas de pesquisa, roteiro vigente, referências visuais, licenças e registro das escolhas de montagem. A contribuição editorial deve aparecer na explicação, nas comparações e nos diagramas.
 - Declarar no envio cenas realistas geradas ou significativamente alteradas por IA. Manter a indicação na tela para reconstruções científicas. A declaração por si só não reduz a elegibilidade para receita.
 - Não simular um especialista dando orientação de saúde. Em temas humanos, incluir aviso educativo e evitar diagnóstico ou tratamento. Avaliar narração pela clareza, pronúncia e licença de uso.
 - Revisar originalidade e adequação publicitária separadamente. Evitar produção repetitiva, leitura de material alheio e sequências sem explicação. Confirmar os requisitos vigentes no Studio antes da candidatura.
@@ -128,6 +101,6 @@ Registrar correções com data, trecho afetado, versão anterior, correção, fo
 
 ### Histórico de decisões
 
-30/12/2026 — A V2 incorpora a prioridade dada às visualizações e propõe testar narrativas mais longas. O documentário da lagarta serve de referência narrativa. A duração ideal continua em aberto. A V1 preserva o exercício da tênia. O próximo marco é validar espécie e abordagem antes do roteiro mestre.
+30/12/2026 — A V2 incorpora a prioridade dada às visualizações e propõe testar narrativas mais longas. O documentário da lagarta serve de referência narrativa. A duração ideal continua em aberto.
 
 **Base do projeto** — Manual Editorial V1, Visualizações YouTube V2, Auditoria V3 e pesquisa de formatos fornecida por Rafael. As hipóteses de desempenho não constituem promessa de receita.
