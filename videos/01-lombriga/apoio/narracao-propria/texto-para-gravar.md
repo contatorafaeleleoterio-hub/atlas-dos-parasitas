@@ -4,10 +4,17 @@ Uma gravação só, de uns 45 segundos. Ela serve para todos os vídeos.
 
 **Como gravar**
 
-- Gravador do celular, em lugar silencioso, sem música nem ventilador.
-- Celular a um palmo da boca.
-- Fale no tom de quem conta algo para um amigo. Errou uma palavra? Repita a frase e siga.
-- Salve na Área de Trabalho do computador com o nome `minha-voz`. Se mandar pelo WhatsApp, mande como documento: como áudio, perde qualidade.
+- Use o app **Gravador** do iPhone, na pasta Utilitários, sem fone de ouvido. O microfone do notebook é a segunda opção. O gravador do WhatsApp não serve: ele comprime o áudio.
+- Quarto com cama e cortina, porta fechada, sem ventilador, TV ou música. Barulho e eco não saem direito depois.
+- Celular a um palmo da boca, um pouco de lado, para o sopro não bater no microfone.
+- Fale com a sua voz normal, no tom de quem conta algo para um amigo. Não force voz grossa nem use efeito: grave, agudo e velocidade se mudam depois.
+- Errou uma palavra? Repita a frase e siga.
+
+**Como passar para o computador**
+
+- No Gravador, toque na gravação, nos três pontinhos e em Compartilhar. Mande por e-mail para você mesmo.
+- No computador, baixe na Área de Trabalho com o nome `minha-voz`.
+- Se preferir o WhatsApp, mande como documento, nunca como áudio.
 
 **Leia isto**
 
