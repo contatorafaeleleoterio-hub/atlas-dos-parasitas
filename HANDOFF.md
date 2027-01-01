@@ -10,7 +10,7 @@
 **Voz** — Andrew, escolhida por Rafael. As 23 cenas estão gravadas em `videos/01-lombriga/voz/andrew/`. O vídeo ficou com 11min32s.
 **Feito no EP01** — 48 PNGs da [lista V3](videos/01-lombriga/prompts/imagens-v3.md) em [imagens/v3](videos/01-lombriga/imagens/v3/). Nomes, arquivos distintos e 16:9 conferidos. 46 em 1664×936 e c01-d1/d2 em 1632×918. Sem geração de vídeo nesta sessão.
 **Próximo passo do EP01** — Ao receber “continuar o EP01”, revisar com Rafael os quadros finais e corrigir os indicados antes do piloto. Conferir especialmente o alinhamento de c01-d1/d2 e c22-a2/b. Rafael liberou a produção até o fim e reservou a revisão para depois.
-**Git** — Remoto público. O envio da main inclui 21 commits locais, contados em 01/01/2027: 20 do vídeo de apoio e 1 com os 48 quadros da V3 do EP01. Confirmar o envio conjunto com Rafael.
+**Git** — Remoto público. Em 01/01/2027 Rafael autorizou enviar código e texto: foram 7 commits. Os outros 15 seguem só no PC, porque um deles (`b449724`) leva os 48 quadros da V3 do EP01 (imagens, 131 MB) e falta ele decidir sobre elas. Não enviar esse commit sem o sim dele.
 **Pausado por Rafael em 01/01/2027** — Animação da larva por código. Começo em `videos/01-lombriga/animacao/`, sem vídeo exportado. Retomar só se ele pedir.
 **Pendências** — Revisão por profissional de saúde, trocar a voz por uma com licença (vale para o apoio e para o EP01; motivo e fontes na seção Voz do [guia](docs/guia-video-animado.md)), saldo do Flow, conferência no celular e autorização para publicar.
 **Duas séries no canal** — Decisão de Rafael em 01/01/2027: os vídeos animados apresentam os parasitas. As histórias, como o EP01, ele ainda decide se lança; se saírem, são série separada. Os animados não citam as histórias.
