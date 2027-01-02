@@ -1,14 +1,16 @@
-"""Narração do vídeo da lombriga com uma voz copiada no próprio computador: grátis, sem conta e sem internet (Qwen3-TTS 0.6B, licença Apache 2.0).
+"""Narração do vídeo com uma voz copiada no próprio computador: grátis, sem conta e sem internet (Qwen3-TTS 0.6B, licença Apache 2.0).
 Uso, dentro desta pasta, com o Python da ferramenta (~/.atlas-voz/venv/Scripts/python):
   python voz.py           mostra quantas falas faltam
   python voz.py --grava [semente]   grava o que falta com a voz mapeada (para refazer uma fala, apague o .wav e o .json dela e use outra semente)
   python voz.py --confere   acha o segundo de cada palavra, mostra o que saiu diferente do texto e, com tudo pronto, junta as falas
-Depois: python ../completo/som.py põe a trilha, e o desenho é exportado de novo com o marcas.js daqui.
-A voz mapeada fica fora do projeto, em ~/.atlas-voz/copia/minha-voz.pt (feita por mapeia.py, da mesma pasta). É dado pessoal: não vai para o repositório nem para a internet.
-Lê as falas de ../roteiro-completo.md. Gera voz/fala.wav, voz/cenas.json e marcas.js, no mesmo formato de ../completo."""
+  python refaz.py c12:0       refaz só a frase torta (cena e número da frase, contando do zero)
+No vídeo novo fica em completo. Na lombriga, a voz aprovada está em outra pasta: defina NARRACAO com o caminho completo de narracao-joao.
+Depois: completo/som.py, rodado na pasta que tem a voz, põe a trilha.
+A voz padrão dos vídeos fica fora do projeto, em ~/.atlas-voz/copia/voz-padrao.pt (feita por mapeia.py, da mesma pasta). Não vai para o repositório nem para a internet.
+Lê as falas de ../roteiro-completo.md. Gera voz/fala.wav, voz/cenas.json e marcas.js."""
 import difflib,json,os,pathlib,re,sys,time,unicodedata,wave
 import numpy as np
-A=pathlib.Path(__file__).resolve().parent;V=A/'voz';SR=24000
+A=pathlib.Path(os.environ.get('NARRACAO') or pathlib.Path(__file__).parent).resolve();V=A/'voz';SR=24000
 F=pathlib.Path(os.environ.get('ATLAS_VOZ') or pathlib.Path.home()/'.atlas-voz')
 LOTE=2 # falas geradas juntas: 4 ocupam quase toda a memória do PC (12 GB)
 ANTES=.35 # silêncio antes da primeira palavra de cada cena
@@ -44,7 +46,7 @@ def apara(y):
     q=SR//100;e=np.sqrt(np.add.reduceat(y**2,np.arange(0,len(y),q))/q);voz=np.flatnonzero(e>.03*e.max())
     y=y[max(0,voz[0]*q-q):(voz[-1]+1)*q+int(.12*SR)];y=y*.1/np.sqrt(np.mean(y[np.abs(y)>.02*np.abs(y).max()]**2))
     n=min(1200,len(y));y[-n:]*=np.linspace(1,0,n);return y*min(1,.97/np.abs(y).max())
-L=falas();assert len(L)==19,len(L);V.mkdir(exist_ok=True)
+L=falas();V.mkdir(exist_ok=True)
 grava=lambda k,y:(lambda w:(w.setparams((1,2,SR,0,'NONE','NONE')),w.writeframes((y*32767).astype('<i2').tobytes()),w.close()))(wave.open(str(V/f'{k}.wav'),'wb'))
 le=lambda k:(lambda w:np.frombuffer(w.readframes(w.getnframes()),'<i2').astype(float))(wave.open(str(V/f'{k}.wav')))
 falta=sorted([(k,t) for k,t in L if not (V/f'{k}.wav').exists()],key=lambda f:len(f[1]))
@@ -53,7 +55,7 @@ if '--grava' in sys.argv and falta:
     import torch;from qwen_tts import Qwen3TTSModel
     torch.set_num_threads(2) # o PC tem 2 núcleos
     m=Qwen3TTSModel.from_pretrained(str(F/'modelos/qwen'),device_map='cpu',dtype=torch.float32,attn_implementation='sdpa')
-    voz=torch.load(F/'copia/minha-voz.pt',weights_only=False)
+    voz=torch.load(F/'copia/voz-padrao.pt',weights_only=False)
     for n in range(0,len(falta),LOTE):
         g=falta[n:n+LOTE];i=time.time();torch.manual_seed(int((sys.argv[sys.argv.index('--grava')+1:]+[7])[0]))
         a,sr=m.generate_voice_clone(text=[t for _,t in g],language=['Portuguese']*len(g),voice_clone_prompt=voz*len(g),max_new_tokens=450);assert sr==SR

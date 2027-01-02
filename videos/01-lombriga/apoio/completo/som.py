@@ -178,7 +178,7 @@ catraca(.1,d('passa'),16,.13);pop(d('passa'),620,.34);desliza(d('No')-.1,d('é')
 # ---------- voz na frente; a trilha abaixa quando alguém fala
 w=wave.open('voz/fala.wav');v=np.frombuffer(w.readframes(w.getnframes()),np.int16)/32768;v=np.interp(np.arange(N)/SR,np.arange(len(v))/w.getframerate(),v,left=0,right=0)
 v/=abs(v).max();e=np.convolve(np.abs(v)[::48],np.ones(180)/180,'same');e=np.interp(np.arange(N),np.arange(len(e))*48,np.minimum(e/.06,1))
-voz=.80*v;resto=(mus[:N]/abs(mus).max()*(.30-.15*e)+fx[:N]*(.62-.2*e));s=np.tanh((voz+resto)*1.05)*.93/np.tanh(1.05)
+voz=.80*v;resto=.8*(mus[:N]/abs(mus).max()*(.30-.15*e)+fx[:N]*(.62-.2*e));s=np.tanh((voz+resto)*1.05)*.93/np.tanh(1.05)
 o=wave.open('voz/teste.wav','wb');o.setnchannels(1);o.setsampwidth(2);o.setframerate(SR);o.writeframes((s*32767).clip(-32767,32767).astype(np.int16).tobytes());o.close()
 # conferência: quanto a voz fica acima da trilha com ruídos, cena por cena, só onde há fala
 db=lambda q:20*np.log10(np.sqrt(np.mean(q*q))+1e-9);print('pico %.2f  duração %.3f s'%(abs(s).max(),N/SR))

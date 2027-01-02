@@ -86,29 +86,28 @@ Nenhum dos lidos abre com "vamos aprender sobre". São poucos vídeos: serve de 
 
 ## Peças que dá para reaproveitar
 
-Copie a base inteira da lombriga, com as pastas nos mesmos nomes, porque uma chama a outra: `teste-estilo` (traço e abertura), `completo` (conteúdo), `serie` (início e fim) e `final` (montagem). São 35 arquivos, sem vídeo, voz nem imagem. No Git Bash, na raiz do projeto, trocando `02-oxiuros`:
+Um comando monta a base do vídeo novo. Na pasta `videos/01-lombriga/apoio`, trocando `02-oxiuros`:
 
-```bash
-B=videos/01-lombriga/apoio; D=videos/02-oxiuros/apoio
-git ls-files $B | grep -E '/(teste-estilo|completo|serie|final)/|/(exporta|gera|nomes|foto|leve)\.py$' | while read -r f; do d="$D/${f#$B/}"; mkdir -p "$(dirname "$d")"; cp "$f" "$d"; done
+```powershell
+python novo.py 02-oxiuros
 ```
+
+Ele cria `videos/02-oxiuros/apoio` com 28 arquivos: `teste-estilo` (traço e abertura), `completo` (conteúdo e narração), `serie` (início e fim) e `final` (montagem). As pastas mantêm os nomes porque uma chama a outra. Não leva fala, vídeo nem roteiro da lombriga e não mexe em pasta que já existe. Conferido em 02/01/2027: com o roteiro e as falas da lombriga dentro, o vídeo novo saiu com os mesmos tempos, o mesmo som e as mesmas imagens do original.
 
 **Onde mexer para trocar o parasita**
 
 | O que muda | Onde, dentro de `apoio` |
 |---|---|
 | Falas e cenas | `roteiro-completo.md`, novo. O `voz.py` lê as falas dali: título `### Cena N` e linha `- **Fala:**` |
-| Quantidade de falas e pausa depois de cada uma | `completo/voz.py`: o `20` do `assert len(L)==20` e a lista `DEPOIS` |
+| Pausa depois de cada fala | `completo/voz.py`: a lista `DEPOIS`. Sem ela, 0,6 s. A quantidade de falas ele conta sozinho |
 | Abertura: nome, nome científico e percurso | `teste-estilo/abertura.js`: `NOME`, `LETRA`, `ROTA` e o texto do nome científico |
 | Desenho do parasita e do ovo | `teste-estilo/traco.js`: `verme`, `serp`, `ovo`, `ovinho`. De perto: `labios`, `larva` e `casca`, em `completo/pecas.js` |
 | Cenas, ordem e cortes | `completo/parte1.js` a `parte4.js` e `completo/montagem.js`. Sem `ANCORA` nem `antigo`: só existem porque 4 partes da lombriga nasceram antes da voz final |
 | Ruídos presos às palavras | `completo/som.py` |
-| Trecho que o conferidor olha | `python confere.py 1 0-SEGUNDOS`: sem isso ele usa a duração da lombriga |
 | Vidro e lugar na estante | `serie/colecao.js`: `LUGAR`. Já têm desenho: lombriga, tênia, oxiúro, tricuro, fascíola, esquistossomo, piolho, carrapato, pulga, berne, sarna, giárdia, tripanossomo, ameba, toxoplasma e plasmódio |
 | Parasita saindo e voltando, e os nomes | `serie/inicio.js` (`lombrigaAnda`, `lombrigaVem`) e `serie/fim.js` (`LUGAR.lombriga` e a etiqueta) |
-| Quadro em que o conteúdo e o fim começam | `final/montagem.js` (`MEIO`, `FINAL_`) e os mesmos números em `final/som.py` |
 
-O `serie/confere.py` compara a abertura com a da lombriga aprovada: no episódio novo, ignore essa diferença.
+A duração e o quadro em que o fim começa saem sozinhos do `marcas.js`, no desenho, no som e no conferidor.
 
 **As peças, uma a uma**
 
@@ -118,7 +117,10 @@ O `serie/confere.py` compara a abertura com a da lombriga aprovada: no episódio
 | `cenas.js` | Sala, rua, corpo com órgãos, intestino por dentro, pão, terra, copo, folha e a montagem | Corpo, intestino, rua e objetos servem. Troque a ordem e os tempos |
 | `abertura.js` | Percurso do ovo e letreiro com o nome | Troque o percurso, o nome (`NOME`) e os tempos |
 | `som.py` | Trilha e ruídos feitos por código, sem música de terceiros | As funções servem. Troque a lista de tempos |
-| `voz.py`, `voz_abertura.py` | Gravam a fala e guardam o segundo de cada palavra | Troque os textos e a voz |
+| `voz.py` | Grava as falas com a voz padrão, confere e guarda o segundo de cada palavra | Igual, menos a lista `DEPOIS` |
+| `refaz.py` | Regrava só a frase torta e emenda na pausa | Igual |
+| `capitulos.py` | Escreve os capítulos na folha do YouTube, com o tempo tirado da voz | Igual. `python capitulos.py completo "c01=Nome" "c03=Nome" --grava` |
+| `novo.py` | Monta a base de outro vídeo | Fica só na lombriga |
 | `exporta.py` | Transforma a cena em vídeo ou em fotos de conferência | Igual |
 | `gera.py` | Exporta em 3 partes, junta com o som e confere | Igual |
 | `nomes.py` | Acusa nome repetido entre os arquivos de uma cena | Igual. `python nomes.py` com todos os .js citados no `cena.html` |
@@ -134,26 +136,30 @@ python gera.py teste-estilo 43.95 teste-estilo/teste-estilo.mp4
 
 Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode `python exporta.py fotos PASTA 1.5 4.2 7.8`.
 
-**Tempo medido neste PC:** 44 s de vídeo exportam em cerca de 2 minutos; 3min51s, em cerca de 8.
+**Tempo medido neste PC:** 44 s de vídeo exportam em cerca de 2 minutos; 3min40s, em 8 a 11. Conferir todos os quadros leva uns 7 minutos, com três trechos ao mesmo tempo; a cópia leve, uns 4. Gravar 19 falas levou 50 minutos, e refazer 9 frases, 27.
 
 **Para um vídeo com várias cenas, parta de `completo/`, não do teste.** Lá cada cena conta o tempo do próprio início e pergunta o segundo da palavra com `diz(cena, 'palavra')`. O `som.py` de lá usa as mesmas palavras. Trocar a voz ou a ordem das cenas não obriga a refazer os tempos à mão. Os textos da tela e as palavras-chave, sim, mudam com o parasita.
 
 ## Voz
 
 - **Decisão de Rafael em 01/01/2027: nada de vincular conta ou cartão para ter voz.** Ele quer caminho grátis e prefere a própria voz, gravada uma vez e copiada por uma ferramenta. Não insistir no Azure.
-- **A voz dos vídeos é a do Rafael, copiada por IA no PC. Aprovada por ele em 01/01/2027**, ouvindo 4 frases que ele nunca gravou. O vídeo da lombriga com ela não foi aprovado, e ele ainda não disse por quê: perguntar antes de gravar o próximo. A voz foi mapeada uma vez e lê qualquer texto: **não pedir gravação nova e não montar narração com o áudio dele**, que foi só amostra.
+- **Voz padrão do canal: a do João, clonada no PC.** Vale para todo vídeo, animado ou história, sem perguntar de novo (pedida e aprovada por Rafael em 02/01/2027: clonagem vocal com síntese de fala). O áudio que ele manda é **só amostra**: nunca montar a narração com ele nem pedir que gere mais áudio em site.
+  - Amostra: 10 s da voz "67002 - João", do [TTSMaker](https://ttsmaker.com/br), em `%USERPROFILE%\.atlas-voz\copia\amostra-joao.wav`. Voz clonada: `copia/voz-padrao.pt`. O `voz.py` e o `fala.py` já usam essa.
+  - Só na lombriga a narração aprovada está fora do lugar, em `apoio/narracao-joao`: para mexer nela, defina `NARRACAO` com esse caminho completo e use o `voz.py` de `narracao-propria`.
+  - **Licença, lida em 02/01/2027:** os [termos do TTSMaker, seção 6](https://ttsmaker.com/terms-of-service), deixam usar e modificar o áudio gerado lá, também para ganhar dinheiro. Sobre **clonar a voz, não dizem nem que pode nem que não pode**; a licença não transfere os modelos de voz deles, e a seção 2 proíbe copiar ou extrair esses modelos. **Decisão de Rafael em 02/01/2027, sabendo disso:** publicar com essa voz e trocar se der problema. O aviso de voz feita com IA no fim do vídeo fica.
+- **Reserva: a voz do Rafael, copiada por IA no PC.** Ele aprovou o teste em 01/01/2027, ouvindo 4 frases que nunca gravou, mas não o vídeo da lombriga com ela. A voz foi mapeada uma vez e lê qualquer texto: **não pedir gravação nova e não montar narração com o áudio dele**, que foi só amostra.
 - **Ferramenta:** [Qwen3-TTS 0.6B](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base), licença Apache 2.0, grátis, sem conta e sem internet depois de baixada.
-- **Onde está:** `%USERPROFILE%\.atlas-voz`, fora do projeto. A voz mapeada é `copia/minha-voz.pt` (44 KB), feita pelo `copia/mapeia.py` com 12 s da gravação dele. É dado pessoal: nunca no repositório nem em site. Se sumir, rode o `mapeia.py` de novo.
-- **Só copiar a voz do Rafael.** Não copiar o Andrew nem a voz de outra pessoa.
-- **Gravar a narração de um vídeo**, dentro da pasta da voz dele (na lombriga, `videos/01-lombriga/apoio/narracao-propria`), com `%USERPROFILE%\.atlas-voz\venv\Scripts\python.exe`:
+- **Onde está:** `%USERPROFILE%\.atlas-voz`, fora do projeto. A voz mapeada é `copia/minha-voz.pt` (44 KB), feita pelo `copia/mapeia.py` com 12 s da gravação dele (`amostra-dark`). É dado pessoal: nunca no repositório nem em site. Se sumir, rode o `mapeia.py` de novo.
+- **Só clonar o João e o Rafael.** Não copiar o Andrew nem a voz de outra pessoa.
+- **Gravar a narração de um vídeo**, dentro de `videos/NN-nome/apoio/completo`, com `%USERPROFILE%\.atlas-voz\venv\Scripts\python.exe`:
   1. `voz.py --grava`: lê o roteiro e grava o que falta. Cada segundo de fala leva de 8 a 10 s. Vai de 2 em 2 falas: 4 juntas deixaram o PC com 0,8 GB de memória livre.
   2. `voz.py --confere`: mostra, fala por fala, o que o computador ouviu de diferente do texto. Grafia de mesmo som ("comprida" e "cumprida") não é erro. Para refazer uma fala, apague o `.wav` e o `.json` dela e rode `--grava 11` (outro número, outra leitura).
-     Na lombriga, as 19 falas de primeira deram 10 com palavra torta; refazer só a frase com erro e emendar na pausa resolveu. Os scripts desse retoque estão em `%USERPROFILE%\.atlas-voz\copia\retoque` (`nota.py` dá de 0 a 1 o quanto cada palavra foi reconhecida, `frase.py` regrava a frase, `troca.py` emenda); ainda têm o caminho e as frases da lombriga escritos dentro. "Potável" só saiu certo com vírgula dos dois lados.
+     Metade das falas costuma vir com uma palavra torta. Para refazer só a frase e emendar na pausa: `refaz.py c12:0 c18:2` (cena e número da frase, contando do zero), e depois `--confere` de novo. Ele tenta até 6 vezes cada frase, fica com a melhor e guarda a original em `voz/antes`. Para ajudar a pronúncia, escreva a frase do jeito que se fala: `"c12:1=O oxi-úro tem..."`, com hífen, foi a grafia que fez "oxiúro" sair certo. "Potável", na voz do Rafael, só saiu certo com vírgula dos dois lados.
   3. Com tudo pronto, o `--confere` junta as falas, grava o `marcas.js` e acerta as pausas para o conteúdo acabar no compasso da trilha.
-  4. `python ../completo/som.py` põe a trilha. Dentro de `final`, `python som.py` emenda início, conteúdo e fim. O desenho e o som acham sozinhos o quadro em que o fim começa.
-  5. `CENA=final/cena.html` com `completo/confere.py 1`, depois `gera.py`.
+  4. `python som.py` em `completo` (trilha do conteúdo), depois em `serie` (início e fim) e por último em `final`, que emenda as três partes. Nessa ordem: o último usa o que os outros dois fizeram.
+  5. Em `completo`, com `CENA` valendo `final/cena.html`: `python confere.py 1`. Para ir mais rápido, três trechos ao mesmo tempo (`confere.py 1 0-75`, `1 75-150`, `1 150-221`). Depois, `gera.py`. O gravador de voz nunca roda em dobro: ele usa de 4 a 6 GB de memória.
 - **Medidas da cópia:** semelhança com a voz dele de 0,79 a 0,83; duas gravações dele entre si dão de 0,79 a 0,86, e a voz de outra pessoa, 0,24. Eco de 0,18 s, aprovado assim.
-- Para ler qualquer frase solta: `copia/fala.py texto.txt saida.mp3`, uma frase por linha.
+- Para ler qualquer frase solta com a voz padrão: `copia/fala.py texto.txt saida.mp3`, uma frase por linha.
 - O segundo de cada palavra sai do faster-whisper. Na narração antiga, metade das palavras que comandam o desenho ficou a até 0,04 s do tempo certo, 90% a até 0,11 s e a pior a 0,5 s: conferir no vídeo.
 - **Descartados:** MOSS-TTS-Nano (erra palavra: "verme" saiu errado em 4 de 4) e montar o vídeo com as gravações dele (ele não quer, e dá trabalho em todo vídeo).
 - **A narração antiga, com o Andrew, é rascunho:** está em `completo/voz` e no EP01. Não serve para publicar (motivo abaixo).

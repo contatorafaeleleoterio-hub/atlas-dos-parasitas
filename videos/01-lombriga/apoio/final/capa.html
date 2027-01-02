@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#222}canvas{width:100vw}</style>
+<canvas id="c" width="3840" height="2160"></canvas>
+<script src="../teste-estilo/traco.js"></script><script src="../teste-estilo/abertura.js"></script><script src="../teste-estilo/cenas.js"></script><script src="../completo/pecas.js"></script>
+<script>
+// Capa do YouTube, 3840x2160. Exportar: CENA=final/capa.html python exporta.py fotos PASTA 1
+const texto=(s,X,Y,tam,cor)=>{x.font=`${tam}px Impact`;x.textAlign='left';x.lineJoin='round';x.lineWidth=tam*.09;x.strokeStyle='#05171c';x.strokeText(s,X,Y);x.fillStyle=cor;x.fillText(s,X,Y)};
+const titulo_=(X,Y)=>{x.fillStyle=TURQ;x.fillRect(X+4,Y-250,640,16);texto('ATÉ',X,Y,232,'#fff3d6');texto('35 CM',X,Y+300,300,'#f6bd33')};
+const sol=(X,Y,r,a)=>{const g=x.createRadialGradient(X,Y,60,X,Y,r);g.addColorStop(0,`rgba(255,200,110,${a})`);g.addColorStop(1,'rgba(255,200,110,0)');x.fillStyle=g;x.fillRect(0,0,W,H)};
+const V={
+// rosto assustado, mãos para cima e a lombriga enrolada na barriga
+ 1:()=>{fundoMar(1);sol(560,560,820,.55);pessoa({X:545,Y:1640,e:3.45,t:1,camisa:'#d9694f',pele:'#c98a5c',boca:'',abre:1,olhar:1.3,inc:.05,maoF:[92,-345],maoT:[-84,-350]});
+  lente(552,880,268,0);verme(serp(552,880,268*.9,268*.84),70,{t:1});titulo_(1085,450)}};
+window.quadro=n=>{ferv=3;sem=0;E=2;x.setTransform(2,0,0,2,0,0);x.globalAlpha=1;x.save();V[n]();x.restore();papel();return document.getElementById('c').toDataURL('image/jpeg',.93).split(',')[1]};
+window.pronto=document.fonts.ready.then(()=>true);
+</script>
