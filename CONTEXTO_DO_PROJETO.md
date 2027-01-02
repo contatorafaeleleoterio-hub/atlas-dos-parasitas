@@ -41,7 +41,7 @@ A meta comercial é formar um catálogo consultado ao longo do tempo que possa g
 |---|---|
 | 01 · Manual | V2 disponível para teste. |
 | 02 · Pesquisa | Levantamento inicial concluído. Atualizar comparáveis quando houver dados novos. |
-| 03 · Roteiro | [Roteiro da lombriga](videos/01-lombriga/roteiro.md) entregue em 01/01/2027. Recomenda revisão por profissional de saúde antes de gravar. |
+| 03 · Roteiro | [Roteiro da lombriga](videos/01-lombriga/roteiro.md) entregue em 01/01/2027. |
 | 04 · Ferramentas | Testar uma cena curta em alternativas de voz, ilustração e edição. Registrar custo, tempo, correções, licença comercial e legibilidade no celular. |
 | 05 · Piloto privado | Produzir vídeo, áudio, legendas, miniatura, descrição, referências e créditos. Conferir direitos, autoria e compreensão com um espectador leigo. |
 | 06 · Publicação e análise | Publicar apenas com autorização. Medir em 7, 14 e 28 dias. |

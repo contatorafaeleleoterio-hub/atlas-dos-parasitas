@@ -141,32 +141,22 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 ## Voz
 
 - **Decisão de Rafael em 01/01/2027: nada de vincular conta ou cartão para ter voz.** Ele quer caminho grátis e prefere a própria voz, gravada uma vez e copiada por uma ferramenta. Não insistir no Azure.
-- **A voz de hoje é rascunho.** O vídeo da lombriga e o EP01 usam `en-US-AndrewMultilingualNeural`, sem mudar velocidade nem tom. Serve para acertar o desenho, não para publicar (motivo abaixo).
-- **O que Rafael quer (01/01/2027):** a voz dele, soando como a narração que ele aprovou, e liberada para monetizar. Ele não entende de áudio e falou em timbre só como exemplo: os ajustes são por conta do assistente, e ele aprova ouvindo.
-  - Medidas da narração aprovada: 162 palavras por minuto, de 143 a 192 por cena (19 falas); tom mediano de 114 Hz, de 89 a 145 (5 falas); vídeo pronto com -15,3 LUFS, que é a medida de volume.
-  - Ordem dos ajustes na voz dele: barulho, ritmo, volume e, por último e só um pouco, o tom. Copiar o acabamento, não a pessoa.
-  - O `som.py` nivela a voz pelo pico. Na narração aprovada, o pico fica 17 dB acima do volume médio. Se na voz dele a diferença for maior, ela sai mais baixa que a aprovada: suavizar os picos antes.
-- **Ferramentas que copiam voz no PC, grátis e sem conta** (testes de 01/01/2027, com uma voz sintética livre no lugar da do Rafael):
-  - **MOSS-TTS-Nano: descartada.** É leve, mas erra palavra. Em 4 tentativas acertou de 26 a 29 das 31 palavras da abertura, e "verme" saiu errado nas 4. A voz original, no mesmo teste, fez 30 e 31.
-  - **[Qwen3-TTS 0.6B](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base), licença Apache 2.0: baixada, ainda sem teste.** Falta medir palavras certas, semelhança e tempo por fala.
-  - Mudar um pouco a voz funciona com o ffmpeg: `rubberband=pitch=0.92:formant=preserved,atempo=0.97` deixa mais grave e mais lenta.
-  - O segundo de cada palavra sai do faster-whisper. Das 217 palavras que comandam o desenho, metade fica a até 0,04 s do tempo certo e 90% a até 0,11 s. Doze passam de 0,15 s, a pior com 0,5 s: conferir no vídeo.
-- **Onde está:** `%USERPROFILE%\.atlas-voz` (3,9 GB), com o programa, os modelos e a pasta `teste`. Fica fora do projeto porque a amostra da voz do Rafael vai para lá. Ela é dado pessoal: nunca no repositório nem em site.
+- **A voz dos vídeos é a do Rafael, copiada por IA no PC. Aprovada por ele em 01/01/2027**, ouvindo 4 frases que ele nunca gravou. A voz foi mapeada uma vez e lê qualquer texto: **não pedir gravação nova e não montar narração com o áudio dele**, que foi só amostra.
+- **Ferramenta:** [Qwen3-TTS 0.6B](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base), licença Apache 2.0, grátis, sem conta e sem internet depois de baixada.
+- **Onde está:** `%USERPROFILE%\.atlas-voz`, fora do projeto. A voz mapeada é `copia/minha-voz.pt` (44 KB), feita pelo `copia/mapeia.py` com 12 s da gravação dele. É dado pessoal: nunca no repositório nem em site. Se sumir, rode o `mapeia.py` de novo.
 - **Só copiar a voz do Rafael.** Não copiar o Andrew nem a voz de outra pessoa.
-- **Vídeo para ele ler** (pedido de Rafael em 01/01/2027: narrar vendo o vídeo): `videos/01-lombriga/apoio/narracao-propria/lombriga-para-ler.mp4`, 4min52s, sem som, só no PC. Frase da vez em letra grande em cima, a próxima em cinza, o filme embaixo e contagem de 3 s entre um take e outro. Sai do `guia-leitura.py --video` em cerca de 1 minuto. Sem o `--video`, ele só reescreve os takes, os tempos e as pausas do texto. O filme corre 10% mais devagar e nenhuma frase passa de 5 sílabas por segundo, para ele não se atropelar.
-- **Eco:** acertar na gravação, porque [depois quase não dá para tirar](https://guides.library.ucsc.edu/DS/Resources/RecordingAudioAtHome).
-  - O `mede.py`, na mesma pasta, mostra em quanto tempo o som some. Primeiro teste de Rafael, na sala com cozinha: 0,23 s. Voz do vídeo aprovado: 0,09 s, de 0,07 a 0,10 em 18 falas.
-  - Alvo para ele ler o texto inteiro: até 0,15 s. O número é do assistente, tirado de salas simuladas, não de norma.
-  - A montagem que passei a ele está no começo do texto de gravar: celular de 10 a 15 cm da boca, roupa ou cobertor grosso em volta. Fontes: [UC Santa Cruz](https://guides.library.ucsc.edu/DS/Resources/RecordingAudioAtHome), [Michigan State](https://leadr-msu.github.io/guides/audio-recording-at-home.html), [Sound on Sound](https://www.soundonsound.com/sound-advice/pop-shields-why-you-need-them) e [Neumann](https://www.neumann.com/en-ie/knowledge-base/neumann-im-homestudio/homestudio-academy/how-to-protect-your-microphone-against-pops).
-- **Como continuar:**
-  1. Teste de 2 falas, no PowerShell, dentro de `%USERPROFILE%\.atlas-voz\teste`: `..\venv\Scripts\python.exe grava.py "$env:USERPROFILE/.atlas-voz" pm_alex-ref.wav ref.txt saida falas-teste.json`. O `confere.py` conta as palavras certas e o `mesma.py` mede a semelhança.
-  2. **Achar as gravações do Rafael.** Primeiro chega um teste de 20 s: medir com o `mede.py` e dizer o que mudar. Com o eco no alvo, ele lê [o texto inteiro](../videos/01-lombriga/apoio/narracao-propria/texto-para-gravar.md) 2 ou 3 vezes, com o vídeo para ler aberto no notebook. Combinado em 01/01/2027: gravar pelo link [vocaroo.com](https://vocaroo.com/), sem instalar nada, e colar o link no chat. Se ele usar outro gravador, os áudios chegam em Downloads com qualquer nome (wav, m4a, mp3, aac, ogg, amr). Guardar em `.atlas-voz/gravacoes` e converter com o ffmpeg para wav mono.
-  3. **Escolher a melhor:** palavras certas das 531 (faster-whisper, que neste PC não abre o arquivo pelo caminho: converter para 16 kHz com o ffmpeg e passar o som como vetor), barulho nos 6 s de silêncio do começo, nenhum estouro e ritmo perto de 162 palavras por minuto.
-  4. **Mandar 2 falas em 2 versões para ele ouvir:** a voz de verdade, tratada, e a copiada pelo Qwen (amostra de 10 a 15 s em `amostra.wav`, com o texto exato em `amostra.txt`). Dizer o tempo antes. Só seguir depois do OK dele.
-  5. **Voz de verdade na lombriga:** cortar nas pausas de 3 s entre os 19 takes e gerar o `marcas.js` com o segundo de cada palavra. **Esse corte ainda não existe.** O texto não tem a fala `c18b`, que o vídeo final já não usa, mas `som.py`, `voz.py` e `parte4.js`, em `completo`, e `narracao-propria/voz.py` ainda contam com ela: tirar dos quatro.
-  6. **Voz copiada nos próximos vídeos**, para sair do tema ao vídeo sem gravação nova. Em `videos/01-lombriga/apoio/narracao-propria/`, `voz.py` mostra quantas falas faltam e `voz.py --grava` grava. **A parte que grava ainda não foi testada.**
-  7. Pôr a trilha (`python ../completo/som.py`), apontar `final/cena.html` para o `marcas.js` novo, trocar o quadro em que o fim começa em `final/montagem.js` e `final/som.py` e exportar.
-- **Vocaroo, testado em 01/01/2027** no PC, com tela de celular e som falso (não em celular de verdade): abre sem conta e grava mono em MP3 de 96 kbit/s. Na engrenagem, "Remover ruído de fundo" e "Autoajuste de volume" vêm ligados; desligados, o navegador recebe o pedido sem os 3 filtros de ligação. O áudio vai para o servidor deles já durante a gravação e quem tem o link ouve: baixar logo e lembrar o Rafael de apagar, no mesmo navegador em que gravou.
+- **Gravar a narração de um vídeo**, dentro da pasta da voz dele (na lombriga, `videos/01-lombriga/apoio/narracao-propria`), com `%USERPROFILE%\.atlas-voz\venv\Scripts\python.exe`:
+  1. `voz.py --grava`: lê o roteiro e grava o que falta. Cada segundo de fala leva de 8 a 10 s. Vai de 2 em 2 falas: 4 juntas deixaram o PC com 0,8 GB de memória livre.
+  2. `voz.py --confere`: mostra, fala por fala, o que o computador ouviu de diferente do texto. Grafia de mesmo som ("comprida" e "cumprida") não é erro. Para refazer uma fala, apague o `.wav` e o `.json` dela e rode `--grava 11` (outro número, outra leitura).
+     Na lombriga, as 19 falas de primeira deram 10 com palavra torta; refazer só a frase com erro e emendar na pausa resolveu. Os scripts desse retoque estão em `%USERPROFILE%\.atlas-voz\copia\retoque` (`nota.py` dá de 0 a 1 o quanto cada palavra foi reconhecida, `frase.py` regrava a frase, `troca.py` emenda); ainda têm o caminho e as frases da lombriga escritos dentro. "Potável" só saiu certo com vírgula dos dois lados.
+  3. Com tudo pronto, o `--confere` junta as falas, grava o `marcas.js` e acerta as pausas para o conteúdo acabar no compasso da trilha.
+  4. `python ../completo/som.py` põe a trilha. Dentro de `final`, `python som.py` emenda início, conteúdo e fim. O desenho e o som acham sozinhos o quadro em que o fim começa.
+  5. `CENA=final/cena.html` com `completo/confere.py 1`, depois `gera.py`.
+- **Medidas da cópia:** semelhança com a voz dele de 0,79 a 0,83; duas gravações dele entre si dão de 0,79 a 0,86, e a voz de outra pessoa, 0,24. Eco de 0,18 s, aprovado assim.
+- Para ler qualquer frase solta: `copia/fala.py texto.txt saida.mp3`, uma frase por linha.
+- O segundo de cada palavra sai do faster-whisper. Na narração antiga, metade das palavras que comandam o desenho ficou a até 0,04 s do tempo certo, 90% a até 0,11 s e a pior a 0,5 s: conferir no vídeo.
+- **Descartados:** MOSS-TTS-Nano (erra palavra: "verme" saiu errado em 4 de 4) e montar o vídeo com as gravações dele (ele não quer, e dá trabalho em todo vídeo).
+- **A narração antiga, com o Andrew, é rascunho:** está em `completo/voz` e no EP01. Não serve para publicar (motivo abaixo).
 - Com o Andrew, escreva números e siglas por extenso, senão podem sair em inglês.
 - O gravador (edge-tts 7.4.3) fica em uma pasta temporária do Windows, `%TEMP%\atlas_voice_lib`. Se ela sumir: `python -m pip install --target "$env:TEMP\atlas_voice_lib" edge-tts==7.4.3`. Para o kit do Azure, o mesmo comando com `azure-cognitiveservices-speech==1.53.2`.
 - A versão 7.2.8, instalada no Python, dá erro 403. É a versão, não o serviço fora do ar.
@@ -257,7 +247,7 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 
 ## Antes de publicar
 
-- Revisão por profissional de saúde: sinais, diagnóstico e tratamento.
+- **Informação de saúde:** cada fala com a fonte anotada no roteiro. Regra de Rafael em 01/01/2027: a informação é conferida pelo assistente em fonte oficial aberta e lida (Ministério da Saúde, CDC, OMS, Manual MSD), e a palavra final é do Rafael. Não pedir revisão de profissional de saúde nem segurar vídeo por isso.
 - Aviso de IA na tela. O completo já tem, junto da assinatura; o teste não.
 - Voz final e licença.
 - Autorização dele.

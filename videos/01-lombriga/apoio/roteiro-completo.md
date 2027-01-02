@@ -196,4 +196,4 @@ Consulta de 01/01/2027. Os itens marcados com * já estavam em `docs/pesquisa-lo
 - **J** • [Universidade de Michigan, Animal Diversity Web](https://animaldiversity.org/accounts/Ascaris_lumbricoides/): cor, pontas finas, movimento em S, músculos para se manter no intestino.
 - **K** • [MedlinePlus, Intestinal Obstruction](https://www.medlineplus.gov/intestinalobstruction.html): sinais de intestino bloqueado e urgência.
 
-**Pendente:** revisão por profissional de saúde antes de publicar, com atenção às cenas 11 a 14.
+**Informação de saúde:** conferida nas fontes acima. A palavra final é do Rafael.

@@ -484,7 +484,7 @@ O número é da espécie, não do verme de Teerã [15].
 
 **Descrição, tags e configurações** — Prontas para colar em [publicacao-youtube.md](publicacao-youtube.md).
 
-**Antes de publicar** — Sinalizar no YouTube Studio o uso de IA nas reconstituições realistas [10]. Manter contexto educativo no áudio e nas imagens. A escolha de princípio ativo em vez de marca não garante aprovação. Evitar incentivar automedicação ou contradizer orientação sanitária [11]. Mesmo conteúdo educativo permitido pode receber publicidade limitada por apresentação chocante [12, 13]. Não usar imagens clínicas dos artigos na montagem prevista. Recomenda-se revisão por profissional de saúde antes de gravar. Não houve revisão clínica independente desta versão.
+**Antes de publicar** — Sinalizar no YouTube Studio o uso de IA nas reconstituições realistas [10]. Manter contexto educativo no áudio e nas imagens. A escolha de princípio ativo em vez de marca não garante aprovação. Evitar incentivar automedicação ou contradizer orientação sanitária [11]. Mesmo conteúdo educativo permitido pode receber publicidade limitada por apresentação chocante [12, 13]. Não usar imagens clínicas dos artigos na montagem prevista. Não houve revisão clínica independente desta versão.
 
 ## Fontes e conferência de fatos
 

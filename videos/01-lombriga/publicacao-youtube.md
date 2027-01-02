@@ -157,7 +157,6 @@ Precisa dos “recursos avançados”. Conferir em Configurações, Canal, Quali
 - [ ] Capítulos conferidos com o tempo do vídeo final. Os de agora seguem o roteiro.
 - [ ] Ficha científica aparece na cena 10.
 - [ ] Miniatura pronta e legível em tamanho pequeno.
-- [ ] Revisão por profissional de saúde.
 - [ ] “Uso de IA” marcado como Sim.
 - [ ] Links da descrição abrindo.
 

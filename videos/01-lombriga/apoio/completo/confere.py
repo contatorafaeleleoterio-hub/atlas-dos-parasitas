@@ -2,10 +2,11 @@
 
 Rode dentro de completo:  python confere.py 2         (1 a cada 2 quadros, uns 5 min)
                           python confere.py 1 40-50   (todos, só dos 40 aos 50 s)
+O vídeo pronto, com início e fim: defina CENA como final/cena.html. Dá para rodar várias faixas ao mesmo tempo.
 Cada quadro é pintado sobre magenta e sobre verde: onde o resultado muda, o fundo não cobriu."""
-import functools,http.server,threading,pathlib,time,sys,collections
+import functools,http.server,threading,pathlib,time,sys,collections,os
 from playwright.sync_api import sync_playwright
-passo=int(sys.argv[1]);faixas=[tuple(map(float,a.split('-'))) for a in sys.argv[2:]] or [(0,231.08)]
+passo=int(sys.argv[1]);faixas=[tuple(map(float,a.split('-'))) for a in sys.argv[2:]] or [(0,9999)]
 A=pathlib.Path(__file__).resolve().parent.parent
 class M(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*a):pass
@@ -15,8 +16,8 @@ const tira=(k,cor)=>{x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;x.globalComposi
 return ks.map(k=>{try{const a=tira(k,'#ff00ff'),b=tira(k,'#00ff00');let n=0,x0=240,x1=0,y0=135,y1=0;for(let i=0;i<a.length;i+=4)if(Math.abs(a[i]-b[i])+Math.abs(a[i+1]-b[i+1])+Math.abs(a[i+2]-b[i+2])>9){n++;const X=i/4%240,Y=Math.floor(i/4/240);x0=Math.min(x0,X);x1=Math.max(x1,X);y0=Math.min(y0,Y);y1=Math.max(y1,Y)}return[k,n,x0*8,x1*8+7,y0*8,y1*8+7]}catch(e){return[k,-1,e.message]}}).filter(r=>r[1])}'''
 with sync_playwright() as p:
     b=p.chromium.launch();g=b.new_page();g.on('pageerror',lambda e:print('ERRO',e))
-    g.goto(f'http://127.0.0.1:{s.server_port}/completo/cena.html');g.evaluate('pronto');t0=time.time();r=[]
-    cen=g.evaluate('CENAS');ks=[k for a,c in faixas for k in range(int(a*24),min(int(c*24)+1,5546),passo)]
+    g.goto(f'http://127.0.0.1:{s.server_port}/{os.environ.get("CENA","completo/cena.html")}');g.evaluate('pronto');t0=time.time();r=[]
+    cen=g.evaluate("typeof FINAL_=='undefined'?CENAS:[['inicio',0,6],...CENAS.map(([c,a,d])=>[c,a+6,d]),['fim',FINAL_/24,15]]");fim=round((cen[-1][1]+cen[-1][2])*24);ks=[k for a,c in faixas for k in range(int(a*24),min(int(c*24)+1,fim),passo)]
     for i in range(0,len(ks),100):r+=g.evaluate(JS,ks[i:i+100])
     por=collections.OrderedDict()
     for q in r:

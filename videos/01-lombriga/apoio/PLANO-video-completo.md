@@ -131,7 +131,6 @@ python gera.py completo DURACAO completo/lombriga-completo.mp4
 
 ## Fora deste plano (antes de publicar)
 
-- Revisão por profissional de saúde, com atenção às cenas 11 a 14.
 - Regravar a narração no Azure pago: a voz atual não tem licença comercial. Conferido em 01/01/2027; fontes e custo em [guia do vídeo animado](../../../docs/guia-video-animado.md), seção Voz.
 - Sua autorização para publicar o vídeo.
 - Nos blocos, o commit fica no PC. O envio ao GitHub acontece quando você encerrar a sessão, só com código e texto. Vídeo, voz e imagens continuam só no PC.

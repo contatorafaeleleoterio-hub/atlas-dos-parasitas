@@ -1,4 +1,4 @@
-# trilha e ruídos do vídeo completo, tudo gerado por código; junta com voz/fala.wav -> voz/teste.wav
+# trilha e ruídos do conteúdo, tudo gerado por código; junta com voz/fala.wav -> voz/teste.wav. Rode dentro da pasta que tem a voz (../narracao-propria)
 # instrumentos copiados de ../teste-estilo/som.py. Os tempos saem de voz/cenas.json: ruído preso à palavra
 import json,numpy as np,wave
 J=json.load(open('voz/cenas.json',encoding='utf8'));INI={c:i for c,i,_ in J['cenas']};DUR={c:d for c,_,d in J['cenas']}
@@ -43,9 +43,9 @@ def cena(c):
 
 # ---------- trilha: 100 batidas por minuto. Cada parte tem acordes e desenho próprios
 LAM,FA,SOL,MI,REM,DO=[57,60,64,69],[53,57,60,65],[55,59,62,67],[52,56,59,64],[50,57,62,65],[48,60,64,67]
-PARTES=[('abertura',[LAM,FA,SOL,MI],[0,2,1,3,2,1,3,2]),('c06',[REM,LAM,FA,MI],[0,1,2,3,2,3,1,2]),('c11',[LAM,DO,FA,SOL],[0,3,2,3,1,3,2,3]),('c14',[FA,SOL,DO,LAM],[0,1,2,3,1,2,3,2]),('c18b',[LAM,FA,SOL,MI],[0,2,1,3,2,1,3,2])]
+PARTES=[('abertura',[LAM,FA,SOL,MI],[0,2,1,3,2,1,3,2]),('c06',[REM,LAM,FA,MI],[0,1,2,3,2,3,1,2]),('c11',[LAM,DO,FA,SOL],[0,3,2,3,1,3,2,3]),('c14',[FA,SOL,DO,LAM],[0,1,2,3,1,2,3,2])]
 d14=cena('c14');ALERTA=(INI['c14']+d14('Dor')-.2,INI['c14']+d14('Não')-.1)
-FIM=INI['c18b']+cena('c18b')('quê')+.55;B=.6
+FIM=D;B=.6  # a trilha segue até o último segundo: quem fecha é o fim padrão, emendado em ../final/som.py
 # dentro do corpo e no alerta a trilha fica funda
 FUNDO=[(0,cena('abertura')('nome'))]+[(INI[c],INI[c]+DUR[c]) for c in('c06','c07')]+[(INI['c10'],INI['c10']+cena('c10')('Do')-.15),ALERTA];Z=lambda t:t
 fundo=lambda t:any(a<=t<b for a,b in FUNDO)
@@ -174,16 +174,11 @@ for i in range(12):pop(.4+.19*i,480-14*i,.12)
 e=d('esgoto')-.05;sopro(d('Banheiro')-.25,.95,250,1500,.26);baque(e,85,.6);poe(fx,e,pizz(40),.25);bolhas(e+.15,DUR['c17']-.2,26,260,320,.1);leito(e+.1,DUR['c17'],120,700,.12);pop(d('tratado')-.1,560,.32);pop(d('a',1)-.05,640,.26);brilha(d('cheguem'),.15)
 d=cena('c18')  # encolhe até o ovo e sai com água
 catraca(.1,d('passa'),16,.13);pop(d('passa'),620,.34);desliza(d('No')-.1,d('é')-d('No')+.15,760,240,.15);pop(d('ovo')-.15,420,.36);sopro(d('ninguém')-.1,1.1,160,1500,.3);pop(d('ali')-.1,560,.34);agua(d('cortar')-.1,DUR['c18']-.05,.15);brilha(d('caminho')+.3,.15)
-d=cena('c18b')  # chamada do episódio 1
-passos(.05,1.2);pop(d('episódio')-.1,460,.34);pop(d('mulher')-.1,540,.3);pop(d('lombriga')-.15,380,.32)
-for i in range(3):baque(d('três')-.02+.2*i,150+12*i,.34);pop(d('não')-.05+.16*i,520+60*i,.24);baque(d('nenhum')+.06*i,105,.26)
-pop(d('ovo')-.15,640,.3);sopro(d('Veja')-.25,.35,400,2400,.12);leito(d('Veja')-.1,FIM-INI['c18b']+.2,60,420,.16);desliza(d('Veja')-.05,.6,240,620,.16);pop(d('quê')-.05,700,.36)
-f=FIM-INI['c18b'];sopro(f-.1,.7,180,1900,.34);sopro(f+.1,1.2,140,1100,.18);bolhas(f+.3,DUR['c18b']-.7,16,v=.07)
 
 # ---------- voz na frente; a trilha abaixa quando alguém fala
 w=wave.open('voz/fala.wav');v=np.frombuffer(w.readframes(w.getnframes()),np.int16)/32768;v=np.interp(np.arange(N)/SR,np.arange(len(v))/w.getframerate(),v,left=0,right=0)
 v/=abs(v).max();e=np.convolve(np.abs(v)[::48],np.ones(180)/180,'same');e=np.interp(np.arange(N),np.arange(len(e))*48,np.minimum(e/.06,1))
-fim=np.minimum(1,(N-np.arange(N))/(SR*.5));voz=.80*v*fim;resto=(mus[:N]/abs(mus).max()*(.30-.15*e)+fx[:N]*(.62-.2*e))*fim;s=np.tanh((voz+resto)*1.05)*.93/np.tanh(1.05)
+voz=.80*v;resto=(mus[:N]/abs(mus).max()*(.30-.15*e)+fx[:N]*(.62-.2*e));s=np.tanh((voz+resto)*1.05)*.93/np.tanh(1.05)
 o=wave.open('voz/teste.wav','wb');o.setnchannels(1);o.setsampwidth(2);o.setframerate(SR);o.writeframes((s*32767).clip(-32767,32767).astype(np.int16).tobytes());o.close()
 # conferência: quanto a voz fica acima da trilha com ruídos, cena por cena, só onde há fala
 db=lambda q:20*np.log10(np.sqrt(np.mean(q*q))+1e-9);print('pico %.2f  duração %.3f s'%(abs(s).max(),N/SR))

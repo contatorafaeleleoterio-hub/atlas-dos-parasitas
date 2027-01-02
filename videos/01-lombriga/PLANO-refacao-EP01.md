@@ -36,7 +36,7 @@
 
 Do cinema, a regra da bomba embaixo da mesa, de Hitchcock: suspense é o público saber antes do personagem. É o que acontece na cena 14.
 
-**Falta para fechar o bloco** — Um profissional de saúde revisar o texto. Se ele mudar alguma fala, regravar só aquela cena.
+**Informação de saúde** — Regra de Rafael em 01/01/2027: a informação é conferida pelo assistente em fonte oficial aberta e lida (Ministério da Saúde, CDC, OMS, Manual MSD), e a palavra final é do Rafael. Não pedir revisão de profissional de saúde nem segurar vídeo por isso.
 
 ### Voz
 
@@ -73,6 +73,6 @@ A [tabela oficial do Flow](https://support.google.com/flow/answer/16526234?hl=en
 1. Desdobrar os planos na ordem do roteiro V3. O número do take é etiqueta do quadro, não posição no vídeo. Registrar duração útil, personagem, ação, estado de saída, ligação com o próximo plano e custo. Gerar por ambiente para manter continuidade. Alternar ação, detalhe e reação. Não esticar um clipe curto com congelamentos ou repetição.
 2. Nas sequências internas mostrar processos em movimento, com trajetos e direção conferidos no [CDC](https://www.cdc.gov/dpdx/ascariasis/index.html). Usar animação científica controlada, com elementos separados e trajetória verificável. Nas fichas, revelar itens no ritmo da voz e permitir leitura. Reservar os momentos imóveis para informação e pausas intencionais.
 3. Remontar voz, ambiente e efeitos. Gravar todas as falas de novo, com a voz escolhida por Rafael. Não reaproveitar os áudios da V2. Refazer SRT UTF-8 ativável, capítulos de pelo menos dez segundos, descrição, miniatura e folha de configuração. Preservar o título aprovado, conferir a promessa da horta e manter a declaração de IA. Verificar as [legendas](https://support.google.com/youtube/answer/2734698?hl=pt-BR) e os [capítulos](https://support.google.com/youtube/answer/9884579?hl=pt-BR).
-4. Assistir ao episódio inteiro sem som para avaliar ação e continuidade, depois com som para avaliar história, pausas e sincronia. Conferir no celular, validar a medida de 12,5 cm, o corpo liso e a distinção entre ilustração e caso documentado. Fazer revisão profissional de saúde e validação técnica do arquivo. Verificar CC na prévia privada somente após autorização de envio.
+4. Assistir ao episódio inteiro sem som para avaliar ação e continuidade, depois com som para avaliar história, pausas e sincronia. Conferir no celular, validar a medida de 12,5 cm, o corpo liso e a distinção entre ilustração e caso documentado. Fazer a validação técnica do arquivo. Verificar CC na prévia privada somente após autorização de envio.
 
 **Pronto quando** todos os planos narrativos tiverem ação própria, as quatro fichas permanecerem legíveis, o início e o final corresponderem à revisão, e vídeo, áudio, legendas e metadados forem conferidos juntos. Registrar pendências antes de declarar conclusão. Publicar requer autorização separada.
