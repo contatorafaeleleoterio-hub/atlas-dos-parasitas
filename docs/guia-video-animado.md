@@ -141,7 +141,7 @@ Para ver só alguns quadros: defina `CENA` como `teste-estilo/cena.html` e rode 
 ## Voz
 
 - **Decisão de Rafael em 01/01/2027: nada de vincular conta ou cartão para ter voz.** Ele quer caminho grátis e prefere a própria voz, gravada uma vez e copiada por uma ferramenta. Não insistir no Azure.
-- **A voz dos vídeos é a do Rafael, copiada por IA no PC. Aprovada por ele em 01/01/2027**, ouvindo 4 frases que ele nunca gravou. A voz foi mapeada uma vez e lê qualquer texto: **não pedir gravação nova e não montar narração com o áudio dele**, que foi só amostra.
+- **A voz dos vídeos é a do Rafael, copiada por IA no PC. Aprovada por ele em 01/01/2027**, ouvindo 4 frases que ele nunca gravou. O vídeo da lombriga com ela não foi aprovado, e ele ainda não disse por quê: perguntar antes de gravar o próximo. A voz foi mapeada uma vez e lê qualquer texto: **não pedir gravação nova e não montar narração com o áudio dele**, que foi só amostra.
 - **Ferramenta:** [Qwen3-TTS 0.6B](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base), licença Apache 2.0, grátis, sem conta e sem internet depois de baixada.
 - **Onde está:** `%USERPROFILE%\.atlas-voz`, fora do projeto. A voz mapeada é `copia/minha-voz.pt` (44 KB), feita pelo `copia/mapeia.py` com 12 s da gravação dele. É dado pessoal: nunca no repositório nem em site. Se sumir, rode o `mapeia.py` de novo.
 - **Só copiar a voz do Rafael.** Não copiar o Andrew nem a voz de outra pessoa.
